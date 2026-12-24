@@ -147,6 +147,18 @@ def by_platform(data):
     return groups
 
 
+def is_digital(product):
+    return product.get("format") == "Digital"
+
+
+def page_name(platform, digital):
+    return f"{platform.lower()}{'-digital' if digital else ''}.md"
+
+
+def link(text, target):
+    return f"[{text}]({target})"
+
+
 def make_index(data, groups):
     wishes = data["wishlist"]
     pending = sum(1 for w in wishes if w.get("status"))
@@ -154,17 +166,17 @@ def make_index(data, groups):
         HEADER,
         "# Catálogo de videojuegos",
         "",
-        "| Plataforma | Productos | Físicos | Digitales | Juegos |",
-        "|---|--:|--:|--:|--:|",
+        "| Plataforma | Físico | Digital | Juegos |",
+        "|---|--:|--:|--:|",
     ]
     for platform in sorted(groups):
         entries = groups[platform]
-        formats = Counter(product.get("format", "") for product, _ in entries)
+        digital = sum(1 for product, _ in entries if is_digital(product))
+        physical = len(entries) - digital
         games = {g for product, _ in entries for g in data["product_games"].get(product["product_id"], [])}
-        lines.append(
-            f"| [{platform_name(platform)}]({platform.lower()}.md) | {len(entries)} "
-            f"| {formats['Physical']} | {formats['Digital']} | {len(games)} |"
-        )
+        physical_cell = link(str(physical), page_name(platform, False)) if physical else "0"
+        digital_cell = link(str(digital), page_name(platform, True)) if digital else "0"
+        lines.append(f"| {platform_name(platform)} | {physical_cell} | {digital_cell} | {len(games)} |")
     lines += [
         "",
         f"**[Lista de deseos](deseados.md)**: {len(wishes)} juegos, "
@@ -176,15 +188,24 @@ def make_index(data, groups):
     return "\n".join(lines)
 
 
-def make_platform(platform, entries, data):
-    formats = Counter(product.get("format", "") for product, _ in entries)
-    lines = [
-        HEADER,
-        f"# {platform_name(platform)}",
-        "",
-        f"{len(entries)} productos: {formats['Physical']} físicos, {formats['Digital']} digitales"
-        f" y {len(entries) - formats['Physical'] - formats['Digital']} sin formato confirmado.",
-        "",
+def make_platform(platform, entries, data, digital):
+    if digital:
+        title = f"{platform_name(platform)} · Digital"
+        summary = f"{len(entries)} productos digitales."
+        other = link("Ver ediciones físicas", page_name(platform, False))
+        columns = ["Juego", "Edición", "Región", "Salida", "Editora", "Horas", "MC", "OC"]
+    else:
+        unknown = sum(1 for product, _ in entries if not product.get("format"))
+        title = f"{platform_name(platform)} · Físico"
+        summary = f"{len(entries)} productos físicos"
+        summary += (f", {unknown} de ellos sin formato confirmado (se consideran físicos)." if unknown else ".")
+        other = link("Ver catálogo digital", page_name(platform, True))
+        columns = ["Juego", "Edición", "Región", "Salida", "Editora", "Distribuidor", "Horas", "MC", "OC"]
+    has_other = any(is_digital(p) != digital for p, _ in data["platform_groups"][platform])
+    lines = [HEADER, f"# {title}", "", summary, ""]
+    if has_other:
+        lines += [other, ""]
+    lines += [
         "Edición vacía = estándar. Horas = historia principal (HowLongToBeat).",
         "Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.",
         "",
@@ -198,9 +219,10 @@ def make_platform(platform, entries, data):
         lines += [" · ".join(f"[{key}](#{key.lower()})" for key in letters), ""]
 
     table_head = [
-        "| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |",
-        "|---|---|---|---|---|---|---|--:|--:|--:|",
+        "| " + " | ".join(columns) + " |",
+        "|" + "|".join("--:" if c in ("Horas", "MC", "OC") else "---" for c in columns) + "|",
     ]
+    blanks = len(columns) - 4  # celdas vacías entre el título del juego y sus métricas
     if not use_letters:
         lines += table_head
     for key in letters:
@@ -213,18 +235,20 @@ def make_platform(platform, entries, data):
                 key=lambda game_id: normalized_name(data["games"].get(game_id, {}).get("title", game_id)),
             )
             name = product["product_name"] + (f" (×{count})" if count > 1 else "")
-            common = (
-                display_format(product.get("format")), edition_label(product.get("edition", "")),
-                product.get("region", ""), product.get("release_date", ""),
-                multi(product.get("publisher", "")), multi(product.get("distributor", "")),
-            )
+            common = [
+                edition_label(product.get("edition", "")), product.get("region", ""),
+                product.get("release_date", ""), multi(product.get("publisher", "")),
+            ]
+            if not digital:
+                common.append(multi(product.get("distributor", "")))
             if len(game_ids) == 1:
                 lines.append(row(name, *common, *game_metrics(game_ids[0], platform, data["metrics"])))
                 continue
             lines.append(row(f"**{name}**", *common, "", "", ""))
             for game_id in game_ids:
-                title = data["games"].get(game_id, {}).get("title", game_id)
-                lines.append(row(f"↳ {title}", "", "", "", "", "", "", *game_metrics(game_id, platform, data["metrics"])))
+                title_ = data["games"].get(game_id, {}).get("title", game_id)
+                lines.append(row(f"↳ {title_}", *([""] * blanks),
+                                 *game_metrics(game_id, platform, data["metrics"])))
         if use_letters:
             lines.append("")
     lines += ["", "[← Volver al catálogo](README.md)", ""]
@@ -299,16 +323,20 @@ def make_wishlist(data):
 def generate(output):
     data = build_data()
     groups = by_platform(data)
-    output.mkdir(parents=True, exist_ok=True)
-    (output / "README.md").write_text(make_index(data, groups), encoding="utf-8")
+    data["platform_groups"] = groups
+    pages = {"README.md": make_index(data, groups), "deseados.md": make_wishlist(data)}
     for platform, entries in groups.items():
-        (output / f"{platform.lower()}.md").write_text(
-            make_platform(platform, entries, data), encoding="utf-8"
-        )
-    (output / "deseados.md").write_text(make_wishlist(data), encoding="utf-8")
-    stale = output / "index.md"  # nombre anterior de la portada
-    if stale.exists():
-        stale.unlink()
+        for digital in (False, True):
+            subset = [(p, c) for p, c in entries if is_digital(p) == digital]
+            if subset:
+                pages[page_name(platform, digital)] = make_platform(platform, subset, data, digital)
+    output.mkdir(parents=True, exist_ok=True)
+    for name, text in pages.items():
+        (output / name).write_text(text, encoding="utf-8")
+    # Borra páginas generadas antes que ya no corresponden (p. ej. index.md).
+    for old in output.glob("*.md"):
+        if old.name not in pages and old.read_text(encoding="utf-8").startswith(HEADER):
+            old.unlink()
     return len(groups), len(data["owned_counts"]), len(data["wishlist"])
 
 
