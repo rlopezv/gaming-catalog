@@ -193,14 +193,14 @@ def make_platform(platform, entries, data, digital):
         title = f"{platform_name(platform)} · Digital"
         summary = f"{len(entries)} productos digitales."
         other = link("Ver ediciones físicas", page_name(platform, False))
-        columns = ["Juego", "Edición", "Región", "Salida", "Editora", "Horas", "MC", "OC"]
+        columns = ["Juego", "Edición", "Región", "Salida", "Desarrollador", "Editora", "Horas", "MC", "OC"]
     else:
         unknown = sum(1 for product, _ in entries if not product.get("format"))
         title = f"{platform_name(platform)} · Físico"
         summary = f"{len(entries)} productos físicos"
         summary += (f", {unknown} de ellos sin formato confirmado (se consideran físicos)." if unknown else ".")
         other = link("Ver catálogo digital", page_name(platform, True))
-        columns = ["Juego", "Edición", "Región", "Salida", "Editora", "Distribuidor", "Horas", "MC", "OC"]
+        columns = ["Juego", "Edición", "Región", "Salida", "Desarrollador", "Editora", "Distribuidor", "Horas", "MC", "OC"]
     has_other = any(is_digital(p) != digital for p, _ in data["platform_groups"][platform])
     lines = [HEADER, f"# {title}", "", summary, ""]
     if has_other:
@@ -222,7 +222,9 @@ def make_platform(platform, entries, data, digital):
         "| " + " | ".join(columns) + " |",
         "|" + "|".join("--:" if c in ("Horas", "MC", "OC") else "---" for c in columns) + "|",
     ]
-    blanks = len(columns) - 4  # celdas vacías entre el título del juego y sus métricas
+    # En las filas ↳ de un recopilatorio: vacías hasta el desarrollador y tras él.
+    before_dev = columns.index("Desarrollador") - 1
+    after_dev = len(columns) - columns.index("Desarrollador") - 4
     if not use_letters:
         lines += table_head
     for key in letters:
@@ -235,20 +237,23 @@ def make_platform(platform, entries, data, digital):
                 key=lambda game_id: normalized_name(data["games"].get(game_id, {}).get("title", game_id)),
             )
             name = product["product_name"] + (f" (×{count})" if count > 1 else "")
-            common = [
-                edition_label(product.get("edition", "")), product.get("region", ""),
-                product.get("release_date", ""), multi(product.get("publisher", "")),
-            ]
+            def developer(game_id):
+                return multi(data["games"].get(game_id, {}).get("developer", ""))
+
+            head = [edition_label(product.get("edition", "")), product.get("region", ""),
+                    product.get("release_date", "")]
+            tail = [multi(product.get("publisher", ""))]
             if not digital:
-                common.append(multi(product.get("distributor", "")))
+                tail.append(multi(product.get("distributor", "")))
             if len(game_ids) == 1:
-                lines.append(row(name, *common, *game_metrics(game_ids[0], platform, data["metrics"])))
+                lines.append(row(name, *head, developer(game_ids[0]), *tail,
+                                 *game_metrics(game_ids[0], platform, data["metrics"])))
                 continue
-            lines.append(row(f"**{name}**", *common, "", "", ""))
+            lines.append(row(f"**{name}**", *head, "", *tail, "", "", ""))
             for game_id in game_ids:
                 title_ = data["games"].get(game_id, {}).get("title", game_id)
-                lines.append(row(f"↳ {title_}", *([""] * blanks),
-                                 *game_metrics(game_id, platform, data["metrics"])))
+                lines.append(row(f"↳ {title_}", *([""] * before_dev), developer(game_id),
+                                 *([""] * after_dev), *game_metrics(game_id, platform, data["metrics"])))
         if use_letters:
             lines.append("")
     lines += ["", "[← Volver al catálogo](README.md)", ""]
