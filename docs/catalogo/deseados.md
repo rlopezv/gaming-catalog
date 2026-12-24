@@ -1,19 +1,16 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
 # Lista de deseos
 
-115 juegos. Ordenados por fecha de salida; sin fecha, al final.
+112 juegos. Ordenados por fecha de salida; sin fecha, al final.
 Edición vacía = estándar. «Ya tienes» avisa si ya hay en la colección algo con ese nombre.
 
-[Pendientes de recibir](#pendientes-de-recibir-5) · [PlayStation 4](#playstation-4-5) · [PlayStation 5](#playstation-5-33) · [Nintendo Switch](#nintendo-switch-63) · [Nintendo Switch 2](#nintendo-switch-2-9)
+[Pendientes de recibir](#pendientes-de-recibir-2) · [PlayStation 4](#playstation-4-5) · [PlayStation 5](#playstation-5-33) · [Nintendo Switch](#nintendo-switch-63) · [Nintendo Switch 2](#nintendo-switch-2-9)
 
-## Pendientes de recibir (5)
+## Pendientes de recibir (2)
 
 | Juego | Plataforma | Estado | Tienda | Salida | Edición | Región |
 |---|---|---|---|---|---|---|
 | ChromaGun 2: Dye Hard | Nintendo Switch 2 | Comprado | amazon.es | 2026-02-12 |  | EUR-ES |
-| Aphelion: Pioneer Edition | PlayStation 5 | Comprado | aliexpress | 2026-07-16 |  |  |
-| Sports Resort | Nintendo Switch 2 | Comprado | fnac | 2026-10-22 |  |  |
-| Planet of Lana 2 - Kindred Spirits Edition | PlayStation 5 | Comprado | miravia | 2026-10-29 |  |  |
 | Operation Highjump: The Fall of Berlin | Nintendo Switch | Reservado | amazon |  |  |  |
 
 ## PlayStation 4 (5)
