@@ -1,0 +1,160 @@
+{
+  "games": {
+    "file": "games.csv",
+    "key": "game_id",
+    "columns": ["game_id", "title", "developer"]
+  },
+  "game_platforms": {
+    "file": "game_platforms.csv",
+    "key": "game_platform_id",
+    "columns": [
+      "game_platform_id",
+      "game_id",
+      "platform",
+      "main_story_hours",
+      "metacritic",
+      "opencritic",
+      "information_quality"
+    ],
+    "references": {
+      "game_id": "games.game_id"
+    },
+    "enums": {
+      "platform": ["PS4", "PS5", "SWITCH", "SWITCH2"],
+      "information_quality": ["High", "Medium", "Low"]
+    },
+    "numeric": {
+      "main_story_hours": {"min": 0},
+      "metacritic": {"min": 0, "max": 100},
+      "opencritic": {"min": 0, "max": 100}
+    }
+  },
+  "products": {
+    "file": "products.csv",
+    "key": "product_id",
+    "columns": [
+      "product_id",
+      "product_name",
+      "platform",
+      "region",
+      "edition",
+      "release_date",
+      "format",
+      "publisher",
+      "distributor",
+      "release_type",
+      "information_quality"
+    ],
+    "enums": {
+      "platform": ["PS4", "PS5", "SWITCH", "SWITCH2"],
+      "region": [
+        "ASIA",
+        "EUR",
+        "EUR-DE",
+        "EUR-ES",
+        "EUR-FR",
+        "EUR-IT",
+        "EUR-UK",
+        "JPN",
+        "RF",
+        "USA"
+      ],
+      "format": ["Physical", "Digital"],
+      "release_type": ["Single", "Compilation"],
+      "information_quality": ["High", "Medium", "Low"]
+    },
+    "dates_iso": ["release_date"]
+  },
+  "product_games": {
+    "file": "product_games.csv",
+    "key": ["product_id", "game_id"],
+    "columns": ["product_id", "game_id", "role"],
+    "references": {
+      "product_id": "products.product_id",
+      "game_id": "games.game_id"
+    },
+    "enums": {
+      "role": ["standalone_game", "included_game"]
+    }
+  },
+  "physical_products": {
+    "file": "physical_products.csv",
+    "key": "product_id",
+    "columns": [
+      "product_id",
+      "barcode",
+      "carrier",
+      "cover_language",
+      "notes"
+    ],
+    "references": {
+      "product_id": "products.product_id"
+    }
+  },
+  "digital_products": {
+    "file": "digital_products.csv",
+    "key": "product_id",
+    "columns": [
+      "product_id",
+      "storefront",
+      "store_product_id",
+      "product_url",
+      "availability",
+      "notes"
+    ],
+    "references": {
+      "product_id": "products.product_id"
+    }
+  },
+  "owned": {
+    "file": "owned.csv",
+    "key": "owned_id",
+    "columns": [
+      "owned_id",
+      "product_id",
+      "acquired_date",
+      "condition",
+      "notes"
+    ],
+    "references": {
+      "product_id": "products.product_id"
+    },
+    "dates_iso": ["acquired_date"]
+  },
+  "wishlist": {
+    "file": "wishlist.csv",
+    "key": "wish_id",
+    "columns": [
+      "wish_id",
+      "product_name",
+      "platform",
+      "region",
+      "edition",
+      "format",
+      "release_date",
+      "availability",
+      "status",
+      "store",
+      "notes"
+    ],
+    "enums": {
+      "platform": ["PS4", "PS5", "SWITCH", "SWITCH2"],
+      "region": ["ASIA", "EUR", "EUR-DE", "EUR-ES", "EUR-FR", "EUR-IT", "EUR-UK", "JPN", "RF", "USA"],
+      "format": ["Physical", "Digital"],
+      "availability": ["OutOfPrint", "DigitalOnly"],
+      "status": ["Reserved", "Purchased"]
+    },
+    "dates_iso": ["release_date"]
+  },
+  "legacy_map": {
+    "file": "legacy_map.csv",
+    "key": ["source_file", "source_row", "entity_type", "entity_id"],
+    "columns": [
+      "source_file",
+      "source_row",
+      "entity_type",
+      "entity_id",
+      "notes"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+name: Catálogo
+
+# Valida data/ y regenera las vistas Markdown de docs/catalogo/.
+# Si las vistas cambian, la Action las sube en un commit propio.
+# Un commit hecho con GITHUB_TOKEN no vuelve a lanzar la Action.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "tools/**"
+      - ".github/workflows/catalogo.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalogo
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validar datos
+        run: python3 tools/validate_data.py
+
+      - name: Tests
+        run: python3 -m unittest discover -s tools/tests
+
+      - name: Generar Markdown
+        run: python3 tools/build_markdown.py
+
+      - name: Subir cambios en docs/
+        run: |
+          if [ -z "$(git status --porcelain -- docs/)" ]; then
+            echo "docs/ ya está al día."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A docs/
+          git commit -m "Regenera el catálogo Markdown"
+          git push

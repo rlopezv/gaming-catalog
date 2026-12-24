@@ -1,0 +1,12 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "searxng": {
+        "type": "local",
+        "command": ["python3", ".opencode/searxng_mcp.py"],
+        "codemode": false
+      }
+    }
+  }
+}

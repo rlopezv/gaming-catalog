@@ -1,0 +1,108 @@
+---
+name: Altas en la colección
+description: Mantiene la wishlist (deseos, reservas y compras pendientes de recibir); cuando el usuario ya lo tiene en la mano, lo da de alta en el catálogo con tools/receive_wish.py y cura sus datos.
+---
+
+# Altas en la colección
+
+`data/wishlist.csv` es la lista de deseos: el nombre de cada juego con la
+información básica para catalogarlo cuando llegue. No enlaza con `games.csv`
+ni `products.csv`: lo deseado puede no tener todavía edición anunciada ni
+ficha.
+
+| Columna | Significado | Al recibirlo pasa a |
+|---|---|---|
+| `product_name`, `platform` | Nombre y plataforma (obligatorios) | producto y título del juego nuevo |
+| `region`, `edition`, `format`, `release_date` | Lo que se sepa | `products.csv` |
+| `availability` | `OutOfPrint` (descatalogado) o `DigitalOnly` (sin edición física); vacío si no aplica | — |
+| `status` | Vacío = lo quiere; `Reserved` = reservado; `Purchased` = comprado. En ambos casos, pendiente de recibir | — |
+| `store` | Tienda de la reserva o la compra; solo con `status` | `owned.notes` |
+| `notes` | Libre (por ejemplo «Previsto 2026», precio, fecha del pedido) | `owned.notes` |
+
+Lo dice el usuario: «lo he reservado» → `Reserved`; «lo he comprado» →
+`Purchased`, aunque no tenga fecha de llegada. No lo deduzcas. Si la fecha de
+lanzamiento es futura, aún no ha salido. El formato por defecto es `Physical`.
+Si el usuario no indica edición, es la estándar: en la wishlist la edición
+queda vacía y en el catálogo se escribe `Standard` (lo hace `receive_wish.py`).
+
+**Solo se cataloga lo que el usuario tiene en la mano.** Hasta entonces, todo
+se queda en la wishlist.
+
+## Añadir un deseo, una reserva o una compra
+
+1. Necesitas nombre y plataforma (`PS4`, `PS5`, `SWITCH`, `SWITCH2`); si
+   falta alguno, pregunta. Lo demás, solo si el usuario lo da: no lo busques en
+   la web. Traduce a los dominios de `data/schema.json` («España» → `EUR-ES`).
+   Una fecha sin día concreto («en 2026») va vacía con «Previsto 2026» en
+   `notes`.
+2. Busca por nombre en esa plataforma, sin distinguir mayúsculas, acentos ni
+   puntuación, y con coincidencias parciales (sin subtítulo o edición):
+   - en `wishlist.csv`, si ya está deseado, reservado o comprado, y dónde;
+   - en lo que posee (`owned.csv` → `products.csv` → `product_games.csv` →
+     `games.csv`).
+   Si aparece algo, avisa antes de seguir: una segunda copia o una edición
+   distinta deben ser decisión del usuario.
+3. Si ya hay una fila para ese nombre y plataforma, actualízala (al
+   reservarlo o comprarlo, rellena `status` y `store`). Si no, añade una con `wish_id` de
+   `python3 tools/new_id.py wish --platform <PLATAFORMA>`.
+
+La hoja «Deseos» de `.data/gamelist.ods` se importa con
+`python3 tools/import_wishlist.py` (simula; `--apply` escribe). La hoja no
+distingue reserva de compra: con tienda, el script pone `Purchased` si el
+juego ya ha salido y `Reserved` si no; enseña el resultado al usuario para que
+lo corrija. Lo que ya está en el catálogo en el mismo formato no se importa: se
+lista para que el usuario diga si ya lo tiene.
+
+## Recepción («ya lo tengo», «me ha llegado»)
+
+1. Si no estaba en la wishlist (por ejemplo, comprado en tienda y llevado a
+   casa), añádelo primero como `Purchased` con su tienda.
+2. Simula: `python3 tools/receive_wish.py "<nombre o wish_id>" [--date
+   AAAA-MM-DD] [--condition "<estado>"]`. La fecha por defecto es hoy. Si es
+   un recopilatorio o pack, pregunta qué juegos incluye y pásalos con
+   `--games "<juego 1>" "<juego 2>"`.
+3. Si el usuario corrige algo de la copia que tiene (edición, región,
+   formato), actualiza antes la fila del deseo y vuelve a simular.
+4. Enseña la simulación y espera su aprobación. Después, repite el comando con
+   `--apply`.
+
+El script reutiliza el juego de esa plataforma y el producto con mismo
+nombre, región, edición y formato; crea lo que falte con calidad `Low`, añade
+la posesión y elimina el deseo. Si encuentra varios candidatos, se detiene:
+enséñaselos al usuario y resuélvelo con él.
+
+### Curación del alta
+
+La recepción no termina con el alta: cura a continuación las entidades que el
+script lista en «Para curar». Usa los IDs que imprime la ejecución con
+`--apply`; los de la simulación son aleatorios y no se escriben.
+
+1. **Datos de la copia:** si es físico, pregunta al usuario lo que solo él puede
+   ver en la caja: EAN (`barcode`), soporte (`carrier`), idioma de la carátula
+   (`cover_language`) y si edición y región son las que constan. Lo que diga se
+   escribe tal cual; si no lo sabe o la caja no lo indica, `N/D`.
+2. **Investigación:** para el resto de campos vacíos de esas entidades sigue la
+   skill `investigacion-juegos`: producto (`release_date`, `publisher`,
+   `distributor`; con fecha física y digital separadas), juego (`developer`) y
+   ficha de plataforma (`main_story_hours`, `metacritic`, `opencritic`).
+   Comprueba cada dato en la fuente original de la plataforma y región de la
+   copia. Si es un producto digital, la ficha de la tienda oficial.
+3. **Propuesta:** enseña por entidad los valores, la fuente y la confianza de
+   cada uno, y lo que quede sin confirmar. Espera aprobación.
+4. **Escritura:** aplica los valores aprobados con la skill `edicion-csv` y
+   ajusta `information_quality` de cada entidad a la certeza conseguida. Lo que
+   se investigó sin poder confirmarlo se escribe `N/D`, para no volver a
+   buscarlo.
+
+## Cancelación
+
+- Si sigue queriéndolo: vacía `status` y `store`, y anota en `notes` dónde se
+  canceló.
+- Si ya no lo quiere: elimina la fila.
+
+## Después de cualquier cambio
+
+Ejecuta `python3 tools/validate_data.py` y `python3 tools/build_markdown.py`.
+Resume las filas tocadas y, tras una recepción, lo que quedó sin confirmar:
+se puede retomar con `/curar-juegos <ID>`. No edites los CSV legacy (`games/`, `wishlist.csv` raíz) ni
+`legacy_map.csv`.

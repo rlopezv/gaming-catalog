@@ -1,0 +1,220 @@
+# Modelo CSV normalizado
+
+Los CSV de este directorio son la fuente vigente para la colección normalizada
+y las vistas Markdown. `games/` y el `wishlist.csv` de la raíz se conservan como
+fuentes legacy de la migración; no los edites durante la curación normal.
+
+El contrato está en `schema.json`. Las tablas se relacionan por identificadores:
+
+- `games.csv`: identidad del juego, una fila por juego.
+- `game_platforms.csv`: datos dependientes de plataforma, incluidas duración y
+  puntuaciones.
+- `products.csv`: lanzamiento comercial concreto en una plataforma y región.
+- `product_games.csv`: composición del producto; un producto normal enlaza un
+  juego y un pack enlaza varios.
+- `physical_products.csv` y `digital_products.csv`: atributos específicos de
+  cada formato. El formato vacío en `products.csv` representa un dato todavía
+  no confirmado; no se debe inferir ni crear una fila de detalles.
+- `owned.csv`: productos que se poseen.
+- `wishlist.csv`: deseos y compras pendientes de recibir, por nombre; no
+  enlaza con las demás tablas.
+
+`platform` usa los códigos `PS4`, `PS5`, `SWITCH` y `SWITCH2`. `region` usa
+`ASIA`, `EUR`, `EUR-DE`, `EUR-ES`, `EUR-FR`, `EUR-IT`, `EUR-UK`, `JPN`, `RF` o
+`USA`; se permite vacío cuando la región se desconoce. `EUR` es una región
+general y no equivale a una edición identificada con país (por ejemplo,
+`EUR-ES`).
+
+Los identificadores de las tablas puente no se basan en el título visible.
+Publisher, distribuidor y fecha pertenecen al producto/región. Barcode,
+soporte e idioma de carátula pertenecen al producto físico; tienda, ID y URL
+pertenecen al producto digital.
+
+La wishlist es una lista de nombres con la información básica para catalogar
+el producto cuando llegue. No enlaza con el catálogo, porque lo deseado o
+comprado puede no tener todavía edición anunciada ni ficha. Sus columnas
+`product_name`, `platform`, `region`, `edition`, `format` y `release_date` se
+llaman como en `products.csv` porque, al recibirlo,
+`tools/receive_wish.py` las copia al catálogo: reutiliza o crea juego,
+producto y detalle físico/digital, añade la posesión (con `store` y `notes`
+en sus notas) y elimina el deseo.
+
+## Diccionario de campos
+
+Las cabeceras deben coincidir exactamente con `schema.json`. Un campo vacío
+indica un dato aún sin investigar; `N/D` (no disponible), un dato que se
+investigó y no se pudo averiguar, o en el que las fuentes no coinciden. Ninguno
+de los dos se completa por inferencia. `N/D` se admite en cualquier campo salvo
+IDs, referencias, `title`, `product_name`, `platform`, `release_type`, `role` e
+`information_quality`.
+
+### `games.csv` — identidad del juego
+
+| Campo | Significado |
+|---|---|
+| `game_id` | Identificador estable del juego. |
+| `title` | Título del juego, independiente de la edición comercial. |
+| `developer` | Desarrollador o desarrolladores. |
+
+### `game_platforms.csv` — datos del juego por plataforma
+
+| Campo | Significado |
+|---|---|
+| `game_platform_id` | Identificador del registro de juego y plataforma. |
+| `game_id` | Juego al que corresponden estos datos; referencia `games.game_id`. |
+| `platform` | Plataforma de esta ficha. |
+| `main_story_hours` | Duración estimada de la historia principal, en horas. |
+| `metacritic` | Nota de Metacritic para esta plataforma, sobre 100. |
+| `opencritic` | Nota Top Critic Average de OpenCritic, sobre 100. |
+| `information_quality` | Confianza global: `High`, `Medium` o `Low`. |
+
+### `products.csv` — edición o lanzamiento comercial
+
+Cada fila representa un producto concreto. Si las versiones física y digital
+tienen distinta fecha de publicación, deben ser productos separados, cada uno
+con su `format` y `release_date`; no se debe copiar la fecha de una versión a la
+otra. También se mantienen separadas las regiones o ediciones que correspondan
+a productos distintos.
+
+| Campo | Significado |
+|---|---|
+| `product_id` | Identificador estable de la edición/producto. |
+| `product_name` | Nombre comercial del producto o pack. |
+| `platform` | Plataforma del producto. |
+| `region` | Región de esta edición. |
+| `edition` | Nombre o variante de la edición; `Standard` si no es una edición especial. |
+| `release_date` | Fecha de lanzamiento de este producto, en formato `YYYY-MM-DD`. |
+| `format` | `Physical` o `Digital`; vacío si no está confirmado. |
+| `publisher` | Publisher de esta edición. |
+| `distributor` | Distribuidor de esta edición, separado del publisher. |
+| `release_type` | `Single` para un juego o `Compilation` para un recopilatorio. |
+| `information_quality` | Confianza global: `High`, `Medium` o `Low`. |
+
+### `product_games.csv` — juegos incluidos en cada producto
+
+| Campo | Significado |
+|---|---|
+| `product_id` | Producto al que pertenece la relación; referencia `products.product_id`. |
+| `game_id` | Juego incluido; referencia `games.game_id`. |
+| `role` | `standalone_game` para el juego individual o `included_game` para un juego incluido en un pack. |
+
+La pareja `product_id` + `game_id` es única.
+
+### `physical_products.csv` — detalles de producto físico
+
+| Campo | Significado |
+|---|---|
+| `product_id` | Producto físico; referencia `products.product_id`. |
+| `barcode` | Código de barras EAN/UPC, si se conoce. |
+| `carrier` | Soporte físico, por ejemplo disco o cartucho. |
+| `cover_language` | Idioma o idiomas indicados en la carátula. |
+| `notes` | Observaciones adicionales del producto físico. |
+
+### `digital_products.csv` — detalles de producto digital
+
+| Campo | Significado |
+|---|---|
+| `product_id` | Producto digital; referencia `products.product_id`. |
+| `storefront` | Tienda o storefront donde se ofrece. |
+| `store_product_id` | Identificador del producto dentro de esa tienda. |
+| `product_url` | URL directa a la ficha del producto. |
+| `availability` | Disponibilidad conocida en la tienda. |
+| `notes` | Observaciones adicionales del producto digital. |
+
+### `owned.csv` — posesiones
+
+| Campo | Significado |
+|---|---|
+| `owned_id` | Identificador de esta posesión o copia. |
+| `product_id` | Producto poseído; referencia `products.product_id`. |
+| `acquired_date` | Fecha de adquisición, en formato `YYYY-MM-DD`. |
+| `condition` | Estado de conservación o condición de la copia. |
+| `notes` | Notas sobre esta posesión concreta. |
+
+### `wishlist.csv` — deseos
+
+| Campo | Significado |
+|---|---|
+| `wish_id` | Identificador del deseo. |
+| `product_name` | Nombre de lo que se quiere, tal como se conoce (normalmente el del producto). Texto libre; no referencia otras tablas. Obligatorio. |
+| `platform` | Plataforma. Obligatorio. |
+| `region` | Región de la edición que se quiere o se ha comprado. |
+| `edition` | Edición que se quiere o se ha comprado; vacío = estándar (al recibirlo se escribe `Standard`). |
+| `format` | `Physical` o `Digital`, si se conoce. |
+| `release_date` | Fecha de lanzamiento, si se conoce, en formato `YYYY-MM-DD`. Sin día concreto, vacía y «Previsto AAAA» en `notes`. |
+| `availability` | `OutOfPrint` (descatalogado) o `DigitalOnly` (sin edición física); vacío si no aplica. |
+| `status` | Vacío = se quiere; `Reserved` = reservado; `Purchased` = comprado. Ambos, pendientes de recibir: al recibirlo, la fila sale de la wishlist. |
+| `store` | Tienda de la reserva o la compra; solo con `status`. |
+| `notes` | Notas adicionales sobre el deseo. |
+
+`product_name` y `platform` son obligatorios. La hoja «Deseos» de
+`.data/gamelist.ods` se importa con `tools/import_wishlist.py`. La vista `deseados.md` avisa si
+ya se posee en esa plataforma un producto con ese nombre o que incluya un juego
+con ese título.
+
+### Calidad de la información
+
+No hay tabla de fuentes por campo. Cada entidad curada (`products`,
+`game_platforms`) guarda en `information_quality` la certeza de sus datos:
+`High` (copia propia, publisher o tienda oficial), `Medium` (bases de datos
+como MobyGames, IGDB, HowLongToBeat, Metacritic u OpenCritic) o `Low` (sin
+confirmar).
+
+### `legacy_map.csv` — trazabilidad de la migración
+
+| Campo | Significado |
+|---|---|
+| `source_file` | Archivo CSV de origen. |
+| `source_row` | Número de fila de origen. |
+| `entity_type` | Tipo de entidad de destino. |
+| `entity_id` | Identificador de la entidad creada o relacionada. |
+| `notes` | Decisiones o aclaraciones de la migración. |
+
+## Migración desde el catálogo legacy
+
+`tools/migrate_legacy_catalog.py` convierte `games/*.csv` y `wishlist.csv` en
+estas tablas. Por defecto solo simula; `--apply` escribe los CSV de destino y
+nunca modifica los archivos legacy. Si ya hay tablas de destino, se niega a
+sobrescribirlas salvo que se indique `--force`.
+
+La migración conserva un `legacy_map.csv` para rastrear cada fila de origen.
+Asigna identidades por título normalizado **dentro de cada plataforma**; los
+títulos iguales en distintas plataformas quedan separados para reconciliación
+manual. Las variantes de duración o puntuaciones en una misma plataforma se
+mantienen como registros distintos de `game_platforms.csv`, enlazados a su fila
+de origen.
+
+Al migrar, las regiones legacy `EUR-GER`, `EUR-ITA` y `EUT-IT` se convierten
+respectivamente en `EUR-DE`, `EUR-IT` y `EUR-IT`; los CSV legacy no se modifican.
+
+Las filas de componentes de un pack se agrupan como un solo producto poseído y
+se enlazan desde `product_games.csv`. Las filas individuales repetidas se
+mantienen como posesiones separadas. Los datos vacíos (incluido el formato) no
+se infieren; no se crean filas de detalle físico o digital si el formato no es
+conocido. Las dos filas de ejemplo de `wishlist.csv` se excluyen.
+
+La migración inicial conserva las identidades por plataforma y no reconcilia
+automáticamente títulos iguales entre plataformas. `owned.csv` refleja la
+suposición de que cada entrada del antiguo catálogo era algo poseído; revisa
+esa suposición si encuentras excepciones. El `legacy_map.csv` permite rastrear
+las filas originales durante esa revisión.
+
+Simular y revisar el resumen:
+
+```sh
+python3 tools/migrate_legacy_catalog.py
+```
+
+Probar la escritura fuera del repositorio:
+
+```sh
+python3 tools/migrate_legacy_catalog.py --apply --output /tmp/catalog-v2
+```
+
+La migración inicial ya está aplicada. No vuelvas a ejecutarla contra `data/`
+con `--force` durante la curación: eso reemplazaría los datos normalizados.
+Para una nueva migración, usa antes un directorio temporal:
+
+```sh
+python3 tools/migrate_legacy_catalog.py --apply --output /tmp/catalog-v2
+```

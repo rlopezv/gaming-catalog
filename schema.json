@@ -1,0 +1,41 @@
+{
+  "games": {
+    "path_glob": "games/*.csv",
+    "key": "Identificador",
+    "columns": ["Identificador","Título","Región","Edición","Tipo de Lanzamiento","Incluido en un pack","Fecha de Lanzamiento","Formato","Desarrollador","Publisher","Distribuidor","Duración","Metacritic","Opencritic","Calidad de información"],
+    "enums": {
+      "Tipo de Lanzamiento": ["Juego Único","Recopilatorio"],
+      "Incluido en un pack": ["Sí","No"],
+      "Formato": ["Físico","Digital"],
+      "Calidad de información": ["Alta","Media","Baja"]
+    },
+    "dates_iso": ["Fecha de Lanzamiento"],
+    "numeric": {"Duración": {"min": 0}, "Metacritic": {"min": 0, "max": 100}, "Opencritic": {"min": 0, "max": 100}}
+  },
+  "consoles": {
+    "path_glob": "consoles/*.csv",
+    "key": "Modelo",
+    "columns": ["Modelo","Fabricante","Tipo","Variante","Nº de Modelo","Región","Juegos integrados","Estado","Operativa","Completa","Notas"],
+    "enums": {
+      "Tipo": ["Sobremesa","Portátil","Híbrida","Mini recreativa","Reedición sobremesa","Mini ordenador","Mini portátil"],
+      "Juegos integrados": ["Sí","No"],
+      "Estado": ["Nuevo","Como nuevo","Bueno","Aceptable","Para reparar"],
+      "Operativa": ["Funcional","Con fallos","Averiada","Para piezas"],
+      "Completa": ["Completa en caja","Caja incompleta","Solo consola"]
+    },
+    "dates_iso": [],
+    "numeric": {}
+  },
+  "wishlist": {
+    "path_glob": "wishlist.csv",
+    "key": "Título",
+    "columns": ["Título","Plataforma","Estado","Fecha de Lanzamiento","Edición deseada","Formato","Prioridad","Notas"],
+    "enums": {
+      "Estado": ["Buscando","Próximo lanzamiento"],
+      "Formato": ["Físico","Digital"],
+      "Prioridad": ["Alta","Media","Baja"]
+    },
+    "dates_iso": ["Fecha de Lanzamiento"],
+    "numeric": {}
+  }
+}
