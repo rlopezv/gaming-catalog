@@ -1,7 +1,7 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
 # PlayStation 5 · Físico
 
-130 productos físicos.
+129 productos físicos.
 
 [Ver catálogo digital](ps5-digital.md)
 
@@ -157,10 +157,6 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Marvel Midnight Suns | Enhanced Edition | EUR-ES |  | 2K Games |  | 66 | 81 | 82 |
 | Marvel's Spiderman 2 |  | EUR-ES |  | Sony Interactive Entertainment |  | 25 | 90 | 88 |
 | Marvel's Wolverine | Regular | EUR-ES | 2026-09-15 | Sony Interactive Entertainment | Sony Interactive Entertainment |  | 77 | 78 |
-| **Metal Gear Solid Master Collection Vol. 1** |  | EUR-ES |  | Konami |  |  |  |  |
-| ↳ Metal Gear Solid |  |  |  |  |  |  |  |  |
-| ↳ Metal Gear Solid 2: Sons of Liberty |  |  |  |  |  |  |  |  |
-| ↳ Metal Gear Solid 3: Snake Eater |  |  |  |  |  |  |  |  |
 | **Metal Gear Solid: Master Collection Vol. 1** | Día Uno | EUR-ES | 2023-10-24 | Konami | Konami |  |  |  |
 | ↳ Metal Gear Solid |  |  |  |  |  |  |  |  |
 | ↳ Metal Gear Solid 2: Sons of Liberty |  |  |  |  |  |  |  |  |

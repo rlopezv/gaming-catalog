@@ -4,7 +4,7 @@
 | Plataforma | Físico | Digital | Juegos |
 |---|--:|--:|--:|
 | PlayStation 4 | [142](ps4.md) | 0 | 140 |
-| PlayStation 5 | [130](ps5.md) | [3](ps5-digital.md) | 149 |
+| PlayStation 5 | [129](ps5.md) | [3](ps5-digital.md) | 149 |
 | Nintendo Switch | [484](switch.md) | [31](switch-digital.md) | 593 |
 | Nintendo Switch 2 | [14](switch2.md) | 0 | 15 |
 

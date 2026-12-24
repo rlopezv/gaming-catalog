@@ -940,17 +940,17 @@ games/ps5.csv,94,game_platform,gp-game-ps5-marvel-s-spiderman-2-e59db8-c714230c4
 games/ps5.csv,94,product,product-ps5-marvel-s-spiderman-2-eur-es-sony-89db11955c96,Legacy product fields retained; empty format remains unknown.
 games/ps5.csv,94,owned,owned-games-ps5-csv-69684e728be1,Assumed owned because the source is the collection catalog.
 games/ps5.csv,95,game,game-ps5-metal-gear-solid-a2c33db3d2ff,Migrated; cross-platform identity is not inferred.
-games/ps5.csv,95,game_platform,gp-game-ps5-metal-gear-solid-a2c33db3d2-78b5abb68b38,Metric values retained as a distinct source variant.
-games/ps5.csv,95,product,product-ps5-metal-gear-solid-master-collecti-13046743118f,Legacy product fields retained; empty format remains unknown.
-games/ps5.csv,95,owned,owned-pack-product-ps5-metal-gear-solid-master--39f15c860aed,Assumed owned because the source is the collection catalog.
+games/ps5.csv,95,game_platform,gp-game-ps5-metal-gear-solid-a2c33db3d2-da6f3a5b7eeb,Duplicate of source rows 8-10; merged into the same entity.
+games/ps5.csv,95,product,product-ps5-metal-gear-solid-master-collecti-3e092fd74e3a,Duplicate of source rows 8-10; merged into the same entity.
+games/ps5.csv,95,owned,owned-pack-product-ps5-metal-gear-solid-master--9fc1d33840b5,Duplicate of source rows 8-10; merged into the same entity.
 games/ps5.csv,96,game,game-ps5-metal-gear-solid-2-sons-of-liber-453fa5b0c596,Migrated; cross-platform identity is not inferred.
-games/ps5.csv,96,game_platform,gp-game-ps5-metal-gear-solid-2-sons-of--f34cf476c3e7,Metric values retained as a distinct source variant.
-games/ps5.csv,96,product,product-ps5-metal-gear-solid-master-collecti-13046743118f,Legacy product fields retained; empty format remains unknown.
-games/ps5.csv,96,owned,owned-pack-product-ps5-metal-gear-solid-master--39f15c860aed,Assumed owned because the source is the collection catalog.
+games/ps5.csv,96,game_platform,gp-game-ps5-metal-gear-solid-2-sons-of--fd4e8988d5cf,Duplicate of source rows 8-10; merged into the same entity.
+games/ps5.csv,96,product,product-ps5-metal-gear-solid-master-collecti-3e092fd74e3a,Duplicate of source rows 8-10; merged into the same entity.
+games/ps5.csv,96,owned,owned-pack-product-ps5-metal-gear-solid-master--9fc1d33840b5,Duplicate of source rows 8-10; merged into the same entity.
 games/ps5.csv,97,game,game-ps5-metal-gear-solid-3-snake-eater-089bfbaa36e4,Migrated; cross-platform identity is not inferred.
-games/ps5.csv,97,game_platform,gp-game-ps5-metal-gear-solid-3-snake-ea-547feba95121,Metric values retained as a distinct source variant.
-games/ps5.csv,97,product,product-ps5-metal-gear-solid-master-collecti-13046743118f,Legacy product fields retained; empty format remains unknown.
-games/ps5.csv,97,owned,owned-pack-product-ps5-metal-gear-solid-master--39f15c860aed,Assumed owned because the source is the collection catalog.
+games/ps5.csv,97,game_platform,gp-game-ps5-metal-gear-solid-3-snake-ea-fa2420579c48,Duplicate of source rows 8-10; merged into the same entity.
+games/ps5.csv,97,product,product-ps5-metal-gear-solid-master-collecti-3e092fd74e3a,Duplicate of source rows 8-10; merged into the same entity.
+games/ps5.csv,97,owned,owned-pack-product-ps5-metal-gear-solid-master--9fc1d33840b5,Duplicate of source rows 8-10; merged into the same entity.
 games/ps5.csv,98,game,game-ps5-metal-gear-solid-snake-eater-5e433d396df1,Migrated; cross-platform identity is not inferred.
 games/ps5.csv,98,game_platform,gp-game-ps5-metal-gear-solid-snake-eate-3a27ab23bc5f,Metric values retained as a distinct source variant.
 games/ps5.csv,98,product,product-ps5-metal-gear-solid-snake-eater-eur-227ed4f50d57,Legacy product fields retained; empty format remains unknown.
