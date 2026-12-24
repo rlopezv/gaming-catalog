@@ -1,142 +1,289 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
-# Colección PS5
+# PlayStation 5
 
-Productos poseídos: **133**.
+133 productos: 59 físicos, 3 digitales y 71 sin formato confirmado.
 
-| Producto / pack | Juegos incluidos | Región | Edición | Formato y detalles | Lanzamiento | Publisher | Distribuidor | Métricas | Calidad |
-|---|---|---|---|---|---|---|---|---|---|
-| 007 First Light | 007 First Light | EUR-ES | Regular | Físico | 2026-05-27 | IO Interactive | IO Interactive | 007 First Light: MC 87, OC 87 | Medium |
-| A Plague Tale: Collection | A Plague Tale: Innocence; A Plague Tale: Requiem | EUR-ES | Steelbook | Físico | 2024-11-12 | Focus Entertainment | PLAION | A Plague Tale: Innocence: 11 h, MC 82, OC 82; A Plague Tale: Requiem: 17 h, MC 82, OC 83 | Medium |
-| A Tale of Paper: Refolded | A Tale of Paper: Refolded | USA | Standard | Físico | 2024-05-03 | Selecta Play |  | A Tale of Paper: Refolded: 2 h, MC 76, OC 73 | Medium |
-| Adventure of Samsara | Adventure of Samsara | EUR-ES | Standard | Físico | 2025-12-18 | Clear River Games |  | Adventure of Samsara: 7.5 h, MC 82, OC 68 | Medium |
-| Alan Wake 2 | Alan Wake 2 | EUR-ES | Standard | Digital | 2023-10-27 | Epic Games |  | Alan Wake 2: 19 h, MC 89, OC 89 | Medium |
-| Alone in the Dark | Alone in the Dark | EUR-ES | Standard | Físico | 2024-03-20 | THQ Nordic | THQ Nordic | Alone in the Dark: 8 h, MC 63, OC 64 | Medium |
-| ANNO 117: Pax Romana | ANNO 117: Pax Romana | EUR-ES | Standard | Físico | 2025-11-13 | Ubisoft | N/D | ANNO 117: Pax Romana: 13.5 h, MC 83, OC 83 | Medium |
-| Anno 1800 | Anno 1800 | EUR-ES | Standard | Físico | 2023-03-16 | Ubisoft |  | Anno 1800: 15.5 h, MC 83, OC 82 | Medium |
-| Antro | Antro | EUR-ES | Standard | Físico | 2025-06-27 | Selecta Play | Selecta Play | Antro: 2 h, MC 60 | Medium |
-| Aphelion | Aphelion | EUR-ES | Pioneer Edition | Físico | 2026-07-16 | DONT NOD |  | Aphelion: 7.5 h, MC 65, OC 67 | Medium |
-| Armored Core Vi Fires Of Rubicon | Armored Core Vi Fires Of Rubicon | EUR-ES | Launch Edition | Físico | 2023-08-25 | Bandai Namco Entertainment Europe | Bandai Namco Games Ibérica S.A. | Armored Core Vi Fires Of Rubicon: 29 h, MC 86, OC 85 | Medium |
-| Assassin's Creed Mirage | Assassin's Creed Mirage | EUR-ES | Standard | Físico | 2023-10-05 | Ubisoft | Ubisoft | Assassin's Creed Mirage: 16 h, MC 76, OC 76 | Medium |
-| Assassin's Creed Shadows | Assassin's Creed Shadows | EUR-ES | Standard | Físico | 2025-03-20 | Ubisoft | Ubisoft España S.A. | Assassin's Creed Shadows: 36.5 h, MC 81, OC 81 | Medium |
-| Astro Bot | Astro Bot | EUR-ES | Standard | Físico | 2024-09-06 | Sony Interactive Entertainment | Sony Interactive Entertainment | Astro Bot: 11 h, MC 94, OC 94 | Medium |
-| Aureole - Wings of Hope | Aureole - Wings of Hope | EUR-ES | Standard | Digital | 2025-05-14 | JanduSoft |  | Aureole - Wings of Hope: OC 82 | Medium |
-| Avatar: Frontiers of Pandora | Avatar: Frontiers of Pandora | EUR-ES | Standard | Físico | 2023-12-07 | Ubisoft | Ubisoft España S.A. | Avatar: Frontiers of Pandora: 23.5 h, MC 72, OC 72 | Medium |
-| Awaken - Astral Blade | Awaken - Astral Blade | EUR-ES | Tania's Edition | Físico | 2024-10-22 | Meridiem Games | Meridiem Games | Awaken - Astral Blade: 10 h, MC 64, OC 58 | Medium |
-| Awesome Pea 3 | Awesome Pea 3 | EUR-ES | Standard | Físico | 2025-08-22 | Red Art Games | Meridiem Games | Awesome Pea 3: 1.5 h | Medium |
-| Baldur's Gate 3 | Baldur's Gate 3 | RF | Deluxe Edition | Físico |  | Larian Studios |  | Baldur's Gate 3: MC 96, OC 96 | Medium |
-| Black Myth: Wukong | Black Myth: Wukong | EUR-ES | Standard | Físico | 2024-12-12 | Game Science | Meridiem Games | Black Myth: Wukong: 37.5 h, MC 76, OC 82 | Medium |
-| Blades of Fire | Blades of Fire | EUR-UK | Day 1 Edition | Físico | 2025-05-22 | 505 Games | 505 Games | Blades of Fire: 33 h, MC 71, OC 72 | Medium |
-| Blue Prince | Blue Prince | EUR-ES | Standard | Físico | 2025-11-21 | Raw Fury | Meridiem Games | Blue Prince: 18.5 h, MC 85, OC 89 | Medium |
-| Breakout Beyond | Breakout Beyond | EUR-ES | Standard | Físico | 2025-12-11 | Clear River Games |  | Breakout Beyond: 10 h, MC 75, OC 73 | Medium |
-| Civilization VII | Civilization VII | EUR-ES | Standard | Físico | 2025-02-11 | 2K |  | Civilization VII: 19 h, MC 78, OC 79 | Medium |
-| Clair Obscur: Expedition 33 | Clair Obscur: Expedition 33 | EUR-ES | Standard | Físico | 2025-04-24 | Kepler Interactive | Kepler Interactive | Clair Obscur: Expedition 33: 29.5 h, MC 92, OC 92 | Medium |
-| Cyberpunk 2077: Ultimate Edition | Cyberpunk 2077: Ultimate Edition | EUR-ES | Ultimate Edition | Físico | 2023-12-05 | CD Projekt Red |  | Cyberpunk 2077: Ultimate Edition: 40.5 h, MC 75, OC 76 | Medium |
-| CYGNI: All Guns Blazing | CYGNI: All Guns Blazing | EUR-ES | Standard | Físico | 2024-08-06 | Konami |  | CYGNI: All Guns Blazing: 2.5 h, MC 74, OC 74 | Medium |
-| Dead Space | Dead Space | EUR-ES | Standard | Físico | 2023-01-27 | Electronic Arts | Electronic Arts | Dead Space: 12 h, MC 89, OC 89 | Medium |
-| Death Stranding 2: On the Beach | Death Stranding 2: On the Beach | EUR-ES | Standard | Físico | 2025-06-26 | Sony Interactive Entertainment | Sony Interactive Entertainment | Death Stranding 2: On the Beach: 36.2 h, MC 90, OC 90 | Medium |
-| Death Stranding: Director's Cut | Death Stranding: Director's Cut | EUR-ES | Director's Cut | Físico | 2021-09-24 | Sony Interactive Entertainment | Sony Interactive Entertainment | Death Stranding: Director's Cut: 38 h, MC 85, OC 86 | Medium |
-| Deathloop | Deathloop | EUR-UK | Steel Poster Edition | Físico | 2021-09-14 | Bethesda Softworks | Bethesda Softworks | Deathloop: 16.5 h, MC 88, OC 88 | Medium |
-| Deliver At All Costs | Deliver At All Costs | EUR-ES | Standard | Digital | 2025-05-22 | Konami |  | Deliver At All Costs: MC 69, OC 71 | Medium |
-| Deliver Us The Moon | Deliver Us The Moon | EUR-ES | Standard | Físico | 2022-06-23 | Wired Productions | Wired Productions | Deliver Us The Moon: 5 h, MC 71, OC 73 | Medium |
-| Demon's Souls | Demon's Souls | EUR-ES | Standard | Físico | 2020-11-19 | Sony Interactive Entertainment | Sony Interactive Entertainment | Demon's Souls: 24 h, MC 92, OC 92 | Medium |
-| Diablo IV | Diablo IV | EUR-ES | Standard | Físico | 2023-06-06 | Blizzard Entertainment | Activision Blizzard | Diablo IV: 26 h, MC 86, OC 88 | Medium |
-| Dragon Age: The Veilguard | Dragon Age: The Veilguard | EUR-UK | Standard | Físico | 2024-10-31 | Electronic Arts | Electronic Arts | Dragon Age: The Veilguard: 28.5 h, MC 82, OC 80 | Medium |
-| Dragon's Dogma 2 | Dragon's Dogma 2 | EUR | Standard | Físico | 2024-03-22 | Capcom | PLAION | Dragon's Dogma 2: 32 h, MC 86, OC 87 | Medium |
-| Elden Ring | Elden Ring | EUR-ES | Standard | Físico | 2022-02-25 | Bandai Namco Entertainment | Bandai Namco Entertainment | Elden Ring: 60 h, MC 96, OC 95 | Medium |
-| Final Fantasy VII Rebirth | Final Fantasy VII Rebirth | EUR-ES | Standard | Físico | 2024-02-29 | Square Enix | PLAION | Final Fantasy VII Rebirth: 48.5 h, MC 92, OC 91 | Medium |
-| Final Fantasy VII Remake Intergrade | Final Fantasy VII Remake Intergrade | EUR-ES | Standard | Físico | 2021-06-10 | Square Enix | PLAION | Final Fantasy VII Remake Intergrade: 32 h, MC 89, OC 87 | Medium |
-| Final Fantasy XVI | Final Fantasy XVI | EUR-ES | Standard | Físico | 2023-06-22 | Square Enix | PLAION | Final Fantasy XVI: 38.5 h, MC 87, OC 87 | Medium |
-| Forspoken | Forspoken | EUR-ES | Standard | Físico | 2023-01-24 | Square Enix | PLAION | Forspoken: 14.5 h, MC 64, OC 66 | Medium |
-| Gears of War: Reloaded | Gears of War: Reloaded | EUR-ES | Standard | Físico | 2025-08-26 | Xbox Game Studios | PLAION | Gears of War: Reloaded: 7 h, MC 79, OC 81 | Medium |
-| Ghost of Yotei | Ghost of Yotei | EUR-ES | Standard | Físico | 2025-10-02 | Sony Interactive Entertainment |  | Ghost of Yotei: 30 h, MC 86, OC 87 | Medium |
-| Ghostwire: Tokyo | Ghostwire: Tokyo | EUR-UK | Metal Poster | Físico | 2022-03-25 | Bethesda Softworks |  | Ghostwire: Tokyo: 11 h, MC 77, OC 77 | Medium |
-| God of War Ragnarok | God of War Ragnarok | EUR-ES | Standard | Físico | 2022-11-09 | Sony Interactive Entertainment |  | God of War Ragnarok: 26.5 h, MC 94, OC 92 | Medium |
-| Gotham Knights | Gotham Knights | EUR-ES | Standard | Físico | 2022-10-20 | Warner Bros. Games | Warner Bros. Games | Gotham Knights: 17.5 h, MC 67, OC 68 | Medium |
-| Gran Turismo 7 | Gran Turismo 7 | EUR-ES | Standard | Físico | 2022-03-04 | Sony Interactive Entertainment |  | Gran Turismo 7: 25.5 h, MC 87, OC 87 | Medium |
-| Grand Theft Auto V | Grand Theft Auto V | EUR-ES | Standard | Físico | 2022-04-12 | Rockstar Games |  | Grand Theft Auto V: 32 h, MC 81, OC 92 | Medium |
-| Greedfall | Greedfall | EUR-UK | Gold Edition | Físico | 2021-06-30 | Focus Home Interactive |  | Greedfall: 23.5 h, MC 73, OC 74 | Medium |
-| GreedFall: The Dying World | GreedFall: The Dying World | EUR-ES | Retail | Físico | 2026-03-12 | Nacon | Nacon | GreedFall: The Dying World: MC 65, OC 66 | Medium |
-| Hell is Us | Hell is Us | EUR-UK | Standard | Físico | 2025-09-04 | Nacon | Nacon | Hell is Us: 22 h, OC 83 | Medium |
-| Hi-Fi Rush | Hi-Fi Rush | RF | Rhythm Edition | Físico |  | Krafton | Limited Run Games | Hi-Fi Rush: 11 h, MC 87, OC 89 | Medium |
-| Hitman: World of Assassination | HITMAN™; HITMAN™ 2; HITMAN™ III | EUR-ES | Standard | Sin confirmar |  | IO Interactive |  | HITMAN™: sin métricas; HITMAN™ 2: sin métricas; HITMAN™ III: sin métricas | Low |
-| Hogwarts Legacy | Hogwarts Legacy | EUR-ES | Standard | Sin confirmar |  | Warner Bros Games |  | Hogwarts Legacy: 45 h, MC 82, OC 84 | Low |
-| Horizon Forbidden West | Horizon Forbidden West | EUR-ES | Complete Edition | Sin confirmar | 2024-04-21 | Sony Interactive Entertainment |  | Horizon Forbidden West: 63 h, MC 88, OC 89 | Low |
-| Horizon Zero Dawn Remastered | Horizon Zero Dawn Remastered | EUR-ES | Standard | Sin confirmar |  | Sony Interactive Entertainment |  | Horizon Zero Dawn Remastered: 60 h, MC 85, OC 84 | Low |
-| Humanity | Humanity | JPN | Standard | Sin confirmar |  | Super Deluxe Games |  | Humanity: 16 h, MC 86, OC 86 | Low |
-| Humankind | Humankind | EUR-UK | Heritage Deluxe Edition | Sin confirmar |  | Sega |  | Humankind: 46 h, MC 77, OC 79 | Low |
-| Immortals Fenyx Rising | Immortals Fenyx Rising | EUR-UK | Standard | Sin confirmar |  | Ubisoft |  | Immortals Fenyx Rising: 26 h, MC 78, OC 79 | Low |
-| Indiana Jones y el Gran Círculo | Indiana Jones y el Gran Círculo | EUR-ES | Standard | Sin confirmar | 2025-04-17 | Bethesta |  | Indiana Jones y el Gran Círculo: 26 h, MC 88, OC 87 | Low |
-| Jusant | Jusant | EUR-ES | Standard | Sin confirmar |  | Don't Nod |  | Jusant: 6 h, MC 85, OC 84 | Low |
-| Kong: Survivor Instinct | Kong: Survivor Instinct | EUR-ES | Titans Edition | Sin confirmar |  | 7Levels |  | Kong: Survivor Instinct: 8 h, MC 57, OC 63 | Low |
-| Legacy of Kain: Defiance Remastered | Legacy of Kain: Defiance Remastered | EUR-ES | Regular | Físico | 2026-11-13 | Crystal Dynamics | PLAION | Legacy of Kain: Defiance Remastered: 10.0 h, MC 70, OC 67 | Medium |
-| Legacy of Kain: Soul Reaver 1 & 2 Remastered | Legacy of Kain: Soul Reaver 1 & 2 Remastered | EUR-ES | Standard | Sin confirmar | 2025-06-13 | Aspyr |  | Legacy of Kain: Soul Reaver 1 & 2 Remastered: 22 h, MC 65, OC 75 | Low |
-| Lies of P | Lies of P | EUR-ES | Standard | Sin confirmar |  | Neowiz |  | Lies of P: 36 h, MC 80, OC 82 | Low |
-| Life is Strange Collection | Life is Strange 2; Life is Strange Remastered; Life is Strange: Before the Storm Remastered; Life is Strange: Double Exposure; Life is Strange: True Colors | EUR-ES | Standard | Sin confirmar |  | Square Enix |  | Life is Strange 2: sin métricas; Life is Strange Remastered: sin métricas; Life is Strange: Before the Storm Remastered: sin métricas; Life is Strange: Double Exposure: sin métricas; Life is Strange: True Colors: sin métricas | Low |
-| Like a Dragon Gaiden: The Man Who Erased His Name | Like a Dragon Gaiden: The Man Who Erased His Name | ASIA | Standard | Sin confirmar | 2023-11-09 | Sega |  | Like a Dragon Gaiden: The Man Who Erased His Name: 22 h, MC 78, OC 79 | Low |
-| Like a Dragon Infinite Wealth | Like a Dragon Infinite Wealth | EUR-ES | Standard | Sin confirmar |  | Sega |  | Like a Dragon Infinite Wealth: 84 h, MC 89, OC 90 | Low |
-| Like a Dragon ISHIN | Like a Dragon ISHIN | EUR-ES | Launch Edition | Sin confirmar |  | Sega |  | Like a Dragon ISHIN: 45 h, MC 81, OC 81 | Low |
-| Like a Dragon: Pirate Yakuza in Hawaii | Like a Dragon: Pirate Yakuza in Hawaii | EUR-ES | Standard | Sin confirmar | 2025-02-21 | Sega |  | Like a Dragon: Pirate Yakuza in Hawaii: 40 h, MC 79, OC 81 | Low |
-| Lords Of The Fallen | Lords Of The Fallen | EUR-ES | Standard | Sin confirmar |  | CI Games |  | Lords Of The Fallen: 45 h, MC 70, OC 73 | Low |
-| Lost Soul Aside | Lost Soul Aside | EUR-ES | Standard | Físico | 2025-08-29 | Sony Interactive Entertainment | Sony Interactive Entertainment | Lost Soul Aside: 18.5 h, MC 62, OC 63 | Medium |
-| Mafia The Old Country | Mafia The Old Country | EUR-ES | Standard | Sin confirmar |  | 2K Games |  | Mafia The Old Country: 25 h, MC 73, OC 73 | Low |
-| Marvel Midnight Suns | Marvel Midnight Suns | EUR-ES | Enhanced Edition | Sin confirmar |  | 2K Games |  | Marvel Midnight Suns: 66 h, MC 81, OC 82 | Low |
-| Marvel's Spiderman 2 | Marvel's Spiderman 2 | EUR-ES | Standard | Sin confirmar |  | Sony Interactive Entertainment |  | Marvel's Spiderman 2: 25 h, MC 90, OC 88 | Low |
-| Marvel's Wolverine | Marvel's Wolverine | EUR-ES | Regular | Físico | 2026-09-15 | Sony Interactive Entertainment | Sony Interactive Entertainment | Marvel's Wolverine: MC 77, OC 78 | Medium |
-| Metal Gear Solid Master Collection Vol. 1 | Metal Gear Solid; Metal Gear Solid 2: Sons of Liberty; Metal Gear Solid 3: Snake Eater | EUR-ES | Standard | Sin confirmar |  | Konami |  | Metal Gear Solid: sin métricas (variantes); Metal Gear Solid 2: Sons of Liberty: sin métricas (variantes); Metal Gear Solid 3: Snake Eater: sin métricas (variantes) | Low |
-| Metal Gear Solid △ Snake Eater | Metal Gear Solid △ Snake Eater | EUR-ES | Standard | Sin confirmar | 2025-08-28 | Konami |  | Metal Gear Solid △ Snake Eater: 20 h, MC 85, OC 86 | Low |
-| Metal Gear Solid: Master Collection Vol. 1 | Metal Gear Solid; Metal Gear Solid 2: Sons of Liberty; Metal Gear Solid 3: Snake Eater | EUR-ES | Día Uno | Físico | 2023-10-24 | Konami | Konami | Metal Gear Solid: sin métricas (variantes); Metal Gear Solid 2: Sons of Liberty: sin métricas (variantes); Metal Gear Solid 3: Snake Eater: sin métricas (variantes) | Medium |
-| Metal Gear Solid: Master Collection Vol. 2 | Metal Gear Solid 4: Guns of the Patriots; Metal Gear Solid: Peace Walker; Metal Gear: Ghost Babel | EUR-ES | Standard | Físico | 2026-08-27 | Konami | Konami | Metal Gear Solid 4: Guns of the Patriots: sin métricas; Metal Gear Solid: Peace Walker: sin métricas; Metal Gear: Ghost Babel: sin métricas | Medium |
-| Metaphor: ReFantazio | Metaphor: ReFantazio | EUR-ES | Standard | Sin confirmar |  | Sega |  | Metaphor: ReFantazio: 100 h, MC 94, OC 93 | Low |
-| Mortal Kombat 1 | Mortal Kombat 1 | EUR-ES | Standard | Sin confirmar |  | Warner Bros Games |  | Mortal Kombat 1: 16 h, MC 83, OC 84 | Low |
-| Ninja Gaiden 4 | Ninja Gaiden 4 | EUR-ES | Standard | Sin confirmar | 2025-10-21 |  |  | Ninja Gaiden 4: 30 h, MC 80, OC 82 | Low |
-| Nioh Collection | Nioh 2 Remastered: Complete Edition; Nioh Remastered: Complete Edition | EUR-ES | Standard | Sin confirmar |  | Sony Interactive Entertainment; Koei Tecmo |  | Nioh 2 Remastered: Complete Edition: sin métricas; Nioh Remastered: Complete Edition: sin métricas | Low |
-| Planet of Lana II: Children of the Leaf | Planet of Lana II: Children of the Leaf | EUR-ES | Kindred Spirits Edition | Físico | 2026-10-29 | Thunderful Publishing | Microids | Planet of Lana II: Children of the Leaf: 6.5 h, MC 83, OC 82 | Medium |
-| Power Wash | Power Wash | EUR-ES | Standard | Sin confirmar |  | Square Enix |  | Power Wash: 50 h, MC 84, OC 77 | Low |
-| Pragmata | Pragmata | EUR-ES | Standard | Sin confirmar |  | Capcom |  | Pragmata: 20 h, MC 85, OC 86 | Low |
-| Prince of Persia: The Lost Crown | Prince of Persia: The Lost Crown | EUR-ES | Standard | Sin confirmar |  | Ubisoft |  | Prince of Persia: The Lost Crown: 25 h, MC 86, OC 87 | Low |
-| Ratchet & Clank: Una Dimensión Aparte | Ratchet & Clank: Una Dimensión Aparte | EUR-ES | Standard | Sin confirmar |  | Sony Interactive Entertainment |  | Ratchet & Clank: Una Dimensión Aparte: 15 h, MC 88, OC 88 | Low |
-| Recompile | Recompile | EUR-ES | Limited Edition | Sin confirmar |  | Mindscape |  | Recompile: 7 h, MC 56, OC 54 | Low |
-| Resonance: A Plague Tale Legacy | Resonance: A Plague Tale Legacy | EUR-ES | Regular | Físico | 2026-08-27 | Focus Entertainment | Focus Entertainment | Resonance: A Plague Tale Legacy: 11.5 h, MC 80, OC 81 | Medium |
-| Returnal | Returnal | EUR-ES | Standard | Sin confirmar |  | Sony Interactive Entertainment |  | Returnal: 31 h, MC 86, OC 86 | Low |
-| Rise of the Ronin | Rise of the Ronin | EUR-ES | Standard | Sin confirmar |  | Sony Interactive Entertainment |  | Rise of the Ronin: 53 h, MC 76, OC 77 | Low |
-| Robocop | Robocop | EUR-FR | Standard | Sin confirmar |  | Nacon |  | Robocop: 16 h, MC 72, OC 73 | Low |
-| RoboCop: Rogue City - Unfinished Business | RoboCop: Rogue City - Unfinished Business | EUR-ES | Standard | Sin confirmar | 2025-05-17 | Nacon |  | RoboCop: Rogue City - Unfinished Business: 35 h, MC 74, OC 76 | Low |
-| Sackboy: Una Aventura a lo Grande | Sackboy: Una Aventura a lo Grande | EUR-ES | Standard | Sin confirmar |  | Sony Interactive Entertainment |  | Sackboy: Una Aventura a lo Grande: 17 h, MC 79, OC 80 | Low |
-| Sand Land | Sand Land | EUR-ES | Standard | Sin confirmar | 2024-04-26 | Bandai Namco |  | Sand Land: 40 h, MC 71, OC 74 | Low |
-| Scarlet Nexus | Scarlet Nexus | EUR-UK | Standard | Sin confirmar |  | Bandai Namco |  | Scarlet Nexus: 36 h, MC 80, OC 79 | Low |
-| Shadow Gambit: The Cursed Crew | Shadow Gambit: The Cursed Crew | EUR-ES | Complete Edition | Físico | 2026-06-24 | Strictly Limited Games | Strictly Limited Games | Shadow Gambit: The Cursed Crew: 26.2 h, MC 85, OC 85 | Medium |
-| Skull & Bones | Skull & Bones | EUR-ES | Limited Edition | Sin confirmar |  | Ubisoft |  | Skull & Bones: 38 h, MC 59, OC 60 | Low |
-| Slave Zero X | Slave Zero X | EUR-ES | Standard | Sin confirmar |  | Ziggurat Interactive |  | Slave Zero X: 11 h, MC 69, OC 69 | Low |
-| Star Wars Jedi: Survivor | Star Wars Jedi: Survivor | EUR-ES | Standard | Sin confirmar |  | Electronic Arts |  | Star Wars Jedi: Survivor: 34 h, MC 85, OC 84 | Low |
-| Star Wars Outlaws | Star Wars Outlaws | EUR-ES | Standard | Sin confirmar |  | Ubisoft |  | Star Wars Outlaws: 35 h, MC 75, OC 75 | Low |
-| Starfield | Starfield | EUR-ES | Standard | Sin confirmar |  | Bethesda |  | Starfield: 80 h, MC 80, OC 85 | Low |
-| Steelrising | Steelrising | EUR-ES | Standard | Sin confirmar |  | Nacon |  | Steelrising: 22 h, MC 72, OC 71 | Low |
-| Stellar Blade | Stellar Blade | EUR-ES | Standard | Sin confirmar | 2024-04-26 | Sony Interactive Entertainment |  | Stellar Blade: 38 h, MC 81, OC 81 | Low |
-| Stray | Stray | EUR-ES | Standard | Sin confirmar |  | Anapurna Interactive |  | Stray: 7 h, MC 80, OC 84 | Low |
-| Street Fighter 6 | Street Fighter 6 | EUR-ES | Lenticular | Sin confirmar |  | Capcom |  | Street Fighter 6: 33 h, MC 87, OC 91 | Low |
-| Tekken 8 | Tekken 8 | EUR-ES | Standard | Sin confirmar | 2024-01-26 | Bandai Namco |  | Tekken 8: 11 h, MC 90, OC 90 | Low |
-| The Adventures of Elliot: The Millennium Tales | The Adventures of Elliot: The Millennium Tales | EUR-ES | Standard | Físico | 2026-06-18 | Square Enix | Square Enix | The Adventures of Elliot: The Millennium Tales: 18.2 h, MC 78, OC 80 | Medium |
-| The Alters | The Alters | EUR-ES | Standard | Sin confirmar | 2025-07-18 | 11 bit studios |  | The Alters: 25 h, MC 83, OC 86 | Low |
-| The Callisto Protocol | The Callisto Protocol | EUR-UK | Standard | Sin confirmar |  | Krafton |  | The Callisto Protocol: 12 h, MC 69, OC 67 | Low |
-| The Devil Within Satgat | The Devil Within Satgat | EUR-ES | Standard | Sin confirmar | 2025-07-02 | Selecta Play |  | The Devil Within Satgat: 15 h | Low |
-| The Elder Scrolls IV: Oblivion Remastered | The Elder Scrolls IV: Oblivion Remastered | EUR-ES | Standard | Sin confirmar | 2025-10-13 | Bethesda |  | The Elder Scrolls IV: Oblivion Remastered: 80 h, MC 82, OC 82 | Low |
-| The Invincible | The Invincible | EUR-ES | Standard | Sin confirmar |  | 11 Bit Studios |  | The Invincible: 8 h, MC 71, OC 73 | Low |
-| The Last Of Us Parte I | The Last Of Us Parte I | EUR-ES | Standard | Sin confirmar | 2022-09-02 | Sony Interactive Entertainment |  | The Last Of Us Parte I: 15 h, MC 89, OC 89 | Low |
-| The Last of Us: Parte II Remastered | The Last of Us: Parte II Remastered | EUR-ES | Standard | Sin confirmar | 2024-01-19 | Sony Interactive Entertainment |  | The Last of Us: Parte II Remastered: 24 h, MC 90, OC 90 | Low |
-| The Precinct | The Precinct | EUR-ES | Standard | Sin confirmar | 2025-05-13 | Kwalee; Microids |  | The Precinct: 13 h, MC 66, OC 70 | Low |
-| The Talos Principle 2 | The Talos Principle 2 | EUR-ES | Standard | Sin confirmar |  | Devolver Digital |  | The Talos Principle 2: 31 h, MC 90, OC 89 | Low |
-| The Thaumaturge | The Thaumaturge | EUR-ES | Standard | Sin confirmar |  | 11 Bit Studios |  | The Thaumaturge: 26 h, MC 82, OC 76 | Low |
-| Tomb Raider I-III Remastered | Tomb Raider; Tomb Raider II; Tomb Raider III | EUR-ES | Standard | Sin confirmar |  | Aspyr |  | Tomb Raider: sin métricas; Tomb Raider II: sin métricas; Tomb Raider III: sin métricas | Low |
-| Tomb Raider IV-VI Remastered | Tomb Raider: Chronicles; Tomb Raider: The Angel of Darkness; Tomb Raider: The Last Revelation | EUR-ES | Standard | Sin confirmar |  | Aspyr |  | Tomb Raider: Chronicles: sin métricas; Tomb Raider: The Angel of Darkness: sin métricas; Tomb Raider: The Last Revelation: sin métricas | Low |
-| Ultros | Ultros | EUR-ES | Deluxe Edition | Sin confirmar |  | Kepler Interactive |  | Ultros: 20 h, MC 79, OC 79 | Low |
-| Unbound: Worlds Apart | Unbound: Worlds Apart | EUR-UK | Standard | Sin confirmar |  | Digerati |  | Unbound: Worlds Apart: 8 h, MC 78, OC 77 | Low |
-| Uncharted: Legacy of Thieves Collection | Uncharted 4: A Thief's End; Uncharted: The Lost Legacy | EUR-ES | Standard | Sin confirmar |  | Sony Interactive Entertainment |  | Uncharted 4: A Thief's End: sin métricas; Uncharted: The Lost Legacy: sin métricas | Low |
-| Warhammer 40000 Space Marine 2 | Warhammer 40000 Space Marine 2 | EUR-ES | Standard | Sin confirmar | 2024-09-09 | Focus Home Interactive |  | Warhammer 40000 Space Marine 2: 16 h, MC 80, OC 81 | Low |
-| Wild Hearts | Wild Hearts | EUR-ES | Standard | Sin confirmar |  | Electronic Arts |  | Wild Hearts: 52 h, MC 79, OC 78 | Low |
-| Wo Long: Fallen Dynasty | Wo Long: Fallen Dynasty | EUR-ES | Standard | Sin confirmar |  | Koei Tecmo |  | Wo Long: Fallen Dynasty: 35 h, MC 80, OC 81 | Low |
-| Yakuza 0 Director’s Cut | Yakuza 0 Director’s Cut | EUR-UK | Standard | Sin confirmar | 2025-12-08 | Sega |  | Yakuza 0 Director’s Cut: 60 h, MC 85, OC 87 | Low |
-| Yakuza Kiwami 1+2 | Yakuza Kiwami 1+2 | USA | Standard | Sin confirmar |  | Sega |  | Yakuza Kiwami 1+2: sin métricas | Low |
-| Yakuza Kiwami 3 + Dark Ties | Yakuza Kiwami 3 + Dark Ties | EUR-ES | Standard | Sin confirmar |  | Sega |  | Yakuza Kiwami 3 + Dark Ties: 20 h, MC 79, OC 75 | Low |
-| Zapling Bygone | Zapling Bygone | EUR-ES | Deluxe Edition | Sin confirmar |  | Jandusoft |  | Zapling Bygone: 6 h, MC 73 | Low |
+Edición vacía = estándar. Horas = historia principal (HowLongToBeat).
+Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 
-[Volver al índice](README.md)
+[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [W](#w) · [Y](#y) · [Z](#z) · [0-9](#0-9)
+
+## A
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| **A Plague Tale: Collection** | Físico | Steelbook | EUR-ES | 2024-11-12 | Focus Entertainment | PLAION |  |  |  |
+| ↳ A Plague Tale: Innocence |  |  |  |  |  |  | 11 | 82 | 82 |
+| ↳ A Plague Tale: Requiem |  |  |  |  |  |  | 17 | 82 | 83 |
+| A Tale of Paper: Refolded | Físico |  | USA | 2024-05-03 | Selecta Play |  | 2 | 76 | 73 |
+| Adventure of Samsara | Físico |  | EUR-ES | 2025-12-18 | Clear River Games |  | 7.5 | 82 | 68 |
+| Alan Wake 2 | Digital |  | EUR-ES | 2023-10-27 | Epic Games |  | 19 | 89 | 89 |
+| Alone in the Dark | Físico |  | EUR-ES | 2024-03-20 | THQ Nordic | THQ Nordic | 8 | 63 | 64 |
+| ANNO 117: Pax Romana | Físico |  | EUR-ES | 2025-11-13 | Ubisoft | N/D | 13.5 | 83 | 83 |
+| Anno 1800 | Físico |  | EUR-ES | 2023-03-16 | Ubisoft |  | 15.5 | 83 | 82 |
+| Antro | Físico |  | EUR-ES | 2025-06-27 | Selecta Play | Selecta Play | 2 | 60 |  |
+| Aphelion | Físico | Pioneer Edition | EUR-ES | 2026-07-16 | DONT NOD |  | 7.5 | 65 | 67 |
+| Armored Core Vi Fires Of Rubicon | Físico | Launch Edition | EUR-ES | 2023-08-25 | Bandai Namco Entertainment Europe | Bandai Namco Games Ibérica S.A. | 29 | 86 | 85 |
+| Assassin's Creed Mirage | Físico |  | EUR-ES | 2023-10-05 | Ubisoft | Ubisoft | 16 | 76 | 76 |
+| Assassin's Creed Shadows | Físico |  | EUR-ES | 2025-03-20 | Ubisoft | Ubisoft España S.A. | 36.5 | 81 | 81 |
+| Astro Bot | Físico |  | EUR-ES | 2024-09-06 | Sony Interactive Entertainment | Sony Interactive Entertainment | 11 | 94 | 94 |
+| Aureole - Wings of Hope | Digital |  | EUR-ES | 2025-05-14 | JanduSoft |  |  |  | 82 |
+| Avatar: Frontiers of Pandora | Físico |  | EUR-ES | 2023-12-07 | Ubisoft | Ubisoft España S.A. | 23.5 | 72 | 72 |
+| Awaken - Astral Blade | Físico | Tania's Edition | EUR-ES | 2024-10-22 | Meridiem Games | Meridiem Games | 10 | 64 | 58 |
+| Awesome Pea 3 | Físico |  | EUR-ES | 2025-08-22 | Red Art Games | Meridiem Games | 1.5 |  |  |
+
+## B
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Baldur's Gate 3 | Físico | Deluxe Edition | RF |  | Larian Studios |  |  | 96 | 96 |
+| Black Myth: Wukong | Físico |  | EUR-ES | 2024-12-12 | Game Science | Meridiem Games | 37.5 | 76 | 82 |
+| Blades of Fire | Físico | Day 1 Edition | EUR-UK | 2025-05-22 | 505 Games | 505 Games | 33 | 71 | 72 |
+| Blue Prince | Físico |  | EUR-ES | 2025-11-21 | Raw Fury | Meridiem Games | 18.5 | 85 | 89 |
+| Breakout Beyond | Físico |  | EUR-ES | 2025-12-11 | Clear River Games |  | 10 | 75 | 73 |
+
+## C
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Civilization VII | Físico |  | EUR-ES | 2025-02-11 | 2K |  | 19 | 78 | 79 |
+| Clair Obscur: Expedition 33 | Físico |  | EUR-ES | 2025-04-24 | Kepler Interactive | Kepler Interactive | 29.5 | 92 | 92 |
+| Cyberpunk 2077: Ultimate Edition | Físico | Ultimate Edition | EUR-ES | 2023-12-05 | CD Projekt Red |  | 40.5 | 75 | 76 |
+| CYGNI: All Guns Blazing | Físico |  | EUR-ES | 2024-08-06 | Konami |  | 2.5 | 74 | 74 |
+
+## D
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Dead Space | Físico |  | EUR-ES | 2023-01-27 | Electronic Arts | Electronic Arts | 12 | 89 | 89 |
+| Death Stranding 2: On the Beach | Físico |  | EUR-ES | 2025-06-26 | Sony Interactive Entertainment | Sony Interactive Entertainment | 36.2 | 90 | 90 |
+| Death Stranding: Director's Cut | Físico | Director's Cut | EUR-ES | 2021-09-24 | Sony Interactive Entertainment | Sony Interactive Entertainment | 38 | 85 | 86 |
+| Deathloop | Físico | Steel Poster Edition | EUR-UK | 2021-09-14 | Bethesda Softworks | Bethesda Softworks | 16.5 | 88 | 88 |
+| Deliver At All Costs | Digital |  | EUR-ES | 2025-05-22 | Konami |  |  | 69 | 71 |
+| Deliver Us The Moon | Físico |  | EUR-ES | 2022-06-23 | Wired Productions | Wired Productions | 5 | 71 | 73 |
+| Demon's Souls | Físico |  | EUR-ES | 2020-11-19 | Sony Interactive Entertainment | Sony Interactive Entertainment | 24 | 92 | 92 |
+| Diablo IV | Físico |  | EUR-ES | 2023-06-06 | Blizzard Entertainment | Activision Blizzard | 26 | 86 | 88 |
+| Dragon Age: The Veilguard | Físico |  | EUR-UK | 2024-10-31 | Electronic Arts | Electronic Arts | 28.5 | 82 | 80 |
+| Dragon's Dogma 2 | Físico |  | EUR | 2024-03-22 | Capcom | PLAION | 32 | 86 | 87 |
+
+## E
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Elden Ring | Físico |  | EUR-ES | 2022-02-25 | Bandai Namco Entertainment | Bandai Namco Entertainment | 60 | 96 | 95 |
+
+## F
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Final Fantasy VII Rebirth | Físico |  | EUR-ES | 2024-02-29 | Square Enix | PLAION | 48.5 | 92 | 91 |
+| Final Fantasy VII Remake Intergrade | Físico |  | EUR-ES | 2021-06-10 | Square Enix | PLAION | 32 | 89 | 87 |
+| Final Fantasy XVI | Físico |  | EUR-ES | 2023-06-22 | Square Enix | PLAION | 38.5 | 87 | 87 |
+| Forspoken | Físico |  | EUR-ES | 2023-01-24 | Square Enix | PLAION | 14.5 | 64 | 66 |
+
+## G
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Gears of War: Reloaded | Físico |  | EUR-ES | 2025-08-26 | Xbox Game Studios | PLAION | 7 | 79 | 81 |
+| Ghost of Yotei | Físico |  | EUR-ES | 2025-10-02 | Sony Interactive Entertainment |  | 30 | 86 | 87 |
+| Ghostwire: Tokyo | Físico | Metal Poster | EUR-UK | 2022-03-25 | Bethesda Softworks |  | 11 | 77 | 77 |
+| God of War Ragnarok | Físico |  | EUR-ES | 2022-11-09 | Sony Interactive Entertainment |  | 26.5 | 94 | 92 |
+| Gotham Knights | Físico |  | EUR-ES | 2022-10-20 | Warner Bros. Games | Warner Bros. Games | 17.5 | 67 | 68 |
+| Gran Turismo 7 | Físico |  | EUR-ES | 2022-03-04 | Sony Interactive Entertainment |  | 25.5 | 87 | 87 |
+| Grand Theft Auto V | Físico |  | EUR-ES | 2022-04-12 | Rockstar Games |  | 32 | 81 | 92 |
+| Greedfall | Físico | Gold Edition | EUR-UK | 2021-06-30 | Focus Home Interactive |  | 23.5 | 73 | 74 |
+| GreedFall: The Dying World | Físico | Retail | EUR-ES | 2026-03-12 | Nacon | Nacon |  | 65 | 66 |
+
+## H
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Hell is Us | Físico |  | EUR-UK | 2025-09-04 | Nacon | Nacon | 22 |  | 83 |
+| Hi-Fi Rush | Físico | Rhythm Edition | RF |  | Krafton | Limited Run Games | 11 | 87 | 89 |
+| **Hitman: World of Assassination** |  |  | EUR-ES |  | IO Interactive |  |  |  |  |
+| ↳ HITMAN™ |  |  |  |  |  |  |  |  |  |
+| ↳ HITMAN™ 2 |  |  |  |  |  |  |  |  |  |
+| ↳ HITMAN™ III |  |  |  |  |  |  |  |  |  |
+| Hogwarts Legacy |  |  | EUR-ES |  | Warner Bros Games |  | 45 | 82 | 84 |
+| Horizon Forbidden West |  | Complete Edition | EUR-ES | 2024-04-21 | Sony Interactive Entertainment |  | 63 | 88 | 89 |
+| Horizon Zero Dawn Remastered |  |  | EUR-ES |  | Sony Interactive Entertainment |  | 60 | 85 | 84 |
+| Humanity |  |  | JPN |  | Super Deluxe Games |  | 16 | 86 | 86 |
+| Humankind |  | Heritage Deluxe Edition | EUR-UK |  | Sega |  | 46 | 77 | 79 |
+
+## I
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Immortals Fenyx Rising |  |  | EUR-UK |  | Ubisoft |  | 26 | 78 | 79 |
+| Indiana Jones y el Gran Círculo |  |  | EUR-ES | 2025-04-17 | Bethesta |  | 26 | 88 | 87 |
+
+## J
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Jusant |  |  | EUR-ES |  | Don't Nod |  | 6 | 85 | 84 |
+
+## K
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Kong: Survivor Instinct |  | Titans Edition | EUR-ES |  | 7Levels |  | 8 | 57 | 63 |
+
+## L
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Legacy of Kain: Defiance Remastered | Físico | Regular | EUR-ES | 2026-11-13 | Crystal Dynamics | PLAION | 10 | 70 | 67 |
+| Legacy of Kain: Soul Reaver 1 & 2 Remastered |  |  | EUR-ES | 2025-06-13 | Aspyr |  | 22 | 65 | 75 |
+| Lies of P |  |  | EUR-ES |  | Neowiz |  | 36 | 80 | 82 |
+| **Life is Strange Collection** |  |  | EUR-ES |  | Square Enix |  |  |  |  |
+| ↳ Life is Strange 2 |  |  |  |  |  |  |  |  |  |
+| ↳ Life is Strange: Before the Storm Remastered |  |  |  |  |  |  |  |  |  |
+| ↳ Life is Strange: Double Exposure |  |  |  |  |  |  |  |  |  |
+| ↳ Life is Strange Remastered |  |  |  |  |  |  |  |  |  |
+| ↳ Life is Strange: True Colors |  |  |  |  |  |  |  |  |  |
+| Like a Dragon Gaiden: The Man Who Erased His Name |  |  | ASIA | 2023-11-09 | Sega |  | 22 | 78 | 79 |
+| Like a Dragon Infinite Wealth |  |  | EUR-ES |  | Sega |  | 84 | 89 | 90 |
+| Like a Dragon ISHIN |  | Launch Edition | EUR-ES |  | Sega |  | 45 | 81 | 81 |
+| Like a Dragon: Pirate Yakuza in Hawaii |  |  | EUR-ES | 2025-02-21 | Sega |  | 40 | 79 | 81 |
+| Lords Of The Fallen |  |  | EUR-ES |  | CI Games |  | 45 | 70 | 73 |
+| Lost Soul Aside | Físico |  | EUR-ES | 2025-08-29 | Sony Interactive Entertainment | Sony Interactive Entertainment | 18.5 | 62 | 63 |
+
+## M
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Mafia The Old Country |  |  | EUR-ES |  | 2K Games |  | 25 | 73 | 73 |
+| Marvel Midnight Suns |  | Enhanced Edition | EUR-ES |  | 2K Games |  | 66 | 81 | 82 |
+| Marvel's Spiderman 2 |  |  | EUR-ES |  | Sony Interactive Entertainment |  | 25 | 90 | 88 |
+| Marvel's Wolverine | Físico | Regular | EUR-ES | 2026-09-15 | Sony Interactive Entertainment | Sony Interactive Entertainment |  | 77 | 78 |
+| **Metal Gear Solid Master Collection Vol. 1** |  |  | EUR-ES |  | Konami |  |  |  |  |
+| ↳ Metal Gear Solid |  |  |  |  |  |  |  |  |  |
+| ↳ Metal Gear Solid 2: Sons of Liberty |  |  |  |  |  |  |  |  |  |
+| ↳ Metal Gear Solid 3: Snake Eater |  |  |  |  |  |  |  |  |  |
+| **Metal Gear Solid: Master Collection Vol. 1** | Físico | Día Uno | EUR-ES | 2023-10-24 | Konami | Konami |  |  |  |
+| ↳ Metal Gear Solid |  |  |  |  |  |  |  |  |  |
+| ↳ Metal Gear Solid 2: Sons of Liberty |  |  |  |  |  |  |  |  |  |
+| ↳ Metal Gear Solid 3: Snake Eater |  |  |  |  |  |  |  |  |  |
+| **Metal Gear Solid: Master Collection Vol. 2** | Físico |  | EUR-ES | 2026-08-27 | Konami | Konami |  |  |  |
+| ↳ Metal Gear: Ghost Babel |  |  |  |  |  |  |  |  |  |
+| ↳ Metal Gear Solid 4: Guns of the Patriots |  |  |  |  |  |  |  |  |  |
+| ↳ Metal Gear Solid: Peace Walker |  |  |  |  |  |  |  |  |  |
+| Metal Gear Solid △ Snake Eater |  |  | EUR-ES | 2025-08-28 | Konami |  | 20 | 85 | 86 |
+| Metaphor: ReFantazio |  |  | EUR-ES |  | Sega |  | 100 | 94 | 93 |
+| Mortal Kombat 1 |  |  | EUR-ES |  | Warner Bros Games |  | 16 | 83 | 84 |
+
+## N
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Ninja Gaiden 4 |  |  | EUR-ES | 2025-10-21 |  |  | 30 | 80 | 82 |
+| **Nioh Collection** |  |  | EUR-ES |  | Sony Interactive Entertainment<br>Koei Tecmo |  |  |  |  |
+| ↳ Nioh 2 Remastered: Complete Edition |  |  |  |  |  |  |  |  |  |
+| ↳ Nioh Remastered: Complete Edition |  |  |  |  |  |  |  |  |  |
+
+## P
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Planet of Lana II: Children of the Leaf | Físico | Kindred Spirits Edition | EUR-ES | 2026-10-29 | Thunderful Publishing | Microids | 6.5 | 83 | 82 |
+| Power Wash |  |  | EUR-ES |  | Square Enix |  | 50 | 84 | 77 |
+| Pragmata |  |  | EUR-ES |  | Capcom |  | 20 | 85 | 86 |
+| Prince of Persia: The Lost Crown |  |  | EUR-ES |  | Ubisoft |  | 25 | 86 | 87 |
+
+## R
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Ratchet & Clank: Una Dimensión Aparte |  |  | EUR-ES |  | Sony Interactive Entertainment |  | 15 | 88 | 88 |
+| Recompile |  | Limited Edition | EUR-ES |  | Mindscape |  | 7 | 56 | 54 |
+| Resonance: A Plague Tale Legacy | Físico | Regular | EUR-ES | 2026-08-27 | Focus Entertainment | Focus Entertainment | 11.5 | 80 | 81 |
+| Returnal |  |  | EUR-ES |  | Sony Interactive Entertainment |  | 31 | 86 | 86 |
+| Rise of the Ronin |  |  | EUR-ES |  | Sony Interactive Entertainment |  | 53 | 76 | 77 |
+| Robocop |  |  | EUR-FR |  | Nacon |  | 16 | 72 | 73 |
+| RoboCop: Rogue City - Unfinished Business |  |  | EUR-ES | 2025-05-17 | Nacon |  | 35 | 74 | 76 |
+
+## S
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Sackboy: Una Aventura a lo Grande |  |  | EUR-ES |  | Sony Interactive Entertainment |  | 17 | 79 | 80 |
+| Sand Land |  |  | EUR-ES | 2024-04-26 | Bandai Namco |  | 40 | 71 | 74 |
+| Scarlet Nexus |  |  | EUR-UK |  | Bandai Namco |  | 36 | 80 | 79 |
+| Shadow Gambit: The Cursed Crew | Físico | Complete Edition | EUR-ES | 2026-06-24 | Strictly Limited Games | Strictly Limited Games | 26.2 | 85 | 85 |
+| Skull & Bones |  | Limited Edition | EUR-ES |  | Ubisoft |  | 38 | 59 | 60 |
+| Slave Zero X |  |  | EUR-ES |  | Ziggurat Interactive |  | 11 | 69 | 69 |
+| Star Wars Jedi: Survivor |  |  | EUR-ES |  | Electronic Arts |  | 34 | 85 | 84 |
+| Star Wars Outlaws |  |  | EUR-ES |  | Ubisoft |  | 35 | 75 | 75 |
+| Starfield |  |  | EUR-ES |  | Bethesda |  | 80 | 80 | 85 |
+| Steelrising |  |  | EUR-ES |  | Nacon |  | 22 | 72 | 71 |
+| Stellar Blade |  |  | EUR-ES | 2024-04-26 | Sony Interactive Entertainment |  | 38 | 81 | 81 |
+| Stray |  |  | EUR-ES |  | Anapurna Interactive |  | 7 | 80 | 84 |
+| Street Fighter 6 |  | Lenticular | EUR-ES |  | Capcom |  | 33 | 87 | 91 |
+
+## T
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Tekken 8 |  |  | EUR-ES | 2024-01-26 | Bandai Namco |  | 11 | 90 | 90 |
+| The Adventures of Elliot: The Millennium Tales | Físico |  | EUR-ES | 2026-06-18 | Square Enix | Square Enix | 18.2 | 78 | 80 |
+| The Alters |  |  | EUR-ES | 2025-07-18 | 11 bit studios |  | 25 | 83 | 86 |
+| The Callisto Protocol |  |  | EUR-UK |  | Krafton |  | 12 | 69 | 67 |
+| The Devil Within Satgat |  |  | EUR-ES | 2025-07-02 | Selecta Play |  | 15 |  |  |
+| The Elder Scrolls IV: Oblivion Remastered |  |  | EUR-ES | 2025-10-13 | Bethesda |  | 80 | 82 | 82 |
+| The Invincible |  |  | EUR-ES |  | 11 Bit Studios |  | 8 | 71 | 73 |
+| The Last Of Us Parte I |  |  | EUR-ES | 2022-09-02 | Sony Interactive Entertainment |  | 15 | 89 | 89 |
+| The Last of Us: Parte II Remastered |  |  | EUR-ES | 2024-01-19 | Sony Interactive Entertainment |  | 24 | 90 | 90 |
+| The Precinct |  |  | EUR-ES | 2025-05-13 | Kwalee<br>Microids |  | 13 | 66 | 70 |
+| The Talos Principle 2 |  |  | EUR-ES |  | Devolver Digital |  | 31 | 90 | 89 |
+| The Thaumaturge |  |  | EUR-ES |  | 11 Bit Studios |  | 26 | 82 | 76 |
+| **Tomb Raider I-III Remastered** |  |  | EUR-ES |  | Aspyr |  |  |  |  |
+| ↳ Tomb Raider |  |  |  |  |  |  |  |  |  |
+| ↳ Tomb Raider II |  |  |  |  |  |  |  |  |  |
+| ↳ Tomb Raider III |  |  |  |  |  |  |  |  |  |
+| **Tomb Raider IV-VI Remastered** |  |  | EUR-ES |  | Aspyr |  |  |  |  |
+| ↳ Tomb Raider: Chronicles |  |  |  |  |  |  |  |  |  |
+| ↳ Tomb Raider: The Angel of Darkness |  |  |  |  |  |  |  |  |  |
+| ↳ Tomb Raider: The Last Revelation |  |  |  |  |  |  |  |  |  |
+
+## U
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Ultros |  | Deluxe Edition | EUR-ES |  | Kepler Interactive |  | 20 | 79 | 79 |
+| Unbound: Worlds Apart |  |  | EUR-UK |  | Digerati |  | 8 | 78 | 77 |
+| **Uncharted: Legacy of Thieves Collection** |  |  | EUR-ES |  | Sony Interactive Entertainment |  |  |  |  |
+| ↳ Uncharted 4: A Thief's End |  |  |  |  |  |  |  |  |  |
+| ↳ Uncharted: The Lost Legacy |  |  |  |  |  |  |  |  |  |
+
+## W
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Warhammer 40000 Space Marine 2 |  |  | EUR-ES | 2024-09-09 | Focus Home Interactive |  | 16 | 80 | 81 |
+| Wild Hearts |  |  | EUR-ES |  | Electronic Arts |  | 52 | 79 | 78 |
+| Wo Long: Fallen Dynasty |  |  | EUR-ES |  | Koei Tecmo |  | 35 | 80 | 81 |
+
+## Y
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Yakuza 0 Director’s Cut |  |  | EUR-UK | 2025-12-08 | Sega |  | 60 | 85 | 87 |
+| Yakuza Kiwami 1+2 |  |  | USA |  | Sega |  |  |  |  |
+| Yakuza Kiwami 3 + Dark Ties |  |  | EUR-ES |  | Sega |  | 20 | 79 | 75 |
+
+## Z
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Zapling Bygone |  | Deluxe Edition | EUR-ES |  | Jandusoft |  | 6 | 73 |  |
+
+## 0-9
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| 007 First Light | Físico | Regular | EUR-ES | 2026-05-27 | IO Interactive | IO Interactive |  | 87 | 87 |
+
+
+[← Volver al catálogo](README.md)

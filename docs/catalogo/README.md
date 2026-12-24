@@ -1,13 +1,13 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
 # Catálogo de videojuegos
 
-Vistas generadas desde el modelo CSV normalizado de `data/`.
+| Plataforma | Productos | Físicos | Digitales | Juegos |
+|---|--:|--:|--:|--:|
+| [PlayStation 4](ps4.md) | 142 | 0 | 0 | 140 |
+| [PlayStation 5](ps5.md) | 133 | 59 | 3 | 149 |
+| [Nintendo Switch](switch.md) | 515 | 16 | 31 | 593 |
+| [Nintendo Switch 2](switch2.md) | 14 | 6 | 0 | 15 |
 
-| Plataforma | Productos poseídos | Copias/licencias | Calidad baja | Vista |
-|---|---:|---:|---:|---|
-| PS4 | 142 | 142 | 142 | [PS4](ps4.md) |
-| PS5 | 133 | 133 | 71 | [PS5](ps5.md) |
-| SWITCH | 515 | 515 | 514 | [SWITCH](switch.md) |
-| SWITCH2 | 14 | 14 | 0 | [SWITCH2](switch2.md) |
+**[Lista de deseos](deseados.md)**: 115 juegos, 5 de ellos reservados o comprados pendientes de recibir.
 
-[Juegos deseados](deseados.md)
+Las tablas se generan desde `data/` con cada push.

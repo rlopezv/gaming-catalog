@@ -1,524 +1,779 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
-# Colección SWITCH
+# Nintendo Switch
 
-Productos poseídos: **515**.
+515 productos: 16 físicos, 31 digitales y 468 sin formato confirmado.
 
-| Producto / pack | Juegos incluidos | Región | Edición | Formato y detalles | Lanzamiento | Publisher | Distribuidor | Métricas | Calidad |
-|---|---|---|---|---|---|---|---|---|---|
-| 13 Sentinels: Aegis Rim | 13 Sentinels: Aegis Rim | EUR-ES | Standard | Sin confirmar |  | Atlus | Plaion | 13 Sentinels: Aegis Rim: 30 h, MC 88, OC 86 | Low |
-| 1971 Project Helios | 1971 Project Helios | EUR-ES | Standard | Sin confirmar |  | RECO Technology | Meridiem Games | 1971 Project Helios: 10 h, MC 60, OC 49 | Low |
-| 20XX/30XX | 20XX; 30XX | EUR-ES | Standard | Sin confirmar |  | Fangamer | Meridiem Games | 20XX: 20 h, MC 77, OC 80; 30XX: 20 h, MC 86, OC 85 | Low |
-| 51 Worldwide Games | 51 Worldwide Games | EUR-FR | Standard | Sin confirmar |  | Nintendo | Nintendo | 51 Worldwide Games: 9 h, MC 82, OC 81 | Low |
-| 7th Sector | 7th Sector | EUR | Standard | Sin confirmar |  | Strictly Limited | Strictly Limited | 7th Sector: 6 h, MC 70, OC 69 | Low |
-| 8 Doors Arum's Afterlife Adventure | 8 Doors Arum's Afterlife Adventure | EUR-ES | Standard | Sin confirmar |  | Red Art Ganes | Selecta Play | 8 Doors Arum's Afterlife Adventure: 10 h | Low |
-| A Hat in Time | A Hat in Time | EUR-ES | Standard | Sin confirmar |  | Humble Games |  | A Hat in Time: 9 h, MC 76, OC 78 | Low |
-| A little golf | A little golf | RF | Standard | Sin confirmar |  | Limited Run Games | Limited Run Games | A little golf: 10 h, MC 80, OC 78 | Low |
-| A Little to the Left | A Little to the Left | EUR-ES | Standard | Sin confirmar |  | Secret Mode |  | A Little to the Left: 3 h, MC 76, OC 77 | Low |
-| A Space For The Unbound | A Space For The Unbound | EUR-ES | Standard | Sin confirmar |  | Chorus Worldwide Games | Tesura Games | A Space For The Unbound: 10 h, MC 85, OC 85 | Low |
-| Aaero | Aaero | RF | Complete Edition | Sin confirmar |  | Strictly Limited |  | Aaero: 3 h, MC 80, OC 84 | Low |
-| Abathor | Abathor | EUR-ES | Collector's Edition | Sin confirmar |  | Jandusoft | Tesura Games | Abathor: 8 h, MC 78, OC 78 | Low |
-| Absolum | Absolum | EUR-ES | Standard | Sin confirmar |  | Dotemu |  | Absolum: 30 h, MC 90, OC 86 | Low |
-| Ace Attorney Investigations Collection | Ace Attorney Investigations 2: Prosecutor's Gambit; Ace Attorney Investigations: Miles Edgeworth | USA | Standard | Sin confirmar |  | Capcom |  | Ace Attorney Investigations 2: Prosecutor's Gambit: sin métricas; Ace Attorney Investigations: Miles Edgeworth: sin métricas | Low |
-| Advance Wars 1+2: Re-Boot Camp | Advance Wars 1+2: Re-Boot Camp | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Advance Wars 1+2: Re-Boot Camp: 52 h, MC 83, OC 81 | Low |
-| Aeterna Noctis | Aeterna Noctis | EUR-ES | Standard | Sin confirmar |  | Selectavision | Selecta Vision | Aeterna Noctis: 32 h, MC 67, OC 72 | Low |
-| Afterimage | Afterimage | EUR-ES | Standard | Sin confirmar |  | Maximum Games | Tesura Games | Afterimage: 25 h, MC 64, OC 67 | Low |
-| Aggelos | Aggelos | EUR-ES | Standard | Sin confirmar |  | PQube |  | Aggelos: 9 h, MC 79, OC 74 | Low |
-| Aggelos 2 | Aggelos 2 | EUR-ES | Standard | Físico | 2026-08-27 | PQube | PQube | Aggelos 2: MC 75, OC 75 | Low |
-| AK-Xolotl | AK-Xolotl | EUR-ES | Standard | Sin confirmar |  | PlayStack | Tesura Games | AK-Xolotl: 7 h, MC 75, OC 69 | Low |
-| Alex Kidd in Miracle World DX | Alex Kidd in Miracle World DX | EUR-ES | Standard | Sin confirmar |  | Merge Games | Tesura Games | Alex Kidd in Miracle World DX: 3 h, MC 65, OC 64 | Low |
-| Alwa'S Collection | Alwa'S Awakening; Alwa'S Legacy | EUR-ES | Standard | Sin confirmar |  | Clear River Games |  | Alwa'S Awakening: 10 h, MC 75, OC 72; Alwa'S Legacy: 14 h, MC 80, OC 78 | Low |
-| American Arcadia | American Arcadia | EUR-ES | Standard | Físico | 2026-10-09 | Raw Fury | Tesura Games | American Arcadia: sin métricas | Low |
-| Animal Crossing: New Horizons | Animal Crossing: New Horizons | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Animal Crossing: New Horizons: 100 h, MC 90, OC 90 | Low |
-| Animal Well | Animal Well | RF | Standard | Sin confirmar |  | Limited Run |  | Animal Well: 7 h, MC 90, OC 89 | Low |
-| Another Code: Recollection | Another Code: Recollection | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Another Code: Recollection: 17 h, MC 73, OC 74 | Low |
-| Antonblast | Antonblast | EUR-ES | Standard | Sin confirmar |  | Fangamer |  | Antonblast: 20 h, MC 87, OC 84 | Low |
-| Apollo Justice: Ace Attorney Trilogy | Apollo Justice: Ace Attorney; Phoenix Wright: Ace Attorney - Dual Destinies; Phoenix Wright: Ace Attorney - Spirit of Justice | USA | Standard | Sin confirmar |  | Capcom |  | Apollo Justice: Ace Attorney: sin métricas; Phoenix Wright: Ace Attorney - Dual Destinies: sin métricas; Phoenix Wright: Ace Attorney - Spirit of Justice: sin métricas | Low |
-| Arcade Paradise | Arcade Paradise | EUR-ES | Standard | Sin confirmar |  | Wired Productions |  | Arcade Paradise: 26 h, MC 82, OC 76 | Low |
-| Archaica: The Path of Light | Archaica: The Path of Light | EUR-ES | Standard | Digital | 2020-04-24 | Drageus Games | Drageus Games | Archaica: The Path of Light: 9 h | High |
-| Arise: A Simple Story | Arise: A Simple Story | EUR-ES | Standard | Sin confirmar |  | Red Art Ganes | Selecta Play | Arise: A Simple Story: 6 h, MC 81 | Low |
-| Arkanoid Eternal Battle | Arkanoid Eternal Battle | EUR-ES | Limited Edition | Sin confirmar |  | Microids | Meridiem Games | Arkanoid Eternal Battle: 5 h, MC 72, OC 70 | Low |
-| Arms | Arms | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Arms: 20 h, MC 77, OC 78 | Low |
-| Art of rally | Art of rally | EUR-ES | Deluxe Edition | Sin confirmar |  | Meridiem Games | Meridiem Games | Art of rally: 71 h, MC 74, OC 81 | Low |
-| Assault Suit Leynos 2 | Assault Suit Leynos 2 | JPN | Standard | Sin confirmar |  | City Connection |  | Assault Suit Leynos 2: 3 h, MC 81, OC 80 | Low |
-| Assault Suit Leynos 2 Saturn Tribute | Assault Suit Leynos 2 Saturn Tribute | EUR-ES | Standard | Sin confirmar |  | Clear River Games |  | Assault Suit Leynos 2 Saturn Tribute: 3 h, MC 81, OC 80 | Low |
-| Assault Suits Valken | Assault Suits Valken | JPN | Standard | Sin confirmar |  | Rainmaker Productions |  | Assault Suits Valken: 3 h, MC 76, OC 76 | Low |
-| Astalon: Tears Of The Earth | Astalon: Tears Of The Earth | RF | #138 | Sin confirmar |  | Limited Run | Limited Run | Astalon: Tears Of The Earth: 12 h, MC 82, OC 84 | Low |
-| Asterix Maxi Collection | Asterix & Obelix XXXL – The Ram From Hibernia; Asterix & Obelix – Slap Them All!; Asterix & Obelix – Slap Them All! 2; Asterix & Obelix – XXL 2; Asterix & Obelix – XXL 3; Asterix & Obélix – XXL Romastered | EUR-ES | Standard | Sin confirmar |  | Microids | Meridiem Games | Asterix & Obelix XXXL – The Ram From Hibernia: sin métricas; Asterix & Obelix – Slap Them All!: sin métricas; Asterix & Obelix – Slap Them All! 2: sin métricas; Asterix & Obelix – XXL 2: sin métricas; Asterix & Obelix – XXL 3: sin métricas; Asterix & Obélix – XXL Romastered: sin métricas | Low |
-| Astral Chain | Astral Chain | EUR-IT | Standard | Sin confirmar |  | Nintendo | Nintendo | Astral Chain: 21 h, MC 87, OC 87 | Low |
-| Astroneer | Astroneer | EUR-ES | Standard | Sin confirmar |  | System Era |  | Astroneer: 24 h, MC 76, OC 75 | Low |
-| Astronite | Astronite | EUR-ES | Standard | Sin confirmar |  | Funstock | Selecta Vision | Astronite: 7 h, MC 73, OC 71 | Low |
-| Atari 50 The Anniversary Celebration | Atari 50 The Anniversary Celebration | EUR-ES | Steelbook Expandida | Sin confirmar |  | Atari |  | Atari 50 The Anniversary Celebration: 9 h, MC 89, OC 86 | Low |
-| Atari 50: The Anniversary Celebration | Atari 50: The Anniversary Celebration | EUR-ES | Steelbook Edition | Sin confirmar |  | Atari |  | Atari 50: The Anniversary Celebration: sin métricas | Low |
-| ATOMIK: RunGunJumpGun | ATOMIK: RunGunJumpGun |  | Standard | Digital |  |  |  | ATOMIK: RunGunJumpGun: sin métricas | Low |
-| Axiom Verge | Axiom Verge | EUR-FR | Multiverse Edition | Sin confirmar |  | Badland |  | Axiom Verge: 11 h, MC 87, OC 85 | Low |
-| Axiom Verge 2 | Axiom Verge 2 | RF | #123 | Sin confirmar |  | Limited Run |  | Axiom Verge 2: 9 h, MC 76, OC 78 | Low |
-| Azure Striker Gunvolt Trilogy Enhanced | Azure Striker Gunvolt; Azure Striker Gunvolt 2; Azure Striker Gunvolt 3 | JPN | Standard | Sin confirmar |  | Inti Creates | Inti Creates | Azure Striker Gunvolt: sin métricas; Azure Striker Gunvolt 2: sin métricas; Azure Striker Gunvolt 3: sin métricas | Low |
-| Baba Is You | Baba Is You | USA | Standard | Sin confirmar |  | Fangamer |  | Baba Is You: 30 h, MC 84, OC 84 | Low |
-| Backbeat | Backbeat | EUR-ES | Standard | Sin confirmar |  | Clear River Games |  | Backbeat: sin métricas | Low |
-| Balatro | Balatro | EUR-ES | Standard | Sin confirmar |  | Playstack | bumble3ee | Balatro: 8 h, MC 90, OC 92 | Low |
-| Baldo: the Guardian Owls | Baldo: the Guardian Owls | EUR-ES | Standard | Sin confirmar |  | Pix'n Love Games |  | Baldo: the Guardian Owls: 41 h, MC 59, OC 57 | Low |
-| Baldur’s Gate: Enhanced Edition | Baldur’s Gate: Enhanced Edition | EUR-ES | Standard | Sin confirmar |  | Beamdog | Meridiem Games | Baldur’s Gate: Enhanced Edition: 55 h, MC 72 | Low |
-| BALL x PIT | BALL x PIT | EUR-ES | Standard | Sin confirmar |  | Devolver Digital | Meridiem Games | BALL x PIT: 20 h, MC 80, OC 86 | Low |
-| Bastion | Bastion |  | Standard | Digital |  |  |  | Bastion: sin métricas | Low |
-| Baten Kaitos I & II HD Remaster | Baten Kaitos I & II HD Remaster | EUR-ES | Standard | Sin confirmar |  | Bandai Namco | Bandai Namco | Baten Kaitos I & II HD Remaster: 120 h, MC 77, OC 75 | Low |
-| Battle Axe | Battle Axe | EUR-UK | Standard | Sin confirmar |  | Numskull Games |  | Battle Axe: 12 h, MC 72, OC 69 | Low |
-| Bayonetta | Bayonetta | JPN | Standard | Sin confirmar |  | Nintendo | Nintendo | Bayonetta: 16 h, MC 84, OC 85 | Low |
-| Bayonetta 2 + Bayonetta 1 | Bayonetta 2 + Bayonetta 1 | EUR-UK | Standard | Sin confirmar |  | Nintendo | Nintendo | Bayonetta 2 + Bayonetta 1: 13 h, MC 92, OC 91 | Low |
-| Bayonetta 3 | Bayonetta 3 | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Bayonetta 3: 19 h, MC 86, OC 85 | Low |
-| Bayonetta Origins: Cereza and the Lost Demon | Bayonetta Origins: Cereza and the Lost Demon | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Bayonetta Origins: Cereza and the Lost Demon: 18 h, MC 80, OC 81 | Low |
-| Bear & Breakfast | Bear & Breakfast | EUR-ES | Standard | Sin confirmar |  | Armor Games |  | Bear & Breakfast: 26 h, MC 72, OC 75 | Low |
-| Berserk Boy | Berserk Boy | EUR-ES | Standard | Sin confirmar |  | BerserkBoy Games | Red Art Games | Berserk Boy: 10 h, MC 81, OC 82 | Low |
-| Beyond Good & Evil 20th Anniversary Edition | Beyond Good & Evil 20th Anniversary Edition | RF | #247 | Sin confirmar |  | Limited Run Games | Limited Run Games | Beyond Good & Evil 20th Anniversary Edition: 12 h, MC 79, OC 80 | Low |
-| Big Brain Academy: Batalla de ingenio | Big Brain Academy: Batalla de ingenio | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Big Brain Academy: Batalla de ingenio: 6 h, MC 73, OC 73 | Low |
-| Black Future '88 | Black Future '88 | EUR-UK | Standard | Sin confirmar |  | Good Shepherd |  | Black Future '88: 8 h, MC 74, OC 75 | Low |
-| Blasphemous | Blasphemous | EUR-UK | Deluxe Edition | Sin confirmar |  | Team17 | Selecta Vision | Blasphemous: 20 h, MC 77, OC 79 | Low |
-| Blasphemous 2 | Blasphemous 2 | EUR-ES | Standard | Sin confirmar |  | Team17 | Meridiem Games | Blasphemous 2: 21 h, MC 84, OC 84 | Low |
-| Blaster Masters Trilogy | Blaster Master Zero; Blaster Master Zero 2; Blaster Master Zero 3 | JPN | Standard | Sin confirmar |  | Inti Creates |  | Blaster Master Zero: sin métricas; Blaster Master Zero 2: sin métricas; Blaster Master Zero 3: sin métricas | Low |
-| Blazing Chrome | Blazing Chrome | RF | Standard | Sin confirmar |  | The Arcade Crew | Pix'n Love Games | Blazing Chrome: 5 h, MC 79, OC 80 | Low |
-| Bloodstained : Ritual of the Night | Bloodstained : Ritual of the Night | EUR-ES | Standard | Sin confirmar |  | 505 Games |  | Bloodstained : Ritual of the Night: 21 h, MC 74, OC 83 | Low |
-| Bloodstained: Curse Of The Moon 2 | Bloodstained: Curse Of The Moon 2 | RF | #98 | Sin confirmar |  | Limited Run | Limited Run | Bloodstained: Curse Of The Moon 2: 10 h, MC 82, OC 81 | Low |
-| Blue Fire | Blue Fire | EUR-ES | Standard | Sin confirmar |  | Graffiti Games |  | Blue Fire: 13 h, MC 71, OC 71 | Low |
-| Bomb Rush Cyberfunk | Bomb Rush Cyberfunk | EUR-UK | Standard | Sin confirmar |  | Skybound Games | Meridiem Games | Bomb Rush Cyberfunk: 14 h, MC 78, OC 78 | Low |
-| Boulder Dash | Boulder Dash | EUR-UK | Ultimate Collection | Sin confirmar |  | ININ Games | Tesura Games | Boulder Dash: MC 64, OC 65 | Low |
-| Brain Training del Dr. Kawashima | Brain Training del Dr. Kawashima | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Brain Training del Dr. Kawashima: 53 h, MC 64, OC 67 | Low |
-| Broforce | Broforce | EUR-ES | Standard | Sin confirmar |  | Devolver Digital |  | Broforce: 10 h, MC 74, OC 79 | Low |
-| Bubble Ghost Remake | Bubble Ghost Remake | EUR-ES | Standard | Sin confirmar |  | Selecta Play |  | Bubble Ghost Remake: 15 h, MC 74 | Low |
-| BurgerTime Party! | BurgerTime Party! | USA | Standard | Sin confirmar |  | XSEED |  | BurgerTime Party!: 4 h, MC 70, OC 65 | Low |
-| Bō: Path of the Teal Lotus | Bō: Path of the Teal Lotus | JPN | Standard | Sin confirmar |  | Marvellous |  | Bō: Path of the Teal Lotus: 14 h, MC 74, OC 80 | Low |
-| Candleman | Candleman | EUR-FR | Standard | Sin confirmar |  | Candleman Games | Red Art Games | Candleman: 7 h, MC 75, OC 77 | Low |
-| Captain Toad: Treasure Tracker | Captain Toad: Treasure Tracker | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Captain Toad: Treasure Tracker: 12 h, MC 82, OC 82 | Low |
-| Captain Tsubasa 2: World Fighters | Captain Tsubasa 2: World Fighters | EUR-ES | Standard | Físico | 2026-08-28 | Bandai Namco Entertainment | Bandai Namco Entertainment | Captain Tsubasa 2: World Fighters: sin métricas | Low |
-| Captain Tsubasa: Rise of New Champions | Captain Tsubasa: Rise of New Champions | EUR-ES | Standard | Sin confirmar |  | Bandai Namco | Bandai Namco | Captain Tsubasa: Rise of New Champions: 24 h, MC 71, OC 72 | Low |
-| Carrion | Carrion | EUR-ES | Standard | Sin confirmar |  | Devolver Digital |  | Carrion: 6 h, MC 76, OC 76 | Low |
-| Carto | Carto | USA | Standard | Sin confirmar |  | Humble Games |  | Carto: 6 h, MC 79, OC 77 | Low |
-| Castlevania Advance Collection | Castlevania: Aria of Sorrow; Castlevania: Circle of the Moon; Castlevania: Dracula X; Castlevania: Harmony of Dissonance | JPN | Standard | Sin confirmar |  | Konami | SUPERDELUXE GAMES | Castlevania: Aria of Sorrow: sin métricas; Castlevania: Circle of the Moon: sin métricas; Castlevania: Dracula X: sin métricas; Castlevania: Harmony of Dissonance: sin métricas | Low |
-| Castlevania Anniversary Collection | Castlevania; Castlevania Bloodlines; Castlevania II Belmont's Revenge; Castlevania II Simon's Quest; Castlevania III Dracula's Curse; Castlevania The Adventure; History of Castlevania - Book of the Crescent Moon; Kid Dracula (nunca publicado en inglés); Super Castlevania IV | JPN | Standard | Sin confirmar |  | Konami | SUPERDELUXE GAMES | Castlevania: sin métricas; Castlevania Bloodlines: sin métricas; Castlevania II Belmont's Revenge: sin métricas; Castlevania II Simon's Quest: sin métricas; Castlevania III Dracula's Curse: sin métricas; Castlevania The Adventure: sin métricas; History of Castlevania - Book of the Crescent Moon: sin métricas; Kid Dracula (nunca publicado en inglés): sin métricas; Super Castlevania IV: sin métricas | Low |
-| Castlevania Dominus Collection | Castlevania Dominus Collection | JPN | Standard | Sin confirmar |  | Konami | Konami | Castlevania Dominus Collection: 40 h, MC 92, OC 90 | Low |
-| Castlevania: Belmont's Curse | Castlevania: Belmont's Curse | EUR-ES | Midnight Edition | Físico | 2026-10-15 | Konami | Konami | Castlevania: Belmont's Curse: OC 84 | Low |
-| Casttlevania Collection | Casttlevania Collection |  | Standard | Digital |  |  |  | Casttlevania Collection: sin métricas | Low |
-| Cat Quest + Cat Quest 2 Pawsome Pack | Cat Quest + Cat Quest 2 Pawsome Pack | EUR-ES | Standard | Sin confirmar |  | PQube | Meridiem Games | Cat Quest + Cat Quest 2 Pawsome Pack: sin métricas | Low |
-| Cat Quest III | Cat Quest III | EUR-ES | Standard | Sin confirmar |  | Maximum Games | Meridiem Games | Cat Quest III: 8 h, MC 82, OC 86 | Low |
-| Catherine: Full Body | Catherine: Full Body | EUR-ES | Standard | Sin confirmar |  | Atlus |  | Catherine: Full Body: 18 h, MC 80, OC 81 | Low |
-| Catmaze | Catmaze | EUR-UK | Standard | Sin confirmar |  | Red Art Ganes | Selecta Play | Catmaze: 10 h, MC 70 | Low |
-| Celeste | Celeste | EUR-ES | Standard | Sin confirmar |  | fangamer |  | Celeste: 15 h, MC 92, OC 92 | Low |
-| Chants of Sennaar | Chants of Sennaar | EUR-ES | Standard | Sin confirmar |  | Pix'n Love Games | Meridiem Games | Chants of Sennaar: 10 h, MC 84, OC 82 | Low |
-| Chicory: A Colorful Tale | Chicory: A Colorful Tale | RF | Standard | Sin confirmar |  | Limited Run |  | Chicory: A Colorful Tale: 20 h, MC 90, OC 88 | Low |
-| Children of morta | Children of morta | EUR-ES | Standard | Sin confirmar |  | Merge Games | Tesura Games | Children of morta: 25 h, MC 80, OC 83 | Low |
-| Chronicles of 2 Heroes: Amaterasu's Wrath | Chronicles of 2 Heroes: Amaterasu's Wrath | EUR-ES | Standard | Sin confirmar |  | Tesura Games | Tesura Games | Chronicles of 2 Heroes: Amaterasu's Wrath: 9 h, OC 74 | Low |
-| Chronicles of the Wolf | Chronicles of the Wolf | EUR-ES | Standard | Sin confirmar |  | PQube | Merrdiem Games | Chronicles of the Wolf: 17 h, MC 78, OC 76 | Low |
-| Cocoon | Cocoon | EUR-ES | Standard | Sin confirmar |  | Annapurna Interactive | Meridiem Games | Cocoon: 6 h, MC 89, OC 87 | Low |
-| Coffee Talk 1&2 | Coffee Talk; Coffee Talk 2 | EUR-ES | Standard | Sin confirmar |  | Numskull Games | Meridiem Games | Coffee Talk: 6 h, MC 74, OC 74; Coffee Talk 2: 11 h, MC 82, OC 81 | Low |
-| Coffee Talk Tokyo | Coffee Talk Tokyo | EUR-ES | Standard | Físico | 2026-09-04 | Chorus Worldwide Games | PM Studios | Coffee Talk Tokyo: MC 83 | Low |
-| Cogen | Cogen | JPN | Standard | Sin confirmar |  | Gemdrops |  | Cogen: 8 h, OC 80 | Low |
-| Colt Canyon | Colt Canyon | EUR-ES | Standard | Sin confirmar |  | Red Art Ganes | Selecta Play | Colt Canyon: 10 h, MC 72, OC 78 | Low |
-| Contra Collection | Contra Collection |  | Standard | Digital |  |  |  | Contra Collection: sin métricas | Low |
-| Core Keeper | Core Keeper | EUR-ES | Standard | Sin confirmar |  | Fireshine Games | bumble3ee | Core Keeper: 53 h, MC 87, OC 85 | Low |
-| Cotton Fantasy | Cotton Fantasy | EUR-ES | Standard | Sin confirmar |  | ININ Games | Tesura Games | Cotton Fantasy: 3 h, MC 78, OC 80 | Low |
-| Cotton Reboot! | Cotton Reboot! | EUR-ES | Standard | Sin confirmar |  | ININ Games | Tesura Games | Cotton Reboot!: 1 h, MC 81, OC 76 | Low |
-| Crash Bandicoot N. Sane Trilogy | Crash Bandicoot; Crash Bandicoot 2: Cortex Strikes Back; Crash Bandicoot 3: Warped | EUR-ES | Standard | Sin confirmar |  | Activision |  | Crash Bandicoot: sin métricas; Crash Bandicoot 2: Cortex Strikes Back: sin métricas; Crash Bandicoot 3: Warped: sin métricas | Low |
-| Crash Bandicoot™ 4: It's About Time | Crash Bandicoot™ 4: It's About Time | EUR-ES | Standard | Sin confirmar |  | Activision |  | Crash Bandicoot™ 4: It's About Time: 21 h, MC 80, OC 85 | Low |
-| Creature in the Well | Creature in the Well | EUR-ES | Standard | Sin confirmar |  | Tesura Games | Tesura Games | Creature in the Well: 6 h, MC 76, OC 76 | Low |
-| Crime O'Clock | Crime O'Clock | EUR-ES | Standard | Sin confirmar |  | Maximum Entertainment | Just For Games | Crime O'Clock: 19 h, MC 69, OC 73 | Low |
-| Crisis Core: Final Fantasy Vll - Reunion | Crisis Core: Final Fantasy Vll - Reunion | EUR-ES | Standard | Sin confirmar |  | Square Enix |  | Crisis Core: Final Fantasy Vll - Reunion: 21 h, MC 77, OC 80 | Low |
-| CrossCode | CrossCode | EUR-ES | Standard | Sin confirmar |  | ININ Games |  | CrossCode: 55 h, MC 82, OC 84 | Low |
-| Crown Trick | Crown Trick | EUR-ES | Special Edition | Sin confirmar |  | Numskull Games | Selecta Vision | Crown Trick: 27 h, MC 80, OC 81 | Low |
-| Cruis'n Blast | Cruis'n Blast | EUR-UK | Standard | Sin confirmar |  | Raw Thrills |  | Cruis'n Blast: 5 h, MC 70, OC 72 | Low |
-| Crypt Custodian | Crypt Custodian | EUR-ES | Standard | Sin confirmar |  | Curve Ball; Top Hat Studios | Meridiem | Crypt Custodian: 12 h, MC 83, OC 83 | Low |
-| Crypt of the NecroDancer | Crypt of the NecroDancer | EUR-ES | Standard | Sin confirmar |  | Brace Yourself Games |  | Crypt of the NecroDancer: 23 h, OC 87 | Low |
-| Cult of the Lamb | Cult of the Lamb | EUR-ES | Standard | Sin confirmar |  | Devolver Digital |  | Cult of the Lamb: 20 h, MC 79, OC 84 | Low |
-| Cuphead | Cuphead | EUR-ES | Standard | Sin confirmar |  | Skybound Games | Meridiem Games | Cuphead: 16 h, MC 87, OC 88 | Low |
-| Curse of the Sea Rats | Curse of the Sea Rats | EUR-ES | Standard | Sin confirmar |  | pqube | Meridiem Games | Curse of the Sea Rats: 20 h, MC 61, OC 66 | Low |
-| Daemon Throttle | Daemon Throttle | EUR-ES | Standard | Sin confirmar |  | Devolver Digital |  | Daemon Throttle: sin métricas | Low |
-| DAEMON X MACHINA | DAEMON X MACHINA | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | DAEMON X MACHINA: 22 h, MC 69, OC 70 | Low |
-| Dave The Diver | Dave The Diver | EUR-ES | Standard | Sin confirmar |  | Arc System Works |  | Dave The Diver: 34 h, MC 88, OC 90 | Low |
-| De Blob | De Blob | EUR-ES | Standard | Sin confirmar |  | THQ Nordic |  | De Blob: 12 h, MC 72, OC 72 | Low |
-| De Blob 2 | De Blob 2 | EUR-ES | Standard | Sin confirmar |  | THQ Nordic |  | De Blob 2: 18 h, MC 75, OC 71 | Low |
-| Dead Cells | Dead Cells | EUR-UK | Standard | Sin confirmar |  | Merge Games |  | Dead Cells: 32 h, MC 89, OC 89 | Low |
-| Dead or School | Dead or School | JPN | Standard | Sin confirmar |  | Studio Nanafushi |  | Dead or School: 25 h, MC 65, OC 65 | Low |
-| Death´s Door | Death´s Door | EUR-ES | Standard | Sin confirmar |  | Devolver Digital |  | Death´s Door: 12 h, MC 89, OC 88 | Low |
-| Death´s Gambit: Afterlife | Death´s Gambit: Afterlife | EUR-ES | Standard | Sin confirmar |  | Serenity Forge | Meridiem Games | Death´s Gambit: Afterlife: 20 h, MC 78, OC 79 | Low |
-| Dex | Dex | EUR-ES | Standard | Sin confirmar |  | QubicGames | Red Art Games | Dex: 14 h, MC 72, OC 74 (variantes) | Low |
-| Dex | Dex |  | Standard | Digital |  |  |  | Dex: 14 h, MC 72, OC 74 (variantes) | Low |
-| Disc Room | Disc Room | USA | Standard | Sin confirmar |  | Devolver Digital |  | Disc Room: 5 h, MC 81, OC 82 | Low |
-| Disco Elysium The Final Cut | Disco Elysium The Final Cut | EUR-ES | Standard | Sin confirmar |  | iam8bit |  | Disco Elysium The Final Cut: 35 h, MC 86, OC 89 | Low |
-| Discounty | Discounty | EUR-ES | Standard | Sin confirmar |  | PQube |  | Discounty: 20 h, MC 74, OC 76 | Low |
-| Disney Illusion Island | Disney Illusion Island | EUR-ES | Standard | Sin confirmar |  | Disney Electronic Content |  | Disney Illusion Island: 10 h, MC 73, OC 74 | Low |
-| Dodgeball Academia | Dodgeball Academia | EUR-ES | Standard | Sin confirmar |  | Humble Games |  | Dodgeball Academia: 12 h, MC 81, OC 78 | Low |
-| Doki Doki Literature Club Plus | Doki Doki Literature Club Plus | EUR-ES | Standard | Sin confirmar |  | Serenity Forge | Meridiem Games | Doki Doki Literature Club Plus: 8 h, MC 85, OC 87 | Low |
-| Donkey Kong Country Returns HD | Donkey Kong Country Returns HD | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Donkey Kong Country Returns HD: 20 h, MC 77, OC 77 | Low |
-| Donkey Kong Country: Tropical Freeze | Donkey Kong Country: Tropical Freeze | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Donkey Kong Country: Tropical Freeze: 20 h, MC 86, OC 84 | Low |
-| Donut Dodo | Donut Dodo | EUR-ES | Standard | Sin confirmar |  | Flynns Arcade | Pix'n Love Games | Donut Dodo: 3 h, MC 79, OC 76 | Low |
-| Dordogne | Dordogne | EUR-ES | Standard | Sin confirmar |  | Pix'n Love Games | Tesura Games | Dordogne: 5 h, MC 74, OC 77 | Low |
-| Downwell | Downwell |  | Standard | Digital |  |  |  | Downwell: sin métricas | Low |
-| Dredge | Dredge | EUR-UK | Deluxe Edition | Sin confirmar |  | astragon Entertainment GmbH | bumble3ee | Dredge: 15 h, MC 84, OC 82 | Low |
-| Dunjungle: Premium Edition | Dunjungle: Premium Edition | EUR-ES | Standard | Sin confirmar |  | Astrolabe Games | Meridiem | Dunjungle: Premium Edition: 10 h, MC 81, OC 82 | Low |
-| Eastward | Eastward | EUR-ES | Standard | Sin confirmar |  | Skybound Games | Meridiem Games | Eastward: 25 h, MC 78, OC 80 | Low |
-| Eden Genesis | Eden Genesis | EUR-ES | Standard | Físico | 2026-08-07 | Aeternum Game Studios | Tesura Games | Eden Genesis: MC 71, OC 71 | Low |
-| Effie | Effie | EUR-ES | Galand's Edition | Sin confirmar |  | Klabate | Meridiem Games | Effie: 6 h, MC 70, OC 69 | Low |
-| Elderand | Elderand | EUR-ES | Standard | Sin confirmar |  | Graffiti Games |  | Elderand: 10 h, MC 70, OC 70 | Low |
-| Elementallis | Elementallis | EUR-ES | Standard | Físico | 2026-10-30 | Top Hat Studios | Tesura Games | Elementallis: MC 85, OC 86 | Low |
-| Elsie - Magitek Edition | Elsie - Magitek Edition | EUR-ES | Standard | Sin confirmar |  | Playtonic | Meridiem Games | Elsie - Magitek Edition: 3 h, MC 78, OC 77 | Low |
-| Elypse | Elypse | EUR-ES | Standard | Sin confirmar |  | Plug In Digital | Pix'n Love Games | Elypse: 7 h | Low |
-| Emio El Sonriente | Emio El Sonriente | EUR-UK | Standard | Sin confirmar |  | Nintendo |  | Emio El Sonriente: 15 h, MC 74, OC 76 | Low |
-| Ender Lilies: Quietus of the Knights | Ender Lilies: Quietus of the Knights | USA | Standard | Sin confirmar |  | Binary Haze Interactive |  | Ender Lilies: Quietus of the Knights: 20 h, MC 84, OC 85 | Low |
-| Ender Magnolia: Bloom in the myst | Ender Magnolia: Bloom in the myst | EUR-ES | Standard | Sin confirmar |  | Binary Haze Interactive | Clear River Games | Ender Magnolia: Bloom in the myst: 20 h, MC 85, OC 85 | Low |
-| Endling | Endling | EUR-ES | Standard | Sin confirmar |  | Handy Games | THQ Nordic | Endling: 5 h, MC 82, OC 79 | Low |
-| Enter/Exit the Gungeon | Enter/Exit the Gungeon | EUR-ES | Standard | Sin confirmar |  | Devolver Digital |  | Enter/Exit the Gungeon: sin métricas | Low |
-| Eternum EX | Eternum EX | EUR-ES | Standard | Sin confirmar |  | Flynns Arcade | Red Art Ganes | Eternum EX: 2 h, MC 67, OC 67 | Low |
-| Etherborn | Etherborn | USA | Standard | Sin confirmar |  | Akupara Games |  | Etherborn: 3 h, MC 62, OC 71 | Low |
-| Ever Forward | Ever Forward | EUR-ES | Standard | Sin confirmar |  | PM Studios | Microids | Ever Forward: 4 h, MC 65, OC 69 | Low |
-| Evergate | Evergate | EUR-ES | Standard | Sin confirmar |  | pqube |  | Evergate: 9 h, MC 70, OC 65 | Low |
-| F.I.S.T.: Forged In Shadow Torch | F.I.S.T.: Forged In Shadow Torch | EUR-ES | Limited Edition | Sin confirmar |  | Microids | Meridiem Games | F.I.S.T.: Forged In Shadow Torch: sin métricas | Low |
-| Fading Afternoon - Uncensored | Fading Afternoon - Uncensored | EUR-ES | Standard | Sin confirmar |  | Tesura Games |  | Fading Afternoon - Uncensored: 25 h, MC 77, OC 83 | Low |
-| Final Fantasy I-VI | Final Fantasy I; Final Fantasy II; Final Fantasy III; Final Fantasy IV; Final Fantasy V; Final Fantasy VI | EUR-ES | Standard | Sin confirmar |  | Square Enix | Square Enix | Final Fantasy I: sin métricas; Final Fantasy II: sin métricas; Final Fantasy III: sin métricas; Final Fantasy IV: sin métricas; Final Fantasy V: sin métricas; Final Fantasy VI: sin métricas | Low |
-| Final Fantasy IX | Final Fantasy IX | ASIA | Standard | Sin confirmar |  | Square Enix | Square Enix | Final Fantasy IX: 80 h, MC 76, OC 81 | Low |
-| Final Fantasy VII & Final Fantasy VIII Remastered | Final Fantasy VII; Final Fantasy VIII | EUR-ES | Standard | Sin confirmar |  | Square Enix | Square Enix | Final Fantasy VII: 80 h, MC 81, OC 80; Final Fantasy VIII: 80 h, MC 80, OC 81 | Low |
-| Final Fantasy X - X-2 HD Remaster | Final Fantasy X - X-2 HD Remaster | EUR-ES | Standard | Sin confirmar |  | Square Enix | Square Enix | Final Fantasy X - X-2 HD Remaster: 80 h, MC 85, OC 83 | Low |
-| Final Vendetta | Final Vendetta | EUR-ES | Collector's Edition | Sin confirmar |  | Numskull Games |  | Final Vendetta: 5 h, MC 75, OC 69 | Low |
-| Flashback | Flashback | EUR-ES | Standard | Sin confirmar |  | Microids |  | Flashback: 10 h, MC 77 | Low |
-| Flat Heroes | Flat Heroes |  | Standard | Digital |  |  |  | Flat Heroes: sin métricas | Low |
-| Front Mission 1st Remake | Front Mission 1st Remake | EUR-ES | Limited Edition | Sin confirmar |  | Microids | Microids | Front Mission 1st Remake: 50 h, MC 69, OC 69 | Low |
-| Fury Unleashed | Fury Unleashed | EUR-ES | Bang Edition | Sin confirmar |  | Awesome Games |  | Fury Unleashed: 25 h, MC 76, OC 76 | Low |
-| Gal Guardians: Demon Purge | Gal Guardians: Demon Purge | EUR-ES | Standard | Sin confirmar |  | PQube |  | Gal Guardians: Demon Purge: 15 h, MC 76, OC 75 | Low |
-| Gal Guardians: Servants of the Dark | Gal Guardians: Servants of the Dark | EUR-ES | Standard | Sin confirmar |  | PQube | Meridiem Games | Gal Guardians: Servants of the Dark: 30 h, MC 75, OC 84 | Low |
-| Gato Roboto | Gato Roboto |  | Standard | Digital |  |  |  | Gato Roboto: sin métricas | Low |
-| Gerda: A Flame in Winter | Gerda: A Flame in Winter | EUR-ES | Standard | Sin confirmar |  | DON'T NOD | Meridiem Games | Gerda: A Flame in Winter: 10 h, MC 80, OC 82 | Low |
-| GetsuFumaDen: Undying Moon | GetsuFumaDen: Undying Moon | EUR-ES | Standard | Sin confirmar |  | Konami |  | GetsuFumaDen: Undying Moon: 40 h, MC 65, OC 66 | Low |
-| Ghost 1.0 + Unepic Collection | Ghost 1.0; Unepic | RF | Standard | Sin confirmar |  | Play Exclusives | Eastasiasoft | Ghost 1.0: 20 h, MC 80, OC 78; Unepic: 40 h, MC 75, OC 70 | Low |
-| Ghost Song | Ghost Song | EUR-ES | Standard | Sin confirmar |  | Humble Games |  | Ghost Song: 20 h, MC 72, OC 78 | Low |
-| Ghost Trick: Phantom Detective | Ghost Trick: Phantom Detective | JPN | Standard | Sin confirmar |  | Capcom |  | Ghost Trick: Phantom Detective: 15 h, MC 83, OC 82 | Low |
-| Ghostbusters: The Video Game Remastered | Ghostbusters: The Video Game Remastered | USA | Standard | Sin confirmar |  | Mad Dog |  | Ghostbusters: The Video Game Remastered: 15 h, MC 73, OC 69 | Low |
-| Golden Force | Golden Force | EUR-ES | Standard | Sin confirmar |  | PixelHeart |  | Golden Force: 10 h, MC 65, OC 63 | Low |
-| Gorogoa | Gorogoa | USA | Standard | Sin confirmar |  | Anapurna | iam8bit | Gorogoa: 5 h, MC 83, OC 85 (variantes) | Low |
-| Gorogoa | Gorogoa |  | Standard | Digital |  |  |  | Gorogoa: 5 h, MC 83, OC 85 (variantes) | Low |
-| Gravity Circuit | Gravity Circuit | EUR-ES | Standard | Sin confirmar |  | Pix'n Love Games | Tesura Games | Gravity Circuit: 15 h, MC 89, OC 86 | Low |
-| Greak: Memories of Azur | Greak: Memories of Azur | EUR-ES | Standard | Sin confirmar |  | Team17 |  | Greak: Memories of Azur: 10 h, MC 70, OC 72 | Low |
-| Grindstone | Grindstone | USA | Standard | Sin confirmar |  | iam8bit |  | Grindstone: 50 h, MC 87, OC 86 | Low |
-| Gris | Gris | EUR-ES | Standard | Sin confirmar |  | Devolver Digital | Meridiem Games | Gris: 10 h, MC 83, OC 86 | Low |
-| Gunborg: Dark Matters | Gunborg: Dark Matters | EUR-ES | Standard | Sin confirmar |  | Red Art Ganes |  | Gunborg: Dark Matters: 5 h, MC 76, OC 78 | Low |
-| Gunbrick: Reloaded | Gunbrick: Reloaded | USA | Standard | Sin confirmar |  | Nitrome |  | Gunbrick: Reloaded: MC 74, OC 70 | Low |
-| Hades | Hades | USA | Standard | Sin confirmar |  | Supergiant Games |  | Hades: 100 h, MC 93, OC 94 | Low |
-| Hardcore Mecha | Hardcore Mecha | EUR-ES | Standard | Sin confirmar |  | Red Art Ganes | Red Art Ganes | Hardcore Mecha: 15 h, MC 77 | Low |
-| Have a Nice Death | Have a Nice Death | EUR-ES | Standard | Sin confirmar |  | Pix'n Love Games | Meridiem Games | Have a Nice Death: 70 h, MC 78, OC 80 | Low |
-| Head Over Heels | Head Over Heels |  | Standard | Digital |  |  |  | Head Over Heels: sin métricas | Low |
-| Heaven's Vault | Heaven's Vault | RF | Standard | Sin confirmar |  | Strictly Limited | Strictly Limited | Heaven's Vault: 40 h, MC 77, OC 76 | Low |
-| Helvetii | Helvetii | EUR-ES | Standard | Sin confirmar |  | Red Art Ganes | Selecta Play | Helvetii: 20 h, MC 77, OC 70 | Low |
-| Hidden Through Time | Hidden Through Time | EUR-ES | Definitive Edition | Sin confirmar |  | ININ Games | Tesura Games | Hidden Through Time: 10 h, MC 79, OC 77 | Low |
-| HOA | HOA | EUR-ES | Standard | Sin confirmar |  | PM Studios | Microids | HOA: 3 h, MC 68, OC 72 | Low |
-| Hollow Knight | Hollow Knight | EUR-ES | Standard | Sin confirmar |  | Fangamer |  | Hollow Knight: 80 h, MC 90, OC 90 | Low |
-| Horizon Chase Turbo | Horizon Chase Turbo | USA | Standard | Sin confirmar |  | PM Studios |  | Horizon Chase Turbo: 40 h, MC 82, OC 79 | Low |
-| Hot Wheels Unleashed | Hot Wheels Unleashed | EUR-ES | Standard | Sin confirmar |  | MIlestone |  | Hot Wheels Unleashed: 40 h, MC 73, OC 74 | Low |
-| Hot Wheels Unleashed 2 Turbocharged | Hot Wheels Unleashed 2 Turbocharged | EUR-ES | Standard | Sin confirmar |  | MIlestone |  | Hot Wheels Unleashed 2 Turbocharged: 30 h, MC 75, OC 77 | Low |
-| Hotline Miami Collection | Hotline Miami Collection | EUR-ES | Standard | Sin confirmar |  | Devolver Digital |  | Hotline Miami Collection: 15 h, MC 82, OC 84 | Low |
-| Hotshot Racing | Hotshot Racing | EUR-FR | Standard | Sin confirmar |  | Curve |  | Hotshot Racing: 25 h, MC 74, OC 75 | Low |
-| Hundred Days - Wine Making Simulator | Hundred Days - Wine Making Simulator | EUR-ES | Standard | Sin confirmar |  | Broken Arms Games | Merdiem Games | Hundred Days - Wine Making Simulator: 20 h, MC 74 | Low |
-| Huntdown | Huntdown | EUR-ES | Standard | Sin confirmar |  | Clear River Games |  | Huntdown: 25 h, MC 86, OC 85 | Low |
-| Hyrule Warriors: Age of Calamity | Hyrule Warriors: Age of Calamity | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Hyrule Warriors: Age of Calamity: 80 h, MC 78, OC 79 | Low |
-| Hyrule Warriors: Definitive Edition | Hyrule Warriors: Definitive Edition | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Hyrule Warriors: Definitive Edition: 80 h, MC 78, OC 79 | Low |
-| Iconoclasts | Iconoclasts |  | Standard | Digital |  |  |  | Iconoclasts: sin métricas | Low |
-| Immortals Fenyx Rising | Immortals Fenyx Rising | EUR-ES | Standard | Sin confirmar |  | Ubisoft |  | Immortals Fenyx Rising: 60 h, MC 78, OC 79 | Low |
-| Indivisible | Indivisible | EUR-ES | Standard | Sin confirmar |  | 505 Games |  | Indivisible: 30 h, MC 79, OC 79 | Low |
-| Infernax | Infernax | EUR-ES | Standard | Sin confirmar |  | The Arcade Crew | Merge Games | Infernax: 20 h, MC 84, OC 82 | Low |
-| Inked: A Tale of Love | Inked: A Tale of Love | EUR-ES | Standard | Sin confirmar |  | Red Art Ganes |  | Inked: A Tale of Love: 5 h, MC 75 | Low |
-| Into the Breach | Into the Breach | EUR-ES | Standard | Sin confirmar |  | Fangamer |  | Into the Breach: 60 h, MC 89, OC 88 | Low |
-| Jack Jeanne | Jack Jeanne | USA | Standard | Sin confirmar |  | Aksys Games |  | Jack Jeanne: 80 h, MC 90, OC 88 | Low |
-| Jump King | Jump King | JPN | Standard | Sin confirmar |  | UKIYO Publishing | Pikii | Jump King: 80 h, MC 74, OC 73 | Low |
-| Just Shapes & Beats | Just Shapes & Beats | EUR-ES | Standard | Físico | 2026-07-31 | Berzerk Studio | Fangamer | Just Shapes & Beats: MC 83, OC 83 | Low |
-| Kaze and the Wild Masks | Kaze and the Wild Masks | EUR-ES | Standard | Sin confirmar |  | SOEDESCO | Tesura Games | Kaze and the Wild Masks: 12 h, MC 79, OC 81 | Low |
-| Kemono Heroes | Kemono Heroes | EUR-ES | Standard | Sin confirmar |  | Jandusoft | Tesura Games | Kemono Heroes: 10 h, OC 80 | Low |
-| Killer Frequency | Killer Frequency | EUR-ES | Standard | Sin confirmar |  | Team17 | bumble3ee | Killer Frequency: 10 h, MC 78, OC 79 | Low |
-| Kirby Star Allies | Kirby Star Allies | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Kirby Star Allies: 15 h, MC 73, OC 74 | Low |
-| Kirby y la Tierra Olvidada | Kirby y la Tierra Olvidada | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Kirby y la Tierra Olvidada: 25 h, MC 85, OC 85 | Low |
-| Kirby's Return to Dreamland Deluxe | Kirby's Return to Dreamland Deluxe | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Kirby's Return to Dreamland Deluxe: 25 h, MC 79, OC 81 | Low |
-| Klonoa Phantasy Reverie Series | Klonoa Phantasy Reverie Series | EUR-ES | Standard | Sin confirmar |  | Bandai Namco | Bandai Namco | Klonoa Phantasy Reverie Series: 12 h, MC 78, OC 78 | Low |
-| Koa and the Five Pirates of Mara | Koa and the Five Pirates of Mara | EUR-ES | Standard | Sin confirmar |  | Tesura Games | Tesura Games | Koa and the Five Pirates of Mara: 8 h, MC 73, OC 74 | Low |
-| Kusan: City of Wolves | Kusan: City of Wolves | EUR-ES | Standard | Físico | 2026-07-30 | PQube | Maximum Entertainment France | Kusan: City of Wolves: sin métricas | Low |
-| La Mulana 1 & 2 | La Mulana; La Mulana 2 | EUR-UK | Standard | Sin confirmar |  | NIS |  | La Mulana: sin métricas; La Mulana 2: sin métricas | Low |
-| Lacuna | Lacuna | EUR-ES | Standard | Sin confirmar |  | Assemble Entertainment | Red Art Ganes | Lacuna: 15 h, MC 86 | Low |
-| Last Time I Saw You | Last Time I Saw You | EUR-ES | Standard | Sin confirmar |  | Chorus Worldwide |  | Last Time I Saw You: 10 h, MC 80, OC 73 | Low |
-| Layton's Mystery Journey | Layton's Mystery Journey | EUR-DE | Standard | Sin confirmar |  | Nintendo | Nintendo | Layton's Mystery Journey: 40 h, MC 73, OC 72 | Low |
-| Linn: Path of Orchards | Linn: Path of Orchards | EUR-ES | Standard | Sin confirmar |  | CarbonFire Studio | Red Art Ganes | Linn: Path of Orchards: 1 h, MC 60 | Low |
-| Live A Live | Live A Live | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Live A Live: 32 h, MC 81, OC 82 | Low |
-| Llamasoft: The Jeff Minter Story | Llamasoft: The Jeff Minter Story | EUR-ES | Standard | Sin confirmar |  | Clear River Games | Meridiem Games | Llamasoft: The Jeff Minter Story: 4 h, MC 83, OC 81 | Low |
-| Loop Hero | Loop Hero | EUR-ES | Standard | Sin confirmar |  | Devolver Digital |  | Loop Hero: 50 h, MC 83, OC 84 | Low |
-| Lost Ruins | Lost Ruins | EUR-ES | Standard | Sin confirmar |  | DANGEN Entertainment | Red Art Games | Lost Ruins: 20 h, MC 76, OC 62 | Low |
-| Luck Be a Landlord | Luck Be a Landlord | EUR-ES | Standard | Sin confirmar |  | Fangamer |  | Luck Be a Landlord: 30 h, MC 80, OC 72 | Low |
-| Luigi's Mansion 2 HD | Luigi's Mansion 2 HD | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Luigi's Mansion 2 HD: 30 h, MC 77, OC 78 | Low |
-| Luigi's Mansion 3 | Luigi's Mansion 3 | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Luigi's Mansion 3: 25 h, MC 86, OC 85 | Low |
-| Lumines Remastered | Lumines Remastered | RF | #27 | Sin confirmar |  | Enhance | Limited Run | Lumines Remastered: 25 h, MC 83, OC 83 | Low |
-| Lumo | Lumo | EUR-ES | Standard | Sin confirmar |  | Rising Star Games |  | Lumo: 10 h, MC 77, OC 75 (variantes) | Low |
-| Lumo | Lumo |  | Standard | Digital |  |  |  | Lumo: 10 h, MC 77, OC 75 (variantes) | Low |
-| Lumo 2 | Lumo 2 | EUR-ES | Standard | Sin confirmar |  | Numskull Games |  | Lumo 2: 10 h, MC 67, OC 73 | Low |
-| Lumote | Lumote | EUR-UK | Standard | Sin confirmar |  | Wired Productions |  | Lumote: 7 h, MC 81, OC 72 | Low |
-| Lunar Lander Beyond | Lunar Lander Beyond | EUR-ES | Standard | Sin confirmar |  | Meridiem |  | Lunar Lander Beyond: 6 h, MC 64, OC 74 | Low |
-| Mandragora: Whispers of the Witch Tree | Mandragora: Whispers of the Witch Tree | EUR-ES | Standard | Sin confirmar |  | MY.GAMES |  | Mandragora: Whispers of the Witch Tree: 30 h, MC 77, OC 76 | Low |
-| Manifold Garden | Manifold Garden | USA | Standard | Sin confirmar |  | iam8bit | iam8bit | Manifold Garden: 10 h, MC 75, OC 82 | Low |
-| Marble It Up!: Ultra | Marble It Up!: Ultra | USA | Standard | Sin confirmar |  | PM Studios |  | Marble It Up!: Ultra: 10 h, MC 76, OC 78 | Low |
-| Mario + Rabbids: Kingdom Battle | Mario + Rabbids: Kingdom Battle | EUR-ES | Standard | Sin confirmar |  | Ubisoft |  | Mario + Rabbids: Kingdom Battle: 45 h, MC 85, OC 85 | Low |
-| Mario + Rabbids: Sparks of Hope | Mario + Rabbids: Sparks of Hope | EUR-ES | Standard | Sin confirmar |  | Ubisoft |  | Mario + Rabbids: Sparks of Hope: 40 h, MC 85, OC 86 | Low |
-| Mario Golf: Super Rush | Mario Golf: Super Rush | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Mario Golf: Super Rush: 50 h, MC 71, OC 70 | Low |
-| Mario Kart | Mario Kart | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Mario Kart: 40 h, MC 86 | Low |
-| Mario Strikers: Battle League Football | Mario Strikers: Battle League Football | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Mario Strikers: Battle League Football: 15 h, MC 73, OC 73 | Low |
-| Mario Vs Donkey Kong | Mario Vs Donkey Kong | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Mario Vs Donkey Kong: 15 h, MC 76, OC 77 | Low |
-| Marsupilami | Marsupilami | USA | Standard | Sin confirmar |  | Microids |  | Marsupilami: 10 h, MC 68, OC 74 | Low |
-| Marvel Cosmic Invasion | Marvel Cosmic Invasion | EUR-ES | Standard | Físico | 2026-03-13 | Dotemu | Meridiem Games | Marvel Cosmic Invasion: sin métricas | Low |
-| Master Detective Archives: RAIN CODE | Master Detective Archives: RAIN CODE | EUR-ES | Standard | Sin confirmar |  | Spike Chunsoft |  | Master Detective Archives: RAIN CODE: 45 h, MC 77, OC 78 | Low |
-| Max: The Curse of Brotherhood | Max: The Curse of Brotherhood | EUR-ES | Standard | Sin confirmar |  | Wired Productions |  | Max: The Curse of Brotherhood: 10 h, MC 73, OC 79 | Low |
-| Mega Man X: Legacy Collection 1 + 2 | Mega Man X; Mega Man X2; Mega Man X3; Mega Man X4; Mega Man X5; Mega Man X6; Mega Man X7; Mega Man X8 | USA | Standard | Sin confirmar |  | Capcom |  | Mega Man X: sin métricas; Mega Man X2: sin métricas; Mega Man X3: sin métricas; Mega Man X4: sin métricas; Mega Man X5: sin métricas; Mega Man X6: sin métricas; Mega Man X7: sin métricas; Mega Man X8: sin métricas | Low |
-| Mega Man Zero/ZX Legacy Collection | Mega Man Zero; Mega Man Zero 2; Mega Man Zero 3; Mega Man Zero 4; Mega Man ZX; Mega Man ZX Advent | USA | Standard | Sin confirmar |  | Capcom |  | Mega Man Zero: sin métricas; Mega Man Zero 2: sin métricas; Mega Man Zero 3: sin métricas; Mega Man Zero 4: sin métricas; Mega Man ZX: sin métricas; Mega Man ZX Advent: sin métricas | Low |
-| Mega Man: Legacy Collection 1 + 2 | Mega Man; Mega Man 10; Mega Man 2; Mega Man 3; Mega Man 4; Mega Man 5; Mega Man 6; Mega Man 7; Mega Man 8; Mega Man 9 | USA | Standard | Sin confirmar |  | Capcom |  | Mega Man: sin métricas; Mega Man 10: sin métricas; Mega Man 2: sin métricas; Mega Man 3: sin métricas; Mega Man 4: sin métricas; Mega Man 5: sin métricas; Mega Man 6: sin métricas; Mega Man 7: sin métricas; Mega Man 8: sin métricas; Mega Man 9: sin métricas | Low |
-| Megaman XI | Megaman XI | USA | Standard | Sin confirmar |  | Capcom |  | Megaman XI: 10 h, MC 80, OC 81 | Low |
-| Metal Slug Tactics | Metal Slug Tactics | EUR-ES | Standard | Sin confirmar |  | Dotemu | Pix'n Love Games | Metal Slug Tactics: 40 h, MC 77, OC 76 | Low |
-| Metroid Dread | Metroid Dread | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Metroid Dread: 15 h, MC 88, OC 87 | Low |
-| Metroid Prime Remastered | Metroid Prime Remastered | EUR-ES | Standard | Sin confirmar |  | NIntendo | Nintendo | Metroid Prime Remastered: 20 h, MC 94, OC 94 | Low |
-| Mighty Goose | Mighty Goose | USA | Standard | Sin confirmar |  | Limited Run |  | Mighty Goose: 6 h, MC 74, OC 73 | Low |
-| Ministry of Broadcast | Ministry of Broadcast | EUR-ES | Standard | Sin confirmar |  | Microids |  | Ministry of Broadcast: 10 h, MC 74, OC 71 | Low |
-| minit | minit | USA | Standard | Sin confirmar |  | Devolver Digital |  | minit: 5 h, MC 80, OC 80 | Low |
-| Monster Hunter Rise | Monster Hunter Rise | EUR-DE | Standard | Sin confirmar |  | Capcom |  | Monster Hunter Rise: 100 h, MC 88, OC 87 | Low |
-| Monument Valley: The trilogy | Monument Valley: The trilogy | EUR-ES | Standard | Sin confirmar |  | iam8bit |  | Monument Valley: The trilogy: 10 h, MC 82 | Low |
-| Moomintroll: La calidez del invierno | Moomintroll: La calidez del invierno | EUR-ES | Standard | Físico | 2026-09-18 | Hyper Games | iam8bit | Moomintroll: La calidez del invierno: sin métricas | Low |
-| Moonlighter | Moonlighter | EUR-UK | Standard | Sin confirmar |  | merge Games |  | Moonlighter: 25 h, MC 83, OC 82 | Low |
-| Moonscars | Moonscars | EUR-ES | Standard | Sin confirmar |  | Humble Games |  | Moonscars: 15 h, MC 65, OC 73 | Low |
-| Morbid: The Seven Acolytes | Morbid: The Seven Acolytes | EUR-ES | Standard | Sin confirmar |  | Merge Games |  | Morbid: The Seven Acolytes: 12 h, MC 71, OC 72 | Low |
-| Mother Russia Bleeds | Mother Russia Bleeds |  | Standard | Digital |  |  |  | Mother Russia Bleeds: sin métricas | Low |
-| Moving Out | Moving Out | EUR-UK | Standard | Sin confirmar |  | Team17 |  | Moving Out: 15 h, MC 77, OC 77 | Low |
-| Mr. DRILLER DrillLand | Mr. DRILLER DrillLand |  | Standard | Digital |  |  |  | Mr. DRILLER DrillLand: sin métricas | Low |
-| Mr. Run and Jump + Kombinera | Kombinera; Mr. Run and Jump | EUR-ES | Standard | Sin confirmar |  | Atari | Meridiem Games | Kombinera: 36 h, MC 77, OC 81; Mr. Run and Jump: 20 h, MC 75, OC 80 | Low |
-| My friend Pedro | My friend Pedro | EUR-ES | Standard | Sin confirmar |  | Devolver Digital |  | My friend Pedro: 10 h, MC 78, OC 80 | Low |
-| My Memory of Us | My Memory of Us | EUR-FR | Standard | Sin confirmar |  | Red Art Ganes | Meridiem Games | My Memory of Us: 8 h, MC 77, OC 74 | Low |
-| Narita boy | Narita boy | EUR-ES | Standard | Sin confirmar |  | Team17 | Selecta Play | Narita boy: 10 h, MC 74, OC 77 | Low |
-| Neon Blood | Neon Blood | EUR-ES | Standard | Sin confirmar |  | Meridiem Games | Meridiem Games | Neon Blood: 4 h, MC 64, OC 66 | Low |
-| Neon White | Neon White | EUR-ES | Standard | Sin confirmar |  | Annapurna Interactive | Meridiem Games | Neon White: 25 h, MC 89, OC 88 | Low |
-| Neva | Neva | EUR-ES | Standard | Sin confirmar |  | Devolver Digital | Meridiem Games | Neva: 6 h, MC 89, OC 87 | Low |
-| Neversong | Neversong | EUR-ES | Standard | Sin confirmar |  | Serenity Forge | Tesura Games | Neversong: 6 h, MC 78, OC 79 | Low |
-| New Joe & Mac: Caveman Ninja | New Joe & Mac: Caveman Ninja | EUR-ES | T-Rex Edition | Sin confirmar |  | Microids | Tesura Games | New Joe & Mac: Caveman Ninja: sin métricas | Low |
-| New Super Lucky's Tale | New Super Lucky's Tale | EUR-ES | Standard | Sin confirmar |  | PQube |  | New Super Lucky's Tale: 12 h, MC 76, OC 79 | Low |
-| New Super Mario Bros. U Deluxe | New Super Mario Bros. U Deluxe | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | New Super Mario Bros. U Deluxe: 28 h, MC 80, OC 79 | Low |
-| Ni No Kuni II: Revenant Kingdom Prince's Edition | Ni No Kuni II: Revenant Kingdom Prince's Edition | EUR-ES | Standard | Sin confirmar |  | Bandai Namco | Bandai Namco | Ni No Kuni II: Revenant Kingdom Prince's Edition: MC 81, OC 83 | Low |
-| Ni no Kuni: La ira de la Bruja Blanca | Ni no Kuni: La ira de la Bruja Blanca | EUR-ES | Standard | Sin confirmar |  | Bandai Namco | Bandai Namco | Ni no Kuni: La ira de la Bruja Blanca: 80 h, MC 82, OC 86 | Low |
-| NieR:Automata The End of YoRHa Edition | NieR:Automata The End of YoRHa Edition | EUR-ES | Standard | Sin confirmar |  | Square Enix | Square Enix | NieR:Automata The End of YoRHa Edition: MC 89, OC 88 | Low |
-| Nikoderiko | Nikoderiko | EUR-ES | Standard | Sin confirmar |  | MY.GAMES | Meridiem Games | Nikoderiko: 15 h, MC 82, OC 88 | Low |
-| Nine Sols | Nine Sols | EUR-ES | Standard | Sin confirmar |  | Fangamer |  | Nine Sols: 30 h, MC 86, OC 86 | Low |
-| NInja Gaiden Master Collection | Ninja Gaiden 3: Razor's Edge; Ninja Gaiden Sigma; Ninja Gaiden Sigma 2 | ASIA | Standard | Sin confirmar |  | Koei Tecmo |  | Ninja Gaiden 3: Razor's Edge: sin métricas; Ninja Gaiden Sigma: sin métricas; Ninja Gaiden Sigma 2: sin métricas | Low |
-| Ninja Gaiden Ragebound | Ninja Gaiden Ragebound | EUR-ES | Standard | Sin confirmar |  | Dotemu |  | Ninja Gaiden Ragebound: 15 h, MC 88, OC 86 | Low |
-| Nintendo Switch Sports | Nintendo Switch Sports | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Nintendo Switch Sports: 15 h, MC 72, OC 70 | Low |
-| Nintendo World Championships: NES | Nintendo World Championships: NES | EUR-UK | Standard | Sin confirmar |  | Nintendo | Nintendo | Nintendo World Championships: NES: 12 h, MC 73, OC 71 | Low |
-| Nocturnal | Nocturnal | EUR-ES | Standard | Sin confirmar |  | Pix'n Love Games | Meridiem Games | Nocturnal: 5 h, MC 81, OC 76 | Low |
-| Nuclear Blaze | Nuclear Blaze | EUR-ES | Standard | Sin confirmar |  | Red Art Ganes | Selecta Play | Nuclear Blaze: 5 h, MC 80, OC 77 | Low |
-| Octopath Traveler | Octopath Traveler | EUR-ES | Standard | Sin confirmar |  | Square Enix | Square Enix | Octopath Traveler: 100 h, MC 83, OC 84 | Low |
-| Octopath Traveler 0 | Octopath Traveler 0 | EUR-ES | Standard | Sin confirmar |  | Square Enix | Nintendo | Octopath Traveler 0: 100 h, MC 79, OC 82 | Low |
-| Octopath Traveler II | Octopath Traveler II | EUR-ES | Standard | Sin confirmar |  | Square Enix | Square Enix | Octopath Traveler II: 100 h, MC 85, OC 85 | Low |
-| Oddworld Collection | Oddworld: Munch's Oddysee; Oddworld: New 'n' Tasty; Oddworld: Stranger's Wrath | EUR-ES | Standard | Sin confirmar |  | Microids | Meridiem Games | Oddworld: Munch's Oddysee: sin métricas; Oddworld: New 'n' Tasty: sin métricas; Oddworld: Stranger's Wrath: sin métricas | Low |
-| Off | Off | USA | Standard | Sin confirmar |  | Fangamer |  | Off: 10 h, MC 83, OC 79 | Low |
-| Okami HD | Okami HD | JPN | Standard | Sin confirmar |  | Capcom |  | Okami HD: 50 h, MC 89, OC 87 | Low |
-| Okinawa Rush | Okinawa Rush | EUR-ES | Standard | Sin confirmar |  | PixelHeart | PixelHeart | Okinawa Rush: 10 h, MC 81, OC 82 | Low |
-| Old School Rally - Special Edition | Old School Rally - Special Edition | EUR-ES | Standard | Sin confirmar |  | Astrolabe Games | Meridiem | Old School Rally - Special Edition: 20 h, MC 77, OC 75 | Low |
-| OmegaBot | OmegaBot | EUR-ES | Standard | Sin confirmar |  | Red Art Ganes | Red Art Ganes | OmegaBot: 6 h, MC 63, OC 67 | Low |
-| Once Upon A Katamari | Once Upon A Katamari | EUR-ES | Standard | Sin confirmar |  | Bandai Namco | Bandai Namco | Once Upon A Katamari: 20 h, MC 79, OC 81 | Low |
-| Operation Night Strikers | Night Striker; Operation Thunderbolt; Operation Wolf; Space Gun | EUR-ES | Standard | Físico | 2026-01-23 | Clear River Games | Game Outlet | Night Striker: sin métricas; Operation Thunderbolt: sin métricas; Operation Wolf: sin métricas; Space Gun: sin métricas | Low |
-| Operation Wolf Returns: First Mission | Operation Wolf Returns: First Mission | EUR-ES | Standard | Sin confirmar |  | Microids |  | Operation Wolf Returns: First Mission: 2 h, MC 60, OC 70 | Low |
-| Ori and The Blind Forest | Ori and The Blind Forest | EUR-ES | Standard | Sin confirmar |  | Skybound Games | Meridiem Games | Ori and The Blind Forest: 12 h, MC 90, OC 88 | Low |
-| Ori and the Will of the Wisps | Ori and the Will of the Wisps | EUR-ES | Standard | Sin confirmar |  | Skybound Games | Meridiem Games | Ori and the Will of the Wisps: 20 h, MC 93, OC 90 | Low |
-| Outer Wilds | Outer Wilds | EUR-ES | Archaeologist Edition | Sin confirmar |  | Annapurna Interactive | Annapurna Interactive | Outer Wilds: 25 h, MC 82, OC 85 | Low |
-| Overlord Escape from Nazarick | Overlord Escape from Nazarick | EUR-ES | Standard | Sin confirmar |  | Kadokawa Games | Selecta Play | Overlord Escape from Nazarick: sin métricas | Low |
-| Owlboy | Owlboy | EUR-FR | Standard | Sin confirmar |  | SOEDESCO |  | Owlboy: 13 h, MC 87, OC 88 | Low |
-| Pang Adventures | Pang Adventures | EUR-ES | Buster Edition | Sin confirmar |  | Meridiem Games | Meridiem Games | Pang Adventures: 4 h, MC 73, OC 67 | Low |
-| Panzer Dragoon | Panzer Dragoon |  | Standard | Digital |  |  |  | Panzer Dragoon: sin métricas | Low |
-| Paper Mario: La puerta milenaria | Paper Mario: La puerta milenaria | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Paper Mario: La puerta milenaria: 50 h, MC 88, OC 88 | Low |
-| Paper Mario: The Origami King | Paper Mario: The Origami King | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Paper Mario: The Origami King: 35 h, MC 80, OC 78 | Low |
-| Paper Trail | Paper Trail |  | Standard | Digital |  |  |  | Paper Trail: sin métricas | Low |
-| Papetura | Papetura | EUR-ES | Standard | Sin confirmar |  | Feardemic | Meridiem Games | Papetura: 2 h, MC 69, OC 78 | Low |
-| Patapon 1+2 Replay | Patapon; Patapon 2 | EUR-ES | Standard | Sin confirmar |  | Bandai Namco; Sony Interactive Entertainment | Bandai Namco | Patapon: sin métricas; Patapon 2: sin métricas | Low |
-| Pentiment | Pentiment | RF | #229 | Sin confirmar |  | Limited Run | Limited Run | Pentiment: 25 h, MC 90, OC 86 | Low |
-| Pepper Grinder | Pepper Grinder | EUR-ES | Standard | Sin confirmar |  | Devolver Digital | Devolver Digital | Pepper Grinder: 8 h, MC 79, OC 79 | Low |
-| Phoenix Wright: Ace Attorney | Justice for All; Phoenix Wright: Ace Attorney; Trials and Tribulations (2004) | JPN | Standard | Sin confirmar |  | Capcom |  | Justice for All: sin métricas; Phoenix Wright: Ace Attorney: sin métricas; Trials and Tribulations (2004): sin métricas | Low |
-| Pikmin 1+2 | Pikmin; Pikmin 2 | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Pikmin: sin métricas; Pikmin 2: sin métricas | Low |
-| Pikmin 3 Deluxe | Pikmin 3 Deluxe | EUR-DE | Standard | Sin confirmar |  | Nintendo | Nintendo | Pikmin 3 Deluxe: 25 h, MC 85, OC 85 | Low |
-| Pikmin 4 | Pikmin 4 | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Pikmin 4: 40 h, MC 87, OC 88 | Low |
-| Pinstripe | Pinstripe | EUR-ES | Standard | Sin confirmar |  | avance | Tesura Games | Pinstripe: 6 h, MC 74, OC 77 | Low |
-| Pizza Tower | Pizza Tower | EUR-ES | Standard | Sin confirmar |  | Fangamer |  | Pizza Tower: 20 h, MC 89, OC 91 | Low |
-| Planet of Lana | Planet of Lana | RF | #131 | Sin confirmar |  | Thunderful Publishing | Super Rare Games | Planet of Lana: 5 h, MC 74, OC 81 | Low |
-| PlateUp! | PlateUp! | USA | Standard | Sin confirmar |  | Numskull Games |  | PlateUp!: MC 71, OC 73 | Low |
-| Pocky & Rocky Reshrined | Pocky & Rocky Reshrined | EUR-ES | Standard | Sin confirmar |  | ININ Games | Tesura Games | Pocky & Rocky Reshrined: 6 h, MC 81, OC 78 | Low |
-| Potion Permit | Potion Permit | EUR-ES | Complete Edition | Sin confirmar |  | pqube | Meridiem Games | Potion Permit: 35 h, MC 74, OC 71 | Low |
-| Prince of Persia: The Lost Crown | Prince of Persia: The Lost Crown | EUR-ES | Standard | Sin confirmar |  | Ubisoft |  | Prince of Persia: The Lost Crown: 30 h, MC 88, OC 87 | Low |
-| Princess Peach Showtime! | Princess Peach Showtime! | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Princess Peach Showtime!: 18 h, MC 74, OC 77 | Low |
-| Profesor Rubik's Brain Fitness | Profesor Rubik's Brain Fitness |  | Standard | Digital |  |  |  | Profesor Rubik's Brain Fitness: sin métricas | Low |
-| Pronty | Pronty | EUR-ES | Standard | Sin confirmar |  | Happinet Corporation | Clever River Games | Pronty: 12 h, MC 71, OC 73 | Low |
-| Puzzle Bobble EveryBubble! | Puzzle Bobble EveryBubble! | EUR-ES | Standard | Sin confirmar |  | ININ Games |  | Puzzle Bobble EveryBubble!: 48 h, MC 79, OC 79 | Low |
-| Q.U.B.E. 10th Anniversary | Q.U.B.E. 10th Anniversary | EUR-ES | Standard | Sin confirmar |  | Clear River Games |  | Q.U.B.E. 10th Anniversary: 10 h, MC 85, OC 82 | Low |
-| Rayman Legends: Definitive Edition | Rayman Legends: Definitive Edition | EUR-ES | Standard | Sin confirmar |  | Ubisoft |  | Rayman Legends: Definitive Edition: 30 h, MC 84, OC 86 | Low |
-| Rayman: 30th Anniversary Edition | Rayman: 30th Anniversary Edition | EUR-ES | Standard | Físico | 2026-06-26 | Ubisoft | Atari | Rayman: 30th Anniversary Edition: MC 70 | Low |
-| Read Only Memories - Double Pack | 2064: Read Only Memories; Read Only Memories: NEURODIVER | EUR-ES | Standard | Sin confirmar |  | Numskull Games | Meridiem Games | 2064: Read Only Memories: sin métricas; Read Only Memories: NEURODIVER: sin métricas | Low |
-| Rebel Transmute | Rebel Transmute | EUR-ES | Standard | Sin confirmar |  | Jandusoft | Tesura Games | Rebel Transmute: 25 h | Low |
-| Record of Lodoss War: Deedlit in Wonder Labyrinth | Record of Lodoss War: Deedlit in Wonder Labyrinth | EUR-ES | Standard | Sin confirmar |  | Red Art Ganes | Selecta Vision | Record of Lodoss War: Deedlit in Wonder Labyrinth: 10 h, MC 83, OC 78 | Low |
-| Red Dead Redemption | Red Dead Redemption | EUR-ES | Standard | Sin confirmar |  | Take Two |  | Red Dead Redemption: 40 h, MC 83, OC 79 | Low |
-| Retro City Rampage DX | Retro City Rampage DX |  | Standard | Digital |  |  |  | Retro City Rampage DX: sin métricas | Low |
-| Revita | Revita | EUR-ES | Standard | Sin confirmar |  | Plug In Digital | Red Art Ganes | Revita: 40 h, MC 78 | Low |
-| Rhythm Paradise Groove | Rhythm Paradise Groove | EUR-ES | Standard | Físico | 2026-07-02 | Nintendo | Nintendo | Rhythm Paradise Groove: sin métricas | Low |
-| Rive | Rive |  | Standard | Digital |  |  |  | Rive: sin métricas | Low |
-| River City Girls 1 & 2 | River City Girls; River City Girls 2 | JPN | Standard | Sin confirmar |  | Arc System Works |  | River City Girls: sin métricas; River City Girls 2: sin métricas | Low |
-| Rocket Knight Adventures: Re-Sparked | Rocket Knight Adventures; Sparkster; Sparkster: Rocket Knight Adventures 2 | RF | #209 | Sin confirmar |  | Limited Run | Limited Run | Rocket Knight Adventures: sin métricas; Sparkster: sin métricas; Sparkster: Rocket Knight Adventures 2: sin métricas | Low |
-| RollerCoaster Tycoon Adventures Deluxe | RollerCoaster Tycoon Adventures Deluxe | EUR-ES | Standard | Sin confirmar |  | Atari |  | RollerCoaster Tycoon Adventures Deluxe: 15 h, MC 56, OC 57 | Low |
-| Rusted Moss | Rusted Moss | JPN | Standard | Sin confirmar |  | PLAYISM |  | Rusted Moss: 20 h, MC 78 | Low |
-| Rusty Rabbit | Rusty Rabbit | JPN | Standard | Sin confirmar |  | Netease Games |  | Rusty Rabbit: 25 h, MC 73, OC 69 | Low |
-| Saga of Sins | Saga of Sins | EUR-ES | Standard | Sin confirmar |  | Just For Games |  | Saga of Sins: 5 h, MC 70, OC 65 | Low |
-| Sakuna: Of Rice And Ruin | Sakuna: Of Rice And Ruin | EUR-ES | Standard | Sin confirmar |  | Marvelous |  | Sakuna: Of Rice And Ruin: 50 h, MC 80, OC 81 | Low |
-| Samba de Amigo | Samba de Amigo | EUR-ES | Standard | Sin confirmar |  | Sega |  | Samba de Amigo: 8 h, MC 71, OC 73 | Low |
-| Samurai Jack: Battle Through Time | Samurai Jack: Battle Through Time | JPN | Standard | Sin confirmar |  | Adult Swim Games | EXNOA | Samurai Jack: Battle Through Time: 10 h, MC 70, OC 72 | Low |
-| Sanabi | Sanabi | EUR-ES | Standard | Sin confirmar |  | Red Art Games | Meridiem Games | Sanabi: 15 h, MC 83, OC 82 | Low |
-| Sayonara Wild Hearts | Sayonara Wild Hearts | EUR-DE | Standard | Sin confirmar |  | Annapurna Interactive |  | Sayonara Wild Hearts: 10 h, MC 84, OC 86 | Low |
-| SCHiM | SCHiM | EUR-ES | Standard | Sin confirmar |  | Extra Nice | iam8bit | SCHiM: 5 h, MC 70, OC 71 | Low |
-| Sea of Solitude: The Director's Cut | Sea of Solitude: The Director's Cut | EUR-ES | Standard | Sin confirmar |  | Quantic Dreams | Meridiem Games | Sea of Solitude: The Director's Cut: MC 69, OC 62 | Low |
-| Sea of Stars | Sea of Stars | EUR-ES | Standard | Sin confirmar |  | Sabotage Studio | iam8bit | Sea of Stars: 40 h, MC 90, OC 89 | Low |
-| Selfloss | Selfloss | EUR-ES | Standard | Sin confirmar |  | Silver Lining | Tesura Games | Selfloss: 8 h, MC 73, OC 64 | Low |
-| Severed Steel | Severed Steel | EUR-ES | Standard | Sin confirmar |  | Merge Games | Tesura Games | Severed Steel: 15 h, MC 76, OC 79 | Low |
-| Shadow Labyrinth | Shadow Labyrinth | EUR-ES | Standard | Sin confirmar |  | Bandai Namco | Bandai Namco | Shadow Labyrinth: 35 h, MC 73, OC 70 | Low |
-| Shadow of the Ninja - Reborn | Shadow of the Ninja - Reborn | EUR-ES | Standard | Sin confirmar |  | ININ Games | Meridiem Games | Shadow of the Ninja - Reborn: 12 h, MC 79, OC 78 | Low |
-| Shantae | Shantae | RF | #83 | Sin confirmar |  | Limited Run | Limited Run | Shantae: 12 h, MC 74, OC 71 | Low |
-| Shantae Advance: Risky Revolution | Shantae Advance: Risky Revolution | RF | Standard | Sin confirmar |  | Limited Run |  | Shantae Advance: Risky Revolution: 10 h, MC 74, OC 76 | Low |
-| Shantae and the seven sirens | Shantae and the seven sirens | RF | #72 | Sin confirmar |  | Limited Run | Limited Run | Shantae and the seven sirens: 12 h, MC 79, OC 75 | Low |
-| Shantae: Half Genie Hero | Shantae: Half Genie Hero | EUR-ES | Ultimate Edition | Sin confirmar |  | PQube |  | Shantae: Half Genie Hero: 10 h, MC 84, OC 83 | Low |
-| Shantae: Risky Revenge | Shantae: Risky Revenge | RF | #84 | Sin confirmar |  | Limited Run | Limited Run | Shantae: Risky Revenge: 8 h, MC 74, OC 75 | Low |
-| Sheepo | Sheepo | RF | Standard | Sin confirmar |  | Limited Run | Limited Run | Sheepo: 5 h, MC 70 | Low |
-| Shing | Shing |  | Standard | Digital |  |  |  | Shing: sin métricas | Low |
-| SHINOBI: Art of Vengeance | SHINOBI: Art of Vengeance | JPN | Standard | Sin confirmar |  | Sega | Sega | SHINOBI: Art of Vengeance: 15 h, MC 87, OC 88 | Low |
-| Shovel Knight: Treasure Trove | Shovel Knight: Treasure Trove | EUR-ES | Standard | Sin confirmar |  | Yacht Club Games |  | Shovel Knight: Treasure Trove: 15 h, MC 91, OC 89 | Low |
-| Sid Meier's Civilization VI | Sid Meier's Civilization VI | EUR-ES | Standard | Sin confirmar |  | 2K |  | Sid Meier's Civilization VI: 100 h, MC 86, OC 88 | Low |
-| Sifu | Sifu | EUR-ES | Vengance Edition | Sin confirmar |  | Microids | Meridiem Games | Sifu: 20 h, MC 81, OC 81 | Low |
-| Signalis | Signalis | EUR-ES | Standard | Sin confirmar |  | Humble Games |  | Signalis: 15 h, MC 84, OC 82 | Low |
-| Silt | Silt | EUR-ES | Standard | Sin confirmar |  | Fireshine Games | Tesura Games | Silt: 5 h, MC 72, OC 73 | Low |
-| Sir Lovelot | Sir Lovelot | EUR-ES | Standard | Sin confirmar |  | Pixel Games | Red Art Ganes | Sir Lovelot: 5 h, MC 66, OC 67 (variantes) | Low |
-| Sir Lovelot | Sir Lovelot |  | Standard | Digital |  |  |  | Sir Lovelot: 5 h, MC 66, OC 67 (variantes) | Low |
-| Slay the princess | Slay the princess | EUR-ES | Standard | Sin confirmar |  | Serenity Forge |  | Slay the princess: 15 h, MC 91, OC 89 | Low |
-| Smelter | Smelter | EUR-ES | Standard | Sin confirmar |  | DANGEN Entertainment | Red Art Ganes | Smelter: 15 h, MC 75, OC 70 | Low |
-| Snow Bros 2 Special | Snow Bros 2 Special | EUR-ES | Standard | Sin confirmar |  | Clear River Games | Meridiem Games | Snow Bros 2 Special: 5 h, MC 58, OC 65 | Low |
-| Snow Bros. Nick & Tom Special | Snow Bros. Nick & Tom Special | EUR-ES | Standard | Sin confirmar |  | Clear River |  | Snow Bros. Nick & Tom Special: MC 60, OC 57 | Low |
-| Souldiers | Souldiers | EUR-UK | Standard | Sin confirmar |  | Just For Games |  | Souldiers: 40 h, MC 72, OC 76 | Low |
-| Space Invaders Forever | Space Invaders Forever | EUR-ES | Special Edition | Sin confirmar |  | ININ Games | Tesura Games | Space Invaders Forever: 80 h, MC 65, OC 66 | Low |
-| Spinch | Spinch | USA | Standard | Sin confirmar |  | Akupara Games |  | Spinch: 10 h, MC 69, OC 70 | Low |
-| Spiritfall | Spiritfall | EUR-UK | SRG | Sin confirmar |  | Super Rare Games |  | Spiritfall: 15 h, MC 90, OC 89 | Low |
-| Spiritfarer | Spiritfarer | USA | Standard | Sin confirmar |  | Thunder Lotus Games | iam8bit | Spiritfarer: 35 h, MC 84, OC 85 | Low |
-| Splasher | Splasher | EUR-ES | Standard | Sin confirmar |  | Red Art Ganes |  | Splasher: 8 h, MC 82, OC 83 | Low |
-| Spyro Reignited Trilogy | Spyro 2: Ripto's Rage!; Spyro the Dragon; Spyro: Year of the Dragon | EUR-ES | Standard | Sin confirmar |  | Activision |  | Spyro 2: Ripto's Rage!: sin métricas; Spyro the Dragon: sin métricas; Spyro: Year of the Dragon: sin métricas | Low |
-| Star Wars: Jedi Knight Collection | Star Wars™ Jedi Knight II: Jedi Outcast; Star Wars™ Jedi Knight: Jedi Academy | EUR-ES | Standard | Sin confirmar |  | THQ Nordic |  | Star Wars™ Jedi Knight II: Jedi Outcast: 20 h, MC 64, OC 62; Star Wars™ Jedi Knight: Jedi Academy: 15 h, MC 68, OC 67 | Low |
-| Steamworld Dig | Steamworld Dig |  | Standard | Digital |  |  |  | Steamworld Dig: sin métricas | Low |
-| SteamWorld Dig 2 | SteamWorld Dig 2 | EUR-ES | Standard | Sin confirmar |  | Rising Star Games |  | SteamWorld Dig 2: 15 h, MC 88, OC 88 | Low |
-| Steamworld Heist | Steamworld Heist |  | Standard | Digital |  |  |  | Steamworld Heist: sin métricas | Low |
-| SteamWorld Hesit II | SteamWorld Hesit II | EUR-ES | Standard | Sin confirmar |  | Thunderful Publishing | bumble3ee | SteamWorld Hesit II: 30 h, MC 79, OC 82 | Low |
-| Steel Assault | Steel Assault | RF | #179 | Sin confirmar |  | Tribute Games | Limited Run | Steel Assault: 3 h, MC 75, OC 78 | Low |
-| Stories from Sol: The Gun-Dog | Stories from Sol: The Gun-Dog | EUR-ES | Starship Edition | Sin confirmar |  | Astrolabe Games | Merdiem | Stories from Sol: The Gun-Dog: 13 h, MC 84, OC 79 | Low |
-| Streets of Rage 4 | Streets of Rage 4 | EUR-ES | Anniversary Edition | Sin confirmar |  | Merge Games | Tesura Games | Streets of Rage 4: 20 h, MC 87, OC 84 | Low |
-| Suika Game | Suika Game | JPN | Standard | Sin confirmar |  | Aladdin X |  | Suika Game: 15 h, MC 78 | Low |
-| Summer in Mara | Summer in Mara | EUR-ES | Standard | Sin confirmar |  | Chibig | Tesura Games | Summer in Mara: 25 h, MC 59, OC 61 | Low |
-| Sunblaze | Sunblaze | ASIA | Standard | Sin confirmar |  | Bonus Stage Publishing |  | Sunblaze: 15 h, MC 75, OC 78 | Low |
-| Super Bomberman R | Super Bomberman R | EUR-ES | Standard | Sin confirmar |  | Konami |  | Super Bomberman R: 12 h, MC 62, OC 65 | Low |
-| Super Bomberman R 2 | Super Bomberman R 2 | EUR-ES | Standard | Sin confirmar |  | Konami |  | Super Bomberman R 2: 12 h, MC 68, OC 68 | Low |
-| Super Chariot | Super Chariot | EUR-ES | Standard | Sin confirmar |  | Microids |  | Super Chariot: 25 h, MC 76, OC 77 | Low |
-| Super Life of Pixel | Super Life of Pixel | RF | Standard | Sin confirmar |  | WhiteMoon Dreams | Strictly Limited | Super Life of Pixel: sin métricas | Low |
-| Super Mario 3D All Stars | Super Mario 64; Super Mario Galaxy; Super Mario Sunshine | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Super Mario 64: sin métricas; Super Mario Galaxy: sin métricas; Super Mario Sunshine: sin métricas | Low |
-| Super Mario 3D World + Bowser's Fury | Super Mario 3D World + Bowser's Fury | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Super Mario 3D World + Bowser's Fury: 25 h, MC 89, OC 89 | Low |
-| Super Mario Bros Wonder | Super Mario Bros Wonder | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Super Mario Bros Wonder: 20 h, MC 92, OC 91 | Low |
-| Super Mario Galaxy + Super Mario Galaxy 2 | Super Mario Galaxy + Super Mario Galaxy 2 | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Super Mario Galaxy + Super Mario Galaxy 2: 45 h, MC 88, OC 86 | Low |
-| Super Mario Maker 2 | Super Mario Maker 2 | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Super Mario Maker 2: 18 h, MC 88, OC 88 | Low |
-| Super Mario Odyssey | Super Mario Odyssey | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Super Mario Odyssey: 60 h, MC 97, OC 97 | Low |
-| Super Monkey Ball Banana Mania | Super Monkey Ball Banana Mania | EUR-ES | Launch Edition | Sin confirmar |  | Sega |  | Super Monkey Ball Banana Mania: 30 h, MC 76, OC 77 | Low |
-| Super Monkey Ball: Banana Rumble | Super Monkey Ball: Banana Rumble | EUR-ES | Standard | Sin confirmar |  | Sega | Nintendo | Super Monkey Ball: Banana Rumble: 10 h, MC 77, OC 77 | Low |
-| Super Smash Bros Ultimate | Super Smash Bros Ultimate | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Super Smash Bros Ultimate: 50 h, MC 93, OC 92 | Low |
-| Super Zangyura | Super Zangyura | EUR-ES | Standard | Sin confirmar |  | Mediascape | Red Art Ganes | Super Zangyura: MC 80 | Low |
-| SuperEpic: The Entertainment War | SuperEpic: The Entertainment War | EUR-ES | Standard | Sin confirmar |  | Numskull Games |  | SuperEpic: The Entertainment War: 15 h, MC 76, OC 75 | Low |
-| Sword of the Vagrant | Sword of the Vagrant | EUR-ES | Standard | Sin confirmar |  | RAINYFROG | Red Art Ganes | Sword of the Vagrant: 15 h, MC 85, OC 60 | Low |
-| Tactics Ogre: Reborn | Tactics Ogre: Reborn | EUR-UK | Standard | Sin confirmar |  | Square Enix | Square Enix | Tactics Ogre: Reborn: 120 h, MC 84, OC 84 | Low |
-| Tardy | Tardy |  | Standard | Digital |  |  |  | Tardy: sin métricas | Low |
-| Teenage Mutant Ninja Turtles: Shredder's Revenge | Teenage Mutant Ninja Turtles: Shredder's Revenge | EUR-ES | Standard | Sin confirmar |  | Merge Games | Tesura Games | Teenage Mutant Ninja Turtles: Shredder's Revenge: 5 h, MC 87, OC 87 | Low |
-| Terminator 2D: NO FATE | Terminator 2D: NO FATE | EUR-ES | Day One Edition | Sin confirmar |  | Reef Entertainment |  | Terminator 2D: NO FATE: 3 h, MC 68, OC 75 | Low |
-| Terracotta | Terracotta | EUR-ES | Standard | Sin confirmar |  | Tesura Games | Tesura Games | Terracotta: sin métricas | Low |
-| Teslagrad | Teslagrad | EUR-ES | Standard | Sin confirmar |  | SOEDESCO |  | Teslagrad: 7/8 h, MC 79/81, OC 79/81 (variantes) | Low |
-| Teslagrad Power Pack | Teslagrad; Teslagrad II | EUR-ES | Standard | Sin confirmar |  | Maximum Entertainment |  | Teslagrad: 7/8 h, MC 79/81, OC 79/81 (variantes); Teslagrad II: 8 h, MC 69, OC 72 | Low |
-| Tetris 99 | Tetris 99 | EUR-ES | Standard | Sin confirmar |  | Nintendo |  | Tetris 99: 40 h, MC 83, OC 83 | Low |
-| Tetris Effect | Tetris Effect | JPN | Standard | Sin confirmar |  | Enhance Games | SUPERDELUXE GAMES | Tetris Effect: 10 h, MC 94, OC 89 | Low |
-| Tetris forever | Tetris forever | EUR-ES | Standard | Sin confirmar |  | Digital Eclipse |  | Tetris forever: 6 h, MC 85, OC 81 | Low |
-| Tevi | Tevi | EUR-ES | Standard | Sin confirmar |  | Numskull Games | Meridiem Games | Tevi: 35 h, MC 81, OC 82 | Low |
-| The Cub | The Cub | EUR-ES | Back to Earth Edition | Sin confirmar |  | Meridiem Games | Meridiem Games | The Cub: 4 h, MC 74, OC 75 | Low |
-| The DioField Chronicle | The DioField Chronicle | EUR-ES | Standard | Sin confirmar |  | Square Enix | Square Enix | The DioField Chronicle: 35 h, MC 67, OC 71 | Low |
-| The Doinksoft Collection | Demon Throttle; Gato Roboto; Gunbrella | EUR-ES | Standard | Sin confirmar |  | Devolver Digital | Devolver Digital | Demon Throttle: sin métricas; Gato Roboto: sin métricas; Gunbrella: sin métricas | Low |
-| The First Tree | The First Tree | RF | Standard | Sin confirmar |  | Strictly Limited |  | The First Tree: 3 h, MC 81, OC 80 | Low |
-| The Friends of Ringo Ishikawa & Arrest of a Stone Buddha | Arrest of a Stone Buddha; The Friends of Ringo Ishikawa | ASIA | Standard | Sin confirmar |  | Circel ENT |  | Arrest of a Stone Buddha: sin métricas; The Friends of Ringo Ishikawa: sin métricas | Low |
-| The Great Ace Attorney Chronicles | The Great Ace Attorney 2: Resolve; The Great Ace Attorney: Adventures | USA | Standard | Sin confirmar |  | Capcom |  | The Great Ace Attorney 2: Resolve: sin métricas; The Great Ace Attorney: Adventures: sin métricas | Low |
-| The House in Fata Morgana: Dreams of the Revenants Edition | The House in Fata Morgana: Dreams of the Revenants Edition | EUR-ES | Standard | Físico | 2026-08-20 | Clear River Games | Game Outlet | The House in Fata Morgana: Dreams of the Revenants Edition: MC 96 | Low |
-| The Karate Kid Street Rumble | The Karate Kid Street Rumble | EUR-ES | Standard | Sin confirmar |  | GameMill Entertainment | Meridiem Games | The Karate Kid Street Rumble: 3 h, MC 55, OC 63 | Low |
-| The Knight Witch | The Knight Witch | EUR-UK | Standard | Sin confirmar |  | Team17 | bumble3ee | The Knight Witch: 15 h, MC 72, OC 73 | Low |
-| The Last Campfire | The Last Campfire |  | Standard | Digital |  |  |  | The Last Campfire: sin métricas | Low |
-| The Last Faith | The Last Faith | EUR-ES | Standard | Sin confirmar |  | Playstack |  | The Last Faith: 25 h, MC 74, OC 73 | Low |
-| The Legend of Zelda: Breath of the Wild | The Legend of Zelda: Breath of the Wild | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | The Legend of Zelda: Breath of the Wild: 120 h, MC 97, OC 96 | Low |
-| The Legend of Zelda: Echoes of Wisdom | The Legend of Zelda: Echoes of Wisdom | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | The Legend of Zelda: Echoes of Wisdom: 30 h, MC 85, OC 85 | Low |
-| The Legend of Zelda: Link's Awakening | The Legend of Zelda: Link's Awakening | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | The Legend of Zelda: Link's Awakening: 20 h, MC 87, OC 87 | Low |
-| The Legend of Zelda: Skyward Sword HD | The Legend of Zelda: Skyward Sword HD | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | The Legend of Zelda: Skyward Sword HD: 40 h, MC 81, OC 82 | Low |
-| The Legend of Zelda: Tears of the Kingdom | The Legend of Zelda: Tears of the Kingdom | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | The Legend of Zelda: Tears of the Kingdom: 150 h, MC 96, OC 95 | Low |
-| The Making of Karateka | The Making of Karateka | EUR-ES | Standard | Sin confirmar |  | Clear River Games | Meridiem Games | The Making of Karateka: 5 h, MC 84, OC 85 | Low |
-| The Many Pieces of Mr. Coo | The Many Pieces of Mr. Coo | EUR-ES | Standard | Sin confirmar |  | Meridiem Games | Meridiem Games | The Many Pieces of Mr. Coo: 3 h, MC 72, OC 66 | Low |
-| The Messenger | The Messenger | EUR-ES | Standard | Sin confirmar |  | Devolver Digital | Meridiem Games | The Messenger: 15 h, MC 86, OC 86 (variantes) | Low |
-| The Messenger | The Messenger |  | Standard | Digital |  |  |  | The Messenger: 15 h, MC 86, OC 86 (variantes) | Low |
-| The Pathless | The Pathless | EUR-ES | Standard | Sin confirmar |  | Anapurna | iam8bit | The Pathless: 10 h, MC 77, OC 78 | Low |
-| The Pedestrian | The Pedestrian | EUR-UK | SRG | Sin confirmar |  | Super Rare Games |  | The Pedestrian: 5 h, MC 83, OC 79 | Low |
-| The Plucky Squire | The Plucky Squire | EUR-ES | Standard | Sin confirmar |  | Devolver Digital | Meridiem Games | The Plucky Squire: 10 h, MC 72, OC 82 | Low |
-| The Rogue Prince of Persia | The Rogue Prince of Persia | EUR-ES | Standard | Sin confirmar |  | Ubisoft |  | The Rogue Prince of Persia: 20 h, MC 82, OC 86 | Low |
-| The Stanley Parable | The Stanley Parable | EUR-ES | Ultra Deluxe | Sin confirmar |  | iam8bit | iam8bit | The Stanley Parable: 8 h, MC 87, OC 90 | Low |
-| The Witcher 3: Wild Hunt | The Witcher 3: Wild Hunt | EUR-ES | Standard | Sin confirmar |  | CD Projekt RED |  | The Witcher 3: Wild Hunt: 120 h, MC 93, OC 93 | Low |
-| Tin Hearts | Tin Hearts | EUR-ES | Standard | Sin confirmar |  | Wired Productions |  | Tin Hearts: 25 h, MC 81, OC 79 | Low |
-| Tiny Bookshop | Tiny Bookshop | EUR-ES | Standard | Sin confirmar |  | Skystone Games | Tesura Games | Tiny Bookshop: 30 h, MC 82, OC 82 | Low |
-| Tinykin | Tinykin | RF | #102 | Sin confirmar |  | Super Rare Games | Super Rare Games | Tinykin: 10 h, MC 87, OC 82 | Low |
-| Toki | Toki | EUR-ES | Standard | Sin confirmar |  | Microids | Meridiem Games | Toki: 4 h, MC 66, OC 66 | Low |
-| Toki Tori | Toki Tori |  | Standard | Digital |  |  |  | Toki Tori: sin métricas | Low |
-| TOKOYO: The Tower of Perpetuity | TOKOYO: The Tower of Perpetuity | EUR-ES | Standard | Sin confirmar |  | PLAYISM | Red Art Ganes | TOKOYO: The Tower of Perpetuity: MC 74, OC 75 | Low |
-| Touhou Luna Nights | Touhou Luna Nights | EUR-ES | Standard | Sin confirmar |  | PLAYISM | Selecta Play | Touhou Luna Nights: 10 h, MC 77 | Low |
-| Transiruby | Transiruby | RF | Flyhighworks | Sin confirmar |  | SKIPMORE |  | Transiruby: sin métricas | Low |
-| Transistor | Transistor |  | Standard | Digital |  |  |  | Transistor: sin métricas | Low |
-| Treasures of the Aegean | Treasures of the Aegean | EUR-ES | Collector's Edition | Sin confirmar |  | Numskull Games |  | Treasures of the Aegean: 10 h, OC 78 | Low |
-| Trek To Yomi | Trek To Yomi | EUR-ES | Standard | Sin confirmar |  | Devolver Digital |  | Trek To Yomi: 10 h, MC 64, OC 72 | Low |
-| Triangle Strategy | Triangle Strategy | EUR-ES | Standard | Sin confirmar |  | Square Enix | Square Enix | Triangle Strategy: 50 h, MC 83, OC 83 | Low |
-| Tumblestone | Tumblestone |  | Standard | Digital |  |  |  | Tumblestone: sin métricas | Low |
-| Tunic | Tunic | EUR-ES | Standard | Sin confirmar |  | Fangamer |  | Tunic: 20 h, MC 85, OC 88 | Low |
-| Two Point Campus | Two Point Campus | EUR-ES | Enrolment Edition | Sin confirmar |  | Sega | Sega | Two Point Campus: 50 h, MC 87, OC 83 | Low |
-| Two Point Hospital | Two Point Hospital | EUR-ES | JUMBO Edition | Sin confirmar |  | Sega | Sega | Two Point Hospital: 80 h, MC 85, OC 84 | Low |
-| UFO 50 | UFO 50 | EUR-ES | Standard | Sin confirmar |  | Fangamer |  | UFO 50: 120 h, MC 90, OC 90 | Low |
-| Ugly | Ugly | EUR-ES | Standard | Sin confirmar |  | Graffiti Games |  | Ugly: 7 h, OC 89 | Low |
-| Under the Island | Under the Island | EUR-ES | Standard | Físico | 2026-10-09 | Top Hat Studios | Curveball Games | Under the Island: MC 82, OC 87 | Low |
-| Undertale | Undertale | USA | Standard | Sin confirmar |  | fangamer |  | Undertale: 15 h, MC 93, OC 93 | Low |
-| Unicorn Overlord | Unicorn Overlord | EUR-ES | Standard | Sin confirmar |  | Sega |  | Unicorn Overlord: 70 h, MC 89, OC 88 | Low |
-| Unmetal | Unmetal | EUR-ES | Standard | Sin confirmar |  | Versus Evil | Tesura Games | Unmetal: 12 h, MC 77, OC 82 | Low |
-| Unpacking | Unpacking | JPN | Standard | Sin confirmar |  | Humble Games | SUPERDELUXE GAMES | Unpacking: 5 h, MC 86, OC 82 | Low |
-| Unruly Heroes | Unruly Heroes | RF | Standard | Sin confirmar |  | Perfect Games Speed | Pix'n Love Games | Unruly Heroes: 15 h, MC 78, OC 77 | Low |
-| Unto The End | Unto The End | EUR-ES | Standard | Sin confirmar |  | Red Art Ganes |  | Unto The End: 5 h, MC 62, OC 70 | Low |
-| Vampire: The Mascarade Coteries of New York + Shadows of New York | Vampire: Shadows of New York; Vampire: The Mascarade Coteries of New York | EUR-ES | Standard | Sin confirmar |  | Funstock |  | Vampire: Shadows of New York: 7 h, MC 65, OC 63; Vampire: The Mascarade Coteries of New York: 10 h, MC 70, OC 70 | Low |
-| Vampire: The Masquerade - Swansong | Vampire: The Masquerade - Swansong | EUR-ES | Standard | Sin confirmar |  | nacon |  | Vampire: The Masquerade - Swansong: 30 h, MC 64, OC 66 | Low |
-| Vasara Collection | Vasara Collection |  | Standard | Digital |  |  |  | Vasara Collection: sin métricas | Low |
-| Vengeful Guardian: Moonrider | Vengeful Guardian: Moonrider | EUR-ES | Standard | Sin confirmar |  | pixnlove |  | Vengeful Guardian: Moonrider: 5 h, MC 77, OC 79 | Low |
-| Vernal Edge | Vernal Edge | EUR-UK | Standard | Sin confirmar |  | Red Art Ganes | Selecta Play | Vernal Edge: 15 h, MC 76, OC 88 | Low |
-| Victory Heat Rally - Champion Edition | Victory Heat Rally - Champion Edition | EUR-ES | Standard | Sin confirmar |  | Playtonic | Meridiem Games | Victory Heat Rally - Champion Edition: 8 h, MC 75 | Low |
-| Voez | Voez | USA | Standard | Sin confirmar |  | Flyhigh Works |  | Voez: 50 h, MC 81, OC 82 | Low |
-| Wargroove | Wargroove | EUR-UK | Standard | Sin confirmar |  | Chucklefish |  | Wargroove: 40 h, MC 84, OC 83 | Low |
-| Warhammer 40,000: Shootas, Blood & Teef | Warhammer 40,000: Shootas, Blood & Teef | EUR-ES | Standard | Sin confirmar |  | ININ Games | Tesura Games | Warhammer 40,000: Shootas, Blood & Teef: 8 h, MC 67, OC 72 | Low |
-| WE LOVE KATAMARI REROLL + Royal Reverie | Royal Reverie; WE LOVE KATAMARI REROLL | EUR-ES | Standard | Sin confirmar |  | Bandai Namco |  | Royal Reverie: sin métricas; WE LOVE KATAMARI REROLL: sin métricas | Low |
-| Wild at Heart | Wild at Heart | EUR-UK | Standard | Sin confirmar |  | Humble Games |  | Wild at Heart: 15 h, MC 76, OC 80 | Low |
-| Wild guns | Wild guns | USA | Standard | Sin confirmar |  | Natsume |  | Wild guns: 4 h, MC 80, OC 74 | Low |
-| Wildermyth | Wildermyth | EUR-ES | Standard | Sin confirmar |  | Nighthawk Interactive |  | Wildermyth: 50 h, MC 86, OC 84 | Low |
-| Windjammers | Windjammers | RF | Collector's Edition Switch | Sin confirmar |  | Pix'n Love Games | Pix'n Love Games | Windjammers: 5 h, MC 81, OC 78 | Low |
-| Windjammers 2 | Windjammers 2 | EUR-ES | Standard | Sin confirmar |  | Pix'n Love Games |  | Windjammers 2: 7 h, MC 78, OC 77 | Low |
-| Wingspan | Wingspan | EUR-ES | Standard | Sin confirmar |  | Merge Games | Tesura Games | Wingspan: 20 h, MC 78, OC 83 | Low |
-| World of Goo 2 | World of Goo 2 | EUR-ES | Standard | Sin confirmar |  | Tomorrow Corporation | bumble3ee | World of Goo 2: 10 h, MC 76, OC 82 | Low |
-| World of Horror | World of Horror | EUR-ES | Standard | Sin confirmar |  | Ysbryd Games | Fangamer; Meridiem Games | World of Horror: 10 h, MC 81, OC 79 | Low |
-| Xeno Crisis | Xeno Crisis | EUR-ES | Standard | Sin confirmar |  | Creative Distribution | Meridiem Games | Xeno Crisis: 10 h, MC 74, OC 66 | Low |
-| Xenoblade Chronicles 2 | Xenoblade Chronicles 2 | EUR-UK | Standard | Sin confirmar |  | Nintendo | Nintendo | Xenoblade Chronicles 2: 120 h, MC 83, OC 83 | Low |
-| Xenoblade Chronicles 2: Torna The Golden Country | Xenoblade Chronicles 2: Torna The Golden Country | EUR-UK | Standard | Sin confirmar |  | Nintendo | Nintendo | Xenoblade Chronicles 2: Torna The Golden Country: 25 h, MC 80, OC 81 | Low |
-| Xenoblade Chronicles 3 | Xenoblade Chronicles 3 | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Xenoblade Chronicles 3: 110 h, MC 89, OC 88 | Low |
-| Xenoblade Chronicles X: Definitive Edition | Xenoblade Chronicles X: Definitive Edition | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Xenoblade Chronicles X: Definitive Edition: 110 h, MC 87, OC 87 | Low |
-| Xenoblade Chronicles: Definitive Edition | Xenoblade Chronicles: Definitive Edition | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Xenoblade Chronicles: Definitive Edition: 80 h, MC 89, OC 89 | Low |
-| Yars Rising | Yars Rising | EUR-ES | Standard | Sin confirmar |  | Atari | Atari | Yars Rising: 11 h, MC 75, OC 67 | Low |
-| Yoku's Island Express | Yoku's Island Express | EUR-ES | Standard | Sin confirmar |  | Team17 | Avance Discos | Yoku's Island Express: 8 h, MC 82, OC 83 | Low |
-| Yooka-Laylee and the Impossible Lair | Yooka-Laylee and the Impossible Lair | EUR-UK | Standard | Sin confirmar |  | Team17 | Team17 | Yooka-Laylee and the Impossible Lair: 16 h, MC 81, OC 82 | Low |
-| Yoshi's Crafted World | Yoshi's Crafted World | EUR-ES | Standard | Sin confirmar |  | Nintendo | Nintendo | Yoshi's Crafted World: 17 h, MC 79, OC 80 | Low |
-| You suck at parking | You suck at parking | EUR-ES | Standard | Sin confirmar |  | Curve Games | Meridiem Games | You suck at parking: 16 h, MC 74, OC 70 | Low |
-| Young Souls | Young Souls | EUR-ES | Standard | Sin confirmar |  | The Arcade Crew | Pix'n Love Games | Young Souls: 12 h, MC 76, OC 79 | Low |
+Edición vacía = estándar. Horas = historia principal (HowLongToBeat).
+Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 
-[Volver al índice](README.md)
+[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y) · [0-9](#0-9)
+
+## A
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| A Hat in Time |  |  | EUR-ES |  | Humble Games |  | 9 | 76 | 78 |
+| A little golf |  |  | RF |  | Limited Run Games | Limited Run Games | 10 | 80 | 78 |
+| A Little to the Left |  |  | EUR-ES |  | Secret Mode |  | 3 | 76 | 77 |
+| A Space For The Unbound |  |  | EUR-ES |  | Chorus Worldwide Games | Tesura Games | 10 | 85 | 85 |
+| Aaero |  | Complete Edition | RF |  | Strictly Limited |  | 3 | 80 | 84 |
+| Abathor |  | Collector's Edition | EUR-ES |  | Jandusoft | Tesura Games | 8 | 78 | 78 |
+| Absolum |  |  | EUR-ES |  | Dotemu |  | 30 | 90 | 86 |
+| **Ace Attorney Investigations Collection** |  |  | USA |  | Capcom |  |  |  |  |
+| ↳ Ace Attorney Investigations 2: Prosecutor's Gambit |  |  |  |  |  |  |  |  |  |
+| ↳ Ace Attorney Investigations: Miles Edgeworth |  |  |  |  |  |  |  |  |  |
+| Advance Wars 1+2: Re-Boot Camp |  |  | EUR-ES |  | Nintendo | Nintendo | 52 | 83 | 81 |
+| Aeterna Noctis |  |  | EUR-ES |  | Selectavision | Selecta Vision | 32 | 67 | 72 |
+| Afterimage |  |  | EUR-ES |  | Maximum Games | Tesura Games | 25 | 64 | 67 |
+| Aggelos |  |  | EUR-ES |  | PQube |  | 9 | 79 | 74 |
+| Aggelos 2 | Físico |  | EUR-ES | 2026-08-27 | PQube | PQube |  | 75 | 75 |
+| AK-Xolotl |  |  | EUR-ES |  | PlayStack | Tesura Games | 7 | 75 | 69 |
+| Alex Kidd in Miracle World DX |  |  | EUR-ES |  | Merge Games | Tesura Games | 3 | 65 | 64 |
+| **Alwa'S Collection** |  |  | EUR-ES |  | Clear River Games |  |  |  |  |
+| ↳ Alwa'S Awakening |  |  |  |  |  |  | 10 | 75 | 72 |
+| ↳ Alwa'S Legacy |  |  |  |  |  |  | 14 | 80 | 78 |
+| American Arcadia | Físico |  | EUR-ES | 2026-10-09 | Raw Fury | Tesura Games |  |  |  |
+| Animal Crossing: New Horizons |  |  | EUR-ES |  | Nintendo | Nintendo | 100 | 90 | 90 |
+| Animal Well |  |  | RF |  | Limited Run |  | 7 | 90 | 89 |
+| Another Code: Recollection |  |  | EUR-ES |  | Nintendo | Nintendo | 17 | 73 | 74 |
+| Antonblast |  |  | EUR-ES |  | Fangamer |  | 20 | 87 | 84 |
+| **Apollo Justice: Ace Attorney Trilogy** |  |  | USA |  | Capcom |  |  |  |  |
+| ↳ Apollo Justice: Ace Attorney |  |  |  |  |  |  |  |  |  |
+| ↳ Phoenix Wright: Ace Attorney - Dual Destinies |  |  |  |  |  |  |  |  |  |
+| ↳ Phoenix Wright: Ace Attorney - Spirit of Justice |  |  |  |  |  |  |  |  |  |
+| Arcade Paradise |  |  | EUR-ES |  | Wired Productions |  | 26 | 82 | 76 |
+| Archaica: The Path of Light | Digital |  | EUR-ES | 2020-04-24 | Drageus Games | Drageus Games | 9 |  |  |
+| Arise: A Simple Story |  |  | EUR-ES |  | Red Art Ganes | Selecta Play | 6 | 81 |  |
+| Arkanoid Eternal Battle |  | Limited Edition | EUR-ES |  | Microids | Meridiem Games | 5 | 72 | 70 |
+| Arms |  |  | EUR-ES |  | Nintendo | Nintendo | 20 | 77 | 78 |
+| Art of rally |  | Deluxe Edition | EUR-ES |  | Meridiem Games | Meridiem Games | 71 | 74 | 81 |
+| Assault Suit Leynos 2 |  |  | JPN |  | City Connection |  | 3 | 81 | 80 |
+| Assault Suit Leynos 2 Saturn Tribute |  |  | EUR-ES |  | Clear River Games |  | 3 | 81 | 80 |
+| Assault Suits Valken |  |  | JPN |  | Rainmaker Productions |  | 3 | 76 | 76 |
+| Astalon: Tears Of The Earth |  | #138 | RF |  | Limited Run | Limited Run | 12 | 82 | 84 |
+| **Asterix Maxi Collection** |  |  | EUR-ES |  | Microids | Meridiem Games |  |  |  |
+| ↳ Asterix & Obelix – Slap Them All! |  |  |  |  |  |  |  |  |  |
+| ↳ Asterix & Obelix – Slap Them All! 2 |  |  |  |  |  |  |  |  |  |
+| ↳ Asterix & Obelix – XXL 2 |  |  |  |  |  |  |  |  |  |
+| ↳ Asterix & Obelix – XXL 3 |  |  |  |  |  |  |  |  |  |
+| ↳ Asterix & Obélix – XXL Romastered |  |  |  |  |  |  |  |  |  |
+| ↳ Asterix & Obelix XXXL – The Ram From Hibernia |  |  |  |  |  |  |  |  |  |
+| Astral Chain |  |  | EUR-IT |  | Nintendo | Nintendo | 21 | 87 | 87 |
+| Astroneer |  |  | EUR-ES |  | System Era |  | 24 | 76 | 75 |
+| Astronite |  |  | EUR-ES |  | Funstock | Selecta Vision | 7 | 73 | 71 |
+| Atari 50: The Anniversary Celebration |  | Steelbook Edition | EUR-ES |  | Atari |  |  |  |  |
+| Atari 50 The Anniversary Celebration |  | Steelbook Expandida | EUR-ES |  | Atari |  | 9 | 89 | 86 |
+| ATOMIK: RunGunJumpGun | Digital |  |  |  |  |  |  |  |  |
+| Axiom Verge |  | Multiverse Edition | EUR-FR |  | Badland |  | 11 | 87 | 85 |
+| Axiom Verge 2 |  | #123 | RF |  | Limited Run |  | 9 | 76 | 78 |
+| **Azure Striker Gunvolt Trilogy Enhanced** |  |  | JPN |  | Inti Creates | Inti Creates |  |  |  |
+| ↳ Azure Striker Gunvolt |  |  |  |  |  |  |  |  |  |
+| ↳ Azure Striker Gunvolt 2 |  |  |  |  |  |  |  |  |  |
+| ↳ Azure Striker Gunvolt 3 |  |  |  |  |  |  |  |  |  |
+
+## B
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Baba Is You |  |  | USA |  | Fangamer |  | 30 | 84 | 84 |
+| Backbeat |  |  | EUR-ES |  | Clear River Games |  |  |  |  |
+| Balatro |  |  | EUR-ES |  | Playstack | bumble3ee | 8 | 90 | 92 |
+| Baldo: the Guardian Owls |  |  | EUR-ES |  | Pix'n Love Games |  | 41 | 59 | 57 |
+| Baldur’s Gate: Enhanced Edition |  |  | EUR-ES |  | Beamdog | Meridiem Games | 55 | 72 |  |
+| BALL x PIT |  |  | EUR-ES |  | Devolver Digital | Meridiem Games | 20 | 80 | 86 |
+| Bastion | Digital |  |  |  |  |  |  |  |  |
+| Baten Kaitos I & II HD Remaster |  |  | EUR-ES |  | Bandai Namco | Bandai Namco | 120 | 77 | 75 |
+| Battle Axe |  |  | EUR-UK |  | Numskull Games |  | 12 | 72 | 69 |
+| Bayonetta |  |  | JPN |  | Nintendo | Nintendo | 16 | 84 | 85 |
+| Bayonetta 2 + Bayonetta 1 |  |  | EUR-UK |  | Nintendo | Nintendo | 13 | 92 | 91 |
+| Bayonetta 3 |  |  | EUR-ES |  | Nintendo | Nintendo | 19 | 86 | 85 |
+| Bayonetta Origins: Cereza and the Lost Demon |  |  | EUR-ES |  | Nintendo | Nintendo | 18 | 80 | 81 |
+| Bear & Breakfast |  |  | EUR-ES |  | Armor Games |  | 26 | 72 | 75 |
+| Berserk Boy |  |  | EUR-ES |  | BerserkBoy Games | Red Art Games | 10 | 81 | 82 |
+| Beyond Good & Evil 20th Anniversary Edition |  | #247 | RF |  | Limited Run Games | Limited Run Games | 12 | 79 | 80 |
+| Big Brain Academy: Batalla de ingenio |  |  | EUR-ES |  | Nintendo | Nintendo | 6 | 73 | 73 |
+| Black Future '88 |  |  | EUR-UK |  | Good Shepherd |  | 8 | 74 | 75 |
+| Blasphemous |  | Deluxe Edition | EUR-UK |  | Team17 | Selecta Vision | 20 | 77 | 79 |
+| Blasphemous 2 |  |  | EUR-ES |  | Team17 | Meridiem Games | 21 | 84 | 84 |
+| **Blaster Masters Trilogy** |  |  | JPN |  | Inti Creates |  |  |  |  |
+| ↳ Blaster Master Zero |  |  |  |  |  |  |  |  |  |
+| ↳ Blaster Master Zero 2 |  |  |  |  |  |  |  |  |  |
+| ↳ Blaster Master Zero 3 |  |  |  |  |  |  |  |  |  |
+| Blazing Chrome |  |  | RF |  | The Arcade Crew | Pix'n Love Games | 5 | 79 | 80 |
+| Bloodstained: Curse Of The Moon 2 |  | #98 | RF |  | Limited Run | Limited Run | 10 | 82 | 81 |
+| Bloodstained : Ritual of the Night |  |  | EUR-ES |  | 505 Games |  | 21 | 74 | 83 |
+| Blue Fire |  |  | EUR-ES |  | Graffiti Games |  | 13 | 71 | 71 |
+| Bō: Path of the Teal Lotus |  |  | JPN |  | Marvellous |  | 14 | 74 | 80 |
+| Bomb Rush Cyberfunk |  |  | EUR-UK |  | Skybound Games | Meridiem Games | 14 | 78 | 78 |
+| Boulder Dash |  | Ultimate Collection | EUR-UK |  | ININ Games | Tesura Games |  | 64 | 65 |
+| Brain Training del Dr. Kawashima |  |  | EUR-ES |  | Nintendo | Nintendo | 53 | 64 | 67 |
+| Broforce |  |  | EUR-ES |  | Devolver Digital |  | 10 | 74 | 79 |
+| Bubble Ghost Remake |  |  | EUR-ES |  | Selecta Play |  | 15 | 74 |  |
+| BurgerTime Party! |  |  | USA |  | XSEED |  | 4 | 70 | 65 |
+
+## C
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Candleman |  |  | EUR-FR |  | Candleman Games | Red Art Games | 7 | 75 | 77 |
+| Captain Toad: Treasure Tracker |  |  | EUR-ES |  | Nintendo | Nintendo | 12 | 82 | 82 |
+| Captain Tsubasa 2: World Fighters | Físico |  | EUR-ES | 2026-08-28 | Bandai Namco Entertainment | Bandai Namco Entertainment |  |  |  |
+| Captain Tsubasa: Rise of New Champions |  |  | EUR-ES |  | Bandai Namco | Bandai Namco | 24 | 71 | 72 |
+| Carrion |  |  | EUR-ES |  | Devolver Digital |  | 6 | 76 | 76 |
+| Carto |  |  | USA |  | Humble Games |  | 6 | 79 | 77 |
+| **Castlevania Advance Collection** |  |  | JPN |  | Konami | SUPERDELUXE GAMES |  |  |  |
+| ↳ Castlevania: Aria of Sorrow |  |  |  |  |  |  |  |  |  |
+| ↳ Castlevania: Circle of the Moon |  |  |  |  |  |  |  |  |  |
+| ↳ Castlevania: Dracula X |  |  |  |  |  |  |  |  |  |
+| ↳ Castlevania: Harmony of Dissonance |  |  |  |  |  |  |  |  |  |
+| **Castlevania Anniversary Collection** |  |  | JPN |  | Konami | SUPERDELUXE GAMES |  |  |  |
+| ↳ Castlevania |  |  |  |  |  |  |  |  |  |
+| ↳ Castlevania Bloodlines |  |  |  |  |  |  |  |  |  |
+| ↳ Castlevania II Belmont's Revenge |  |  |  |  |  |  |  |  |  |
+| ↳ Castlevania II Simon's Quest |  |  |  |  |  |  |  |  |  |
+| ↳ Castlevania III Dracula's Curse |  |  |  |  |  |  |  |  |  |
+| ↳ Castlevania The Adventure |  |  |  |  |  |  |  |  |  |
+| ↳ History of Castlevania - Book of the Crescent Moon |  |  |  |  |  |  |  |  |  |
+| ↳ Kid Dracula (nunca publicado en inglés) |  |  |  |  |  |  |  |  |  |
+| ↳ Super Castlevania IV |  |  |  |  |  |  |  |  |  |
+| Castlevania: Belmont's Curse | Físico | Midnight Edition | EUR-ES | 2026-10-15 | Konami | Konami |  |  | 84 |
+| Castlevania Dominus Collection |  |  | JPN |  | Konami | Konami | 40 | 92 | 90 |
+| Casttlevania Collection | Digital |  |  |  |  |  |  |  |  |
+| Cat Quest + Cat Quest 2 Pawsome Pack |  |  | EUR-ES |  | PQube | Meridiem Games |  |  |  |
+| Cat Quest III |  |  | EUR-ES |  | Maximum Games | Meridiem Games | 8 | 82 | 86 |
+| Catherine: Full Body |  |  | EUR-ES |  | Atlus |  | 18 | 80 | 81 |
+| Catmaze |  |  | EUR-UK |  | Red Art Ganes | Selecta Play | 10 | 70 |  |
+| Celeste |  |  | EUR-ES |  | fangamer |  | 15 | 92 | 92 |
+| Chants of Sennaar |  |  | EUR-ES |  | Pix'n Love Games | Meridiem Games | 10 | 84 | 82 |
+| Chicory: A Colorful Tale |  |  | RF |  | Limited Run |  | 20 | 90 | 88 |
+| Children of morta |  |  | EUR-ES |  | Merge Games | Tesura Games | 25 | 80 | 83 |
+| Chronicles of 2 Heroes: Amaterasu's Wrath |  |  | EUR-ES |  | Tesura Games | Tesura Games | 9 |  | 74 |
+| Chronicles of the Wolf |  |  | EUR-ES |  | PQube | Merrdiem Games | 17 | 78 | 76 |
+| Cocoon |  |  | EUR-ES |  | Annapurna Interactive | Meridiem Games | 6 | 89 | 87 |
+| **Coffee Talk 1&2** |  |  | EUR-ES |  | Numskull Games | Meridiem Games |  |  |  |
+| ↳ Coffee Talk |  |  |  |  |  |  | 6 | 74 | 74 |
+| ↳ Coffee Talk 2 |  |  |  |  |  |  | 11 | 82 | 81 |
+| Coffee Talk Tokyo | Físico |  | EUR-ES | 2026-09-04 | Chorus Worldwide Games | PM Studios |  | 83 |  |
+| Cogen |  |  | JPN |  | Gemdrops |  | 8 |  | 80 |
+| Colt Canyon |  |  | EUR-ES |  | Red Art Ganes | Selecta Play | 10 | 72 | 78 |
+| Contra Collection | Digital |  |  |  |  |  |  |  |  |
+| Core Keeper |  |  | EUR-ES |  | Fireshine Games | bumble3ee | 53 | 87 | 85 |
+| Cotton Fantasy |  |  | EUR-ES |  | ININ Games | Tesura Games | 3 | 78 | 80 |
+| Cotton Reboot! |  |  | EUR-ES |  | ININ Games | Tesura Games | 1 | 81 | 76 |
+| **Crash Bandicoot N. Sane Trilogy** |  |  | EUR-ES |  | Activision |  |  |  |  |
+| ↳ Crash Bandicoot |  |  |  |  |  |  |  |  |  |
+| ↳ Crash Bandicoot 2: Cortex Strikes Back |  |  |  |  |  |  |  |  |  |
+| ↳ Crash Bandicoot 3: Warped |  |  |  |  |  |  |  |  |  |
+| Crash Bandicoot™ 4: It's About Time |  |  | EUR-ES |  | Activision |  | 21 | 80 | 85 |
+| Creature in the Well |  |  | EUR-ES |  | Tesura Games | Tesura Games | 6 | 76 | 76 |
+| Crime O'Clock |  |  | EUR-ES |  | Maximum Entertainment | Just For Games | 19 | 69 | 73 |
+| Crisis Core: Final Fantasy Vll - Reunion |  |  | EUR-ES |  | Square Enix |  | 21 | 77 | 80 |
+| CrossCode |  |  | EUR-ES |  | ININ Games |  | 55 | 82 | 84 |
+| Crown Trick |  | Special Edition | EUR-ES |  | Numskull Games | Selecta Vision | 27 | 80 | 81 |
+| Cruis'n Blast |  |  | EUR-UK |  | Raw Thrills |  | 5 | 70 | 72 |
+| Crypt Custodian |  |  | EUR-ES |  | Curve Ball<br>Top Hat Studios | Meridiem | 12 | 83 | 83 |
+| Crypt of the NecroDancer |  |  | EUR-ES |  | Brace Yourself Games |  | 23 |  | 87 |
+| Cult of the Lamb |  |  | EUR-ES |  | Devolver Digital |  | 20 | 79 | 84 |
+| Cuphead |  |  | EUR-ES |  | Skybound Games | Meridiem Games | 16 | 87 | 88 |
+| Curse of the Sea Rats |  |  | EUR-ES |  | pqube | Meridiem Games | 20 | 61 | 66 |
+
+## D
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Daemon Throttle |  |  | EUR-ES |  | Devolver Digital |  |  |  |  |
+| DAEMON X MACHINA |  |  | EUR-ES |  | Nintendo | Nintendo | 22 | 69 | 70 |
+| Dave The Diver |  |  | EUR-ES |  | Arc System Works |  | 34 | 88 | 90 |
+| De Blob |  |  | EUR-ES |  | THQ Nordic |  | 12 | 72 | 72 |
+| De Blob 2 |  |  | EUR-ES |  | THQ Nordic |  | 18 | 75 | 71 |
+| Dead Cells |  |  | EUR-UK |  | Merge Games |  | 32 | 89 | 89 |
+| Dead or School |  |  | JPN |  | Studio Nanafushi |  | 25 | 65 | 65 |
+| Death´s Door |  |  | EUR-ES |  | Devolver Digital |  | 12 | 89 | 88 |
+| Death´s Gambit: Afterlife |  |  | EUR-ES |  | Serenity Forge | Meridiem Games | 20 | 78 | 79 |
+| Dex | Digital |  |  |  |  |  | 14 | 72 | 74 |
+| Dex |  |  | EUR-ES |  | QubicGames | Red Art Games | 14 | 72 | 74 |
+| Disc Room |  |  | USA |  | Devolver Digital |  | 5 | 81 | 82 |
+| Disco Elysium The Final Cut |  |  | EUR-ES |  | iam8bit |  | 35 | 86 | 89 |
+| Discounty |  |  | EUR-ES |  | PQube |  | 20 | 74 | 76 |
+| Disney Illusion Island |  |  | EUR-ES |  | Disney Electronic Content |  | 10 | 73 | 74 |
+| Dodgeball Academia |  |  | EUR-ES |  | Humble Games |  | 12 | 81 | 78 |
+| Doki Doki Literature Club Plus |  |  | EUR-ES |  | Serenity Forge | Meridiem Games | 8 | 85 | 87 |
+| Donkey Kong Country Returns HD |  |  | EUR-ES |  | Nintendo | Nintendo | 20 | 77 | 77 |
+| Donkey Kong Country: Tropical Freeze |  |  | EUR-ES |  | Nintendo | Nintendo | 20 | 86 | 84 |
+| Donut Dodo |  |  | EUR-ES |  | Flynns Arcade | Pix'n Love Games | 3 | 79 | 76 |
+| Dordogne |  |  | EUR-ES |  | Pix'n Love Games | Tesura Games | 5 | 74 | 77 |
+| Downwell | Digital |  |  |  |  |  |  |  |  |
+| Dredge |  | Deluxe Edition | EUR-UK |  | astragon Entertainment GmbH | bumble3ee | 15 | 84 | 82 |
+| Dunjungle: Premium Edition |  |  | EUR-ES |  | Astrolabe Games | Meridiem | 10 | 81 | 82 |
+
+## E
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Eastward |  |  | EUR-ES |  | Skybound Games | Meridiem Games | 25 | 78 | 80 |
+| Eden Genesis | Físico |  | EUR-ES | 2026-08-07 | Aeternum Game Studios | Tesura Games |  | 71 | 71 |
+| Effie |  | Galand's Edition | EUR-ES |  | Klabate | Meridiem Games | 6 | 70 | 69 |
+| Elderand |  |  | EUR-ES |  | Graffiti Games |  | 10 | 70 | 70 |
+| Elementallis | Físico |  | EUR-ES | 2026-10-30 | Top Hat Studios | Tesura Games |  | 85 | 86 |
+| Elsie - Magitek Edition |  |  | EUR-ES |  | Playtonic | Meridiem Games | 3 | 78 | 77 |
+| Elypse |  |  | EUR-ES |  | Plug In Digital | Pix'n Love Games | 7 |  |  |
+| Emio El Sonriente |  |  | EUR-UK |  | Nintendo |  | 15 | 74 | 76 |
+| Ender Lilies: Quietus of the Knights |  |  | USA |  | Binary Haze Interactive |  | 20 | 84 | 85 |
+| Ender Magnolia: Bloom in the myst |  |  | EUR-ES |  | Binary Haze Interactive | Clear River Games | 20 | 85 | 85 |
+| Endling |  |  | EUR-ES |  | Handy Games | THQ Nordic | 5 | 82 | 79 |
+| Enter/Exit the Gungeon |  |  | EUR-ES |  | Devolver Digital |  |  |  |  |
+| Eternum EX |  |  | EUR-ES |  | Flynns Arcade | Red Art Ganes | 2 | 67 | 67 |
+| Etherborn |  |  | USA |  | Akupara Games |  | 3 | 62 | 71 |
+| Ever Forward |  |  | EUR-ES |  | PM Studios | Microids | 4 | 65 | 69 |
+| Evergate |  |  | EUR-ES |  | pqube |  | 9 | 70 | 65 |
+
+## F
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| F.I.S.T.: Forged In Shadow Torch |  | Limited Edition | EUR-ES |  | Microids | Meridiem Games |  |  |  |
+| Fading Afternoon - Uncensored |  |  | EUR-ES |  | Tesura Games |  | 25 | 77 | 83 |
+| **Final Fantasy I-VI** |  |  | EUR-ES |  | Square Enix | Square Enix |  |  |  |
+| ↳ Final Fantasy I |  |  |  |  |  |  |  |  |  |
+| ↳ Final Fantasy II |  |  |  |  |  |  |  |  |  |
+| ↳ Final Fantasy III |  |  |  |  |  |  |  |  |  |
+| ↳ Final Fantasy IV |  |  |  |  |  |  |  |  |  |
+| ↳ Final Fantasy V |  |  |  |  |  |  |  |  |  |
+| ↳ Final Fantasy VI |  |  |  |  |  |  |  |  |  |
+| Final Fantasy IX |  |  | ASIA |  | Square Enix | Square Enix | 80 | 76 | 81 |
+| **Final Fantasy VII & Final Fantasy VIII Remastered** |  |  | EUR-ES |  | Square Enix | Square Enix |  |  |  |
+| ↳ Final Fantasy VII |  |  |  |  |  |  | 80 | 81 | 80 |
+| ↳ Final Fantasy VIII |  |  |  |  |  |  | 80 | 80 | 81 |
+| Final Fantasy X - X-2 HD Remaster |  |  | EUR-ES |  | Square Enix | Square Enix | 80 | 85 | 83 |
+| Final Vendetta |  | Collector's Edition | EUR-ES |  | Numskull Games |  | 5 | 75 | 69 |
+| Flashback |  |  | EUR-ES |  | Microids |  | 10 | 77 |  |
+| Flat Heroes | Digital |  |  |  |  |  |  |  |  |
+| Front Mission 1st Remake |  | Limited Edition | EUR-ES |  | Microids | Microids | 50 | 69 | 69 |
+| Fury Unleashed |  | Bang Edition | EUR-ES |  | Awesome Games |  | 25 | 76 | 76 |
+
+## G
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Gal Guardians: Demon Purge |  |  | EUR-ES |  | PQube |  | 15 | 76 | 75 |
+| Gal Guardians: Servants of the Dark |  |  | EUR-ES |  | PQube | Meridiem Games | 30 | 75 | 84 |
+| Gato Roboto | Digital |  |  |  |  |  |  |  |  |
+| Gerda: A Flame in Winter |  |  | EUR-ES |  | DON'T NOD | Meridiem Games | 10 | 80 | 82 |
+| GetsuFumaDen: Undying Moon |  |  | EUR-ES |  | Konami |  | 40 | 65 | 66 |
+| **Ghost 1.0 + Unepic Collection** |  |  | RF |  | Play Exclusives | Eastasiasoft |  |  |  |
+| ↳ Ghost 1.0 |  |  |  |  |  |  | 20 | 80 | 78 |
+| ↳ Unepic |  |  |  |  |  |  | 40 | 75 | 70 |
+| Ghost Song |  |  | EUR-ES |  | Humble Games |  | 20 | 72 | 78 |
+| Ghost Trick: Phantom Detective |  |  | JPN |  | Capcom |  | 15 | 83 | 82 |
+| Ghostbusters: The Video Game Remastered |  |  | USA |  | Mad Dog |  | 15 | 73 | 69 |
+| Golden Force |  |  | EUR-ES |  | PixelHeart |  | 10 | 65 | 63 |
+| Gorogoa | Digital |  |  |  |  |  | 5 | 83 | 85 |
+| Gorogoa |  |  | USA |  | Anapurna | iam8bit | 5 | 83 | 85 |
+| Gravity Circuit |  |  | EUR-ES |  | Pix'n Love Games | Tesura Games | 15 | 89 | 86 |
+| Greak: Memories of Azur |  |  | EUR-ES |  | Team17 |  | 10 | 70 | 72 |
+| Grindstone |  |  | USA |  | iam8bit |  | 50 | 87 | 86 |
+| Gris |  |  | EUR-ES |  | Devolver Digital | Meridiem Games | 10 | 83 | 86 |
+| Gunborg: Dark Matters |  |  | EUR-ES |  | Red Art Ganes |  | 5 | 76 | 78 |
+| Gunbrick: Reloaded |  |  | USA |  | Nitrome |  |  | 74 | 70 |
+
+## H
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Hades |  |  | USA |  | Supergiant Games |  | 100 | 93 | 94 |
+| Hardcore Mecha |  |  | EUR-ES |  | Red Art Ganes | Red Art Ganes | 15 | 77 |  |
+| Have a Nice Death |  |  | EUR-ES |  | Pix'n Love Games | Meridiem Games | 70 | 78 | 80 |
+| Head Over Heels | Digital |  |  |  |  |  |  |  |  |
+| Heaven's Vault |  |  | RF |  | Strictly Limited | Strictly Limited | 40 | 77 | 76 |
+| Helvetii |  |  | EUR-ES |  | Red Art Ganes | Selecta Play | 20 | 77 | 70 |
+| Hidden Through Time |  | Definitive Edition | EUR-ES |  | ININ Games | Tesura Games | 10 | 79 | 77 |
+| HOA |  |  | EUR-ES |  | PM Studios | Microids | 3 | 68 | 72 |
+| Hollow Knight |  |  | EUR-ES |  | Fangamer |  | 80 | 90 | 90 |
+| Horizon Chase Turbo |  |  | USA |  | PM Studios |  | 40 | 82 | 79 |
+| Hot Wheels Unleashed |  |  | EUR-ES |  | MIlestone |  | 40 | 73 | 74 |
+| Hot Wheels Unleashed 2 Turbocharged |  |  | EUR-ES |  | MIlestone |  | 30 | 75 | 77 |
+| Hotline Miami Collection |  |  | EUR-ES |  | Devolver Digital |  | 15 | 82 | 84 |
+| Hotshot Racing |  |  | EUR-FR |  | Curve |  | 25 | 74 | 75 |
+| Hundred Days - Wine Making Simulator |  |  | EUR-ES |  | Broken Arms Games | Merdiem Games | 20 | 74 |  |
+| Huntdown |  |  | EUR-ES |  | Clear River Games |  | 25 | 86 | 85 |
+| Hyrule Warriors: Age of Calamity |  |  | EUR-ES |  | Nintendo | Nintendo | 80 | 78 | 79 |
+| Hyrule Warriors: Definitive Edition |  |  | EUR-ES |  | Nintendo | Nintendo | 80 | 78 | 79 |
+
+## I
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Iconoclasts | Digital |  |  |  |  |  |  |  |  |
+| Immortals Fenyx Rising |  |  | EUR-ES |  | Ubisoft |  | 60 | 78 | 79 |
+| Indivisible |  |  | EUR-ES |  | 505 Games |  | 30 | 79 | 79 |
+| Infernax |  |  | EUR-ES |  | The Arcade Crew | Merge Games | 20 | 84 | 82 |
+| Inked: A Tale of Love |  |  | EUR-ES |  | Red Art Ganes |  | 5 | 75 |  |
+| Into the Breach |  |  | EUR-ES |  | Fangamer |  | 60 | 89 | 88 |
+
+## J
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Jack Jeanne |  |  | USA |  | Aksys Games |  | 80 | 90 | 88 |
+| Jump King |  |  | JPN |  | UKIYO Publishing | Pikii | 80 | 74 | 73 |
+| Just Shapes & Beats | Físico |  | EUR-ES | 2026-07-31 | Berzerk Studio | Fangamer |  | 83 | 83 |
+
+## K
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Kaze and the Wild Masks |  |  | EUR-ES |  | SOEDESCO | Tesura Games | 12 | 79 | 81 |
+| Kemono Heroes |  |  | EUR-ES |  | Jandusoft | Tesura Games | 10 |  | 80 |
+| Killer Frequency |  |  | EUR-ES |  | Team17 | bumble3ee | 10 | 78 | 79 |
+| Kirby's Return to Dreamland Deluxe |  |  | EUR-ES |  | Nintendo | Nintendo | 25 | 79 | 81 |
+| Kirby Star Allies |  |  | EUR-ES |  | Nintendo | Nintendo | 15 | 73 | 74 |
+| Kirby y la Tierra Olvidada |  |  | EUR-ES |  | Nintendo | Nintendo | 25 | 85 | 85 |
+| Klonoa Phantasy Reverie Series |  |  | EUR-ES |  | Bandai Namco | Bandai Namco | 12 | 78 | 78 |
+| Koa and the Five Pirates of Mara |  |  | EUR-ES |  | Tesura Games | Tesura Games | 8 | 73 | 74 |
+| Kusan: City of Wolves | Físico |  | EUR-ES | 2026-07-30 | PQube | Maximum Entertainment France |  |  |  |
+
+## L
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| **La Mulana 1 & 2** |  |  | EUR-UK |  | NIS |  |  |  |  |
+| ↳ La Mulana |  |  |  |  |  |  |  |  |  |
+| ↳ La Mulana 2 |  |  |  |  |  |  |  |  |  |
+| Lacuna |  |  | EUR-ES |  | Assemble Entertainment | Red Art Ganes | 15 | 86 |  |
+| Last Time I Saw You |  |  | EUR-ES |  | Chorus Worldwide |  | 10 | 80 | 73 |
+| Layton's Mystery Journey |  |  | EUR-DE |  | Nintendo | Nintendo | 40 | 73 | 72 |
+| Linn: Path of Orchards |  |  | EUR-ES |  | CarbonFire Studio | Red Art Ganes | 1 | 60 |  |
+| Live A Live |  |  | EUR-ES |  | Nintendo | Nintendo | 32 | 81 | 82 |
+| Llamasoft: The Jeff Minter Story |  |  | EUR-ES |  | Clear River Games | Meridiem Games | 4 | 83 | 81 |
+| Loop Hero |  |  | EUR-ES |  | Devolver Digital |  | 50 | 83 | 84 |
+| Lost Ruins |  |  | EUR-ES |  | DANGEN Entertainment | Red Art Games | 20 | 76 | 62 |
+| Luck Be a Landlord |  |  | EUR-ES |  | Fangamer |  | 30 | 80 | 72 |
+| Luigi's Mansion 2 HD |  |  | EUR-ES |  | Nintendo | Nintendo | 30 | 77 | 78 |
+| Luigi's Mansion 3 |  |  | EUR-ES |  | Nintendo | Nintendo | 25 | 86 | 85 |
+| Lumines Remastered |  | #27 | RF |  | Enhance | Limited Run | 25 | 83 | 83 |
+| Lumo | Digital |  |  |  |  |  | 10 | 77 | 75 |
+| Lumo |  |  | EUR-ES |  | Rising Star Games |  | 10 | 77 | 75 |
+| Lumo 2 |  |  | EUR-ES |  | Numskull Games |  | 10 | 67 | 73 |
+| Lumote |  |  | EUR-UK |  | Wired Productions |  | 7 | 81 | 72 |
+| Lunar Lander Beyond |  |  | EUR-ES |  | Meridiem |  | 6 | 64 | 74 |
+
+## M
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Mandragora: Whispers of the Witch Tree |  |  | EUR-ES |  | MY.GAMES |  | 30 | 77 | 76 |
+| Manifold Garden |  |  | USA |  | iam8bit | iam8bit | 10 | 75 | 82 |
+| Marble It Up!: Ultra |  |  | USA |  | PM Studios |  | 10 | 76 | 78 |
+| Mario Golf: Super Rush |  |  | EUR-ES |  | Nintendo | Nintendo | 50 | 71 | 70 |
+| Mario Kart |  |  | EUR-ES |  | Nintendo | Nintendo | 40 | 86 |  |
+| Mario + Rabbids: Kingdom Battle |  |  | EUR-ES |  | Ubisoft |  | 45 | 85 | 85 |
+| Mario + Rabbids: Sparks of Hope |  |  | EUR-ES |  | Ubisoft |  | 40 | 85 | 86 |
+| Mario Strikers: Battle League Football |  |  | EUR-ES |  | Nintendo | Nintendo | 15 | 73 | 73 |
+| Mario Vs Donkey Kong |  |  | EUR-ES |  | Nintendo | Nintendo | 15 | 76 | 77 |
+| Marsupilami |  |  | USA |  | Microids |  | 10 | 68 | 74 |
+| Marvel Cosmic Invasion | Físico |  | EUR-ES | 2026-03-13 | Dotemu | Meridiem Games |  |  |  |
+| Master Detective Archives: RAIN CODE |  |  | EUR-ES |  | Spike Chunsoft |  | 45 | 77 | 78 |
+| Max: The Curse of Brotherhood |  |  | EUR-ES |  | Wired Productions |  | 10 | 73 | 79 |
+| **Mega Man: Legacy Collection 1 + 2** |  |  | USA |  | Capcom |  |  |  |  |
+| ↳ Mega Man |  |  |  |  |  |  |  |  |  |
+| ↳ Mega Man 10 |  |  |  |  |  |  |  |  |  |
+| ↳ Mega Man 2 |  |  |  |  |  |  |  |  |  |
+| ↳ Mega Man 3 |  |  |  |  |  |  |  |  |  |
+| ↳ Mega Man 4 |  |  |  |  |  |  |  |  |  |
+| ↳ Mega Man 5 |  |  |  |  |  |  |  |  |  |
+| ↳ Mega Man 6 |  |  |  |  |  |  |  |  |  |
+| ↳ Mega Man 7 |  |  |  |  |  |  |  |  |  |
+| ↳ Mega Man 8 |  |  |  |  |  |  |  |  |  |
+| ↳ Mega Man 9 |  |  |  |  |  |  |  |  |  |
+| **Mega Man X: Legacy Collection 1 + 2** |  |  | USA |  | Capcom |  |  |  |  |
+| ↳ Mega Man X |  |  |  |  |  |  |  |  |  |
+| ↳ Mega Man X2 |  |  |  |  |  |  |  |  |  |
+| ↳ Mega Man X3 |  |  |  |  |  |  |  |  |  |
+| ↳ Mega Man X4 |  |  |  |  |  |  |  |  |  |
+| ↳ Mega Man X5 |  |  |  |  |  |  |  |  |  |
+| ↳ Mega Man X6 |  |  |  |  |  |  |  |  |  |
+| ↳ Mega Man X7 |  |  |  |  |  |  |  |  |  |
+| ↳ Mega Man X8 |  |  |  |  |  |  |  |  |  |
+| **Mega Man Zero/ZX Legacy Collection** |  |  | USA |  | Capcom |  |  |  |  |
+| ↳ Mega Man Zero |  |  |  |  |  |  |  |  |  |
+| ↳ Mega Man Zero 2 |  |  |  |  |  |  |  |  |  |
+| ↳ Mega Man Zero 3 |  |  |  |  |  |  |  |  |  |
+| ↳ Mega Man Zero 4 |  |  |  |  |  |  |  |  |  |
+| ↳ Mega Man ZX |  |  |  |  |  |  |  |  |  |
+| ↳ Mega Man ZX Advent |  |  |  |  |  |  |  |  |  |
+| Megaman XI |  |  | USA |  | Capcom |  | 10 | 80 | 81 |
+| Metal Slug Tactics |  |  | EUR-ES |  | Dotemu | Pix'n Love Games | 40 | 77 | 76 |
+| Metroid Dread |  |  | EUR-ES |  | Nintendo | Nintendo | 15 | 88 | 87 |
+| Metroid Prime Remastered |  |  | EUR-ES |  | NIntendo | Nintendo | 20 | 94 | 94 |
+| Mighty Goose |  |  | USA |  | Limited Run |  | 6 | 74 | 73 |
+| Ministry of Broadcast |  |  | EUR-ES |  | Microids |  | 10 | 74 | 71 |
+| minit |  |  | USA |  | Devolver Digital |  | 5 | 80 | 80 |
+| Monster Hunter Rise |  |  | EUR-DE |  | Capcom |  | 100 | 88 | 87 |
+| Monument Valley: The trilogy |  |  | EUR-ES |  | iam8bit |  | 10 | 82 |  |
+| Moomintroll: La calidez del invierno | Físico |  | EUR-ES | 2026-09-18 | Hyper Games | iam8bit |  |  |  |
+| Moonlighter |  |  | EUR-UK |  | merge Games |  | 25 | 83 | 82 |
+| Moonscars |  |  | EUR-ES |  | Humble Games |  | 15 | 65 | 73 |
+| Morbid: The Seven Acolytes |  |  | EUR-ES |  | Merge Games |  | 12 | 71 | 72 |
+| Mother Russia Bleeds | Digital |  |  |  |  |  |  |  |  |
+| Moving Out |  |  | EUR-UK |  | Team17 |  | 15 | 77 | 77 |
+| Mr. DRILLER DrillLand | Digital |  |  |  |  |  |  |  |  |
+| **Mr. Run and Jump + Kombinera** |  |  | EUR-ES |  | Atari | Meridiem Games |  |  |  |
+| ↳ Kombinera |  |  |  |  |  |  | 36 | 77 | 81 |
+| ↳ Mr. Run and Jump |  |  |  |  |  |  | 20 | 75 | 80 |
+| My friend Pedro |  |  | EUR-ES |  | Devolver Digital |  | 10 | 78 | 80 |
+| My Memory of Us |  |  | EUR-FR |  | Red Art Ganes | Meridiem Games | 8 | 77 | 74 |
+
+## N
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Narita boy |  |  | EUR-ES |  | Team17 | Selecta Play | 10 | 74 | 77 |
+| Neon Blood |  |  | EUR-ES |  | Meridiem Games | Meridiem Games | 4 | 64 | 66 |
+| Neon White |  |  | EUR-ES |  | Annapurna Interactive | Meridiem Games | 25 | 89 | 88 |
+| Neva |  |  | EUR-ES |  | Devolver Digital | Meridiem Games | 6 | 89 | 87 |
+| Neversong |  |  | EUR-ES |  | Serenity Forge | Tesura Games | 6 | 78 | 79 |
+| New Joe & Mac: Caveman Ninja |  | T-Rex Edition | EUR-ES |  | Microids | Tesura Games |  |  |  |
+| New Super Lucky's Tale |  |  | EUR-ES |  | PQube |  | 12 | 76 | 79 |
+| New Super Mario Bros. U Deluxe |  |  | EUR-ES |  | Nintendo | Nintendo | 28 | 80 | 79 |
+| Ni No Kuni II: Revenant Kingdom Prince's Edition |  |  | EUR-ES |  | Bandai Namco | Bandai Namco |  | 81 | 83 |
+| Ni no Kuni: La ira de la Bruja Blanca |  |  | EUR-ES |  | Bandai Namco | Bandai Namco | 80 | 82 | 86 |
+| NieR:Automata The End of YoRHa Edition |  |  | EUR-ES |  | Square Enix | Square Enix |  | 89 | 88 |
+| Nikoderiko |  |  | EUR-ES |  | MY.GAMES | Meridiem Games | 15 | 82 | 88 |
+| Nine Sols |  |  | EUR-ES |  | Fangamer |  | 30 | 86 | 86 |
+| **NInja Gaiden Master Collection** |  |  | ASIA |  | Koei Tecmo |  |  |  |  |
+| ↳ Ninja Gaiden 3: Razor's Edge |  |  |  |  |  |  |  |  |  |
+| ↳ Ninja Gaiden Sigma |  |  |  |  |  |  |  |  |  |
+| ↳ Ninja Gaiden Sigma 2 |  |  |  |  |  |  |  |  |  |
+| Ninja Gaiden Ragebound |  |  | EUR-ES |  | Dotemu |  | 15 | 88 | 86 |
+| Nintendo Switch Sports |  |  | EUR-ES |  | Nintendo | Nintendo | 15 | 72 | 70 |
+| Nintendo World Championships: NES |  |  | EUR-UK |  | Nintendo | Nintendo | 12 | 73 | 71 |
+| Nocturnal |  |  | EUR-ES |  | Pix'n Love Games | Meridiem Games | 5 | 81 | 76 |
+| Nuclear Blaze |  |  | EUR-ES |  | Red Art Ganes | Selecta Play | 5 | 80 | 77 |
+
+## O
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Octopath Traveler |  |  | EUR-ES |  | Square Enix | Square Enix | 100 | 83 | 84 |
+| Octopath Traveler 0 |  |  | EUR-ES |  | Square Enix | Nintendo | 100 | 79 | 82 |
+| Octopath Traveler II |  |  | EUR-ES |  | Square Enix | Square Enix | 100 | 85 | 85 |
+| **Oddworld Collection** |  |  | EUR-ES |  | Microids | Meridiem Games |  |  |  |
+| ↳ Oddworld: Munch's Oddysee |  |  |  |  |  |  |  |  |  |
+| ↳ Oddworld: New 'n' Tasty |  |  |  |  |  |  |  |  |  |
+| ↳ Oddworld: Stranger's Wrath |  |  |  |  |  |  |  |  |  |
+| Off |  |  | USA |  | Fangamer |  | 10 | 83 | 79 |
+| Okami HD |  |  | JPN |  | Capcom |  | 50 | 89 | 87 |
+| Okinawa Rush |  |  | EUR-ES |  | PixelHeart | PixelHeart | 10 | 81 | 82 |
+| Old School Rally - Special Edition |  |  | EUR-ES |  | Astrolabe Games | Meridiem | 20 | 77 | 75 |
+| OmegaBot |  |  | EUR-ES |  | Red Art Ganes | Red Art Ganes | 6 | 63 | 67 |
+| Once Upon A Katamari |  |  | EUR-ES |  | Bandai Namco | Bandai Namco | 20 | 79 | 81 |
+| **Operation Night Strikers** | Físico |  | EUR-ES | 2026-01-23 | Clear River Games | Game Outlet |  |  |  |
+| ↳ Night Striker |  |  |  |  |  |  |  |  |  |
+| ↳ Operation Thunderbolt |  |  |  |  |  |  |  |  |  |
+| ↳ Operation Wolf |  |  |  |  |  |  |  |  |  |
+| ↳ Space Gun |  |  |  |  |  |  |  |  |  |
+| Operation Wolf Returns: First Mission |  |  | EUR-ES |  | Microids |  | 2 | 60 | 70 |
+| Ori and The Blind Forest |  |  | EUR-ES |  | Skybound Games | Meridiem Games | 12 | 90 | 88 |
+| Ori and the Will of the Wisps |  |  | EUR-ES |  | Skybound Games | Meridiem Games | 20 | 93 | 90 |
+| Outer Wilds |  | Archaeologist Edition | EUR-ES |  | Annapurna Interactive | Annapurna Interactive | 25 | 82 | 85 |
+| Overlord Escape from Nazarick |  |  | EUR-ES |  | Kadokawa Games | Selecta Play |  |  |  |
+| Owlboy |  |  | EUR-FR |  | SOEDESCO |  | 13 | 87 | 88 |
+
+## P
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Pang Adventures |  | Buster Edition | EUR-ES |  | Meridiem Games | Meridiem Games | 4 | 73 | 67 |
+| Panzer Dragoon | Digital |  |  |  |  |  |  |  |  |
+| Paper Mario: La puerta milenaria |  |  | EUR-ES |  | Nintendo | Nintendo | 50 | 88 | 88 |
+| Paper Mario: The Origami King |  |  | EUR-ES |  | Nintendo | Nintendo | 35 | 80 | 78 |
+| Paper Trail | Digital |  |  |  |  |  |  |  |  |
+| Papetura |  |  | EUR-ES |  | Feardemic | Meridiem Games | 2 | 69 | 78 |
+| **Patapon 1+2 Replay** |  |  | EUR-ES |  | Bandai Namco<br>Sony Interactive Entertainment | Bandai Namco |  |  |  |
+| ↳ Patapon |  |  |  |  |  |  |  |  |  |
+| ↳ Patapon 2 |  |  |  |  |  |  |  |  |  |
+| Pentiment |  | #229 | RF |  | Limited Run | Limited Run | 25 | 90 | 86 |
+| Pepper Grinder |  |  | EUR-ES |  | Devolver Digital | Devolver Digital | 8 | 79 | 79 |
+| **Phoenix Wright: Ace Attorney** |  |  | JPN |  | Capcom |  |  |  |  |
+| ↳ Justice for All |  |  |  |  |  |  |  |  |  |
+| ↳ Phoenix Wright: Ace Attorney |  |  |  |  |  |  |  |  |  |
+| ↳ Trials and Tribulations (2004) |  |  |  |  |  |  |  |  |  |
+| **Pikmin 1+2** |  |  | EUR-ES |  | Nintendo | Nintendo |  |  |  |
+| ↳ Pikmin |  |  |  |  |  |  |  |  |  |
+| ↳ Pikmin 2 |  |  |  |  |  |  |  |  |  |
+| Pikmin 3 Deluxe |  |  | EUR-DE |  | Nintendo | Nintendo | 25 | 85 | 85 |
+| Pikmin 4 |  |  | EUR-ES |  | Nintendo | Nintendo | 40 | 87 | 88 |
+| Pinstripe |  |  | EUR-ES |  | avance | Tesura Games | 6 | 74 | 77 |
+| Pizza Tower |  |  | EUR-ES |  | Fangamer |  | 20 | 89 | 91 |
+| Planet of Lana |  | #131 | RF |  | Thunderful Publishing | Super Rare Games | 5 | 74 | 81 |
+| PlateUp! |  |  | USA |  | Numskull Games |  |  | 71 | 73 |
+| Pocky & Rocky Reshrined |  |  | EUR-ES |  | ININ Games | Tesura Games | 6 | 81 | 78 |
+| Potion Permit |  | Complete Edition | EUR-ES |  | pqube | Meridiem Games | 35 | 74 | 71 |
+| Prince of Persia: The Lost Crown |  |  | EUR-ES |  | Ubisoft |  | 30 | 88 | 87 |
+| Princess Peach Showtime! |  |  | EUR-ES |  | Nintendo | Nintendo | 18 | 74 | 77 |
+| Profesor Rubik's Brain Fitness | Digital |  |  |  |  |  |  |  |  |
+| Pronty |  |  | EUR-ES |  | Happinet Corporation | Clever River Games | 12 | 71 | 73 |
+| Puzzle Bobble EveryBubble! |  |  | EUR-ES |  | ININ Games |  | 48 | 79 | 79 |
+
+## Q
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Q.U.B.E. 10th Anniversary |  |  | EUR-ES |  | Clear River Games |  | 10 | 85 | 82 |
+
+## R
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Rayman: 30th Anniversary Edition | Físico |  | EUR-ES | 2026-06-26 | Ubisoft | Atari |  | 70 |  |
+| Rayman Legends: Definitive Edition |  |  | EUR-ES |  | Ubisoft |  | 30 | 84 | 86 |
+| **Read Only Memories - Double Pack** |  |  | EUR-ES |  | Numskull Games | Meridiem Games |  |  |  |
+| ↳ 2064: Read Only Memories |  |  |  |  |  |  |  |  |  |
+| ↳ Read Only Memories: NEURODIVER |  |  |  |  |  |  |  |  |  |
+| Rebel Transmute |  |  | EUR-ES |  | Jandusoft | Tesura Games | 25 |  |  |
+| Record of Lodoss War: Deedlit in Wonder Labyrinth |  |  | EUR-ES |  | Red Art Ganes | Selecta Vision | 10 | 83 | 78 |
+| Red Dead Redemption |  |  | EUR-ES |  | Take Two |  | 40 | 83 | 79 |
+| Retro City Rampage DX | Digital |  |  |  |  |  |  |  |  |
+| Revita |  |  | EUR-ES |  | Plug In Digital | Red Art Ganes | 40 | 78 |  |
+| Rhythm Paradise Groove | Físico |  | EUR-ES | 2026-07-02 | Nintendo | Nintendo |  |  |  |
+| Rive | Digital |  |  |  |  |  |  |  |  |
+| **River City Girls 1 & 2** |  |  | JPN |  | Arc System Works |  |  |  |  |
+| ↳ River City Girls |  |  |  |  |  |  |  |  |  |
+| ↳ River City Girls 2 |  |  |  |  |  |  |  |  |  |
+| **Rocket Knight Adventures: Re-Sparked** |  | #209 | RF |  | Limited Run | Limited Run |  |  |  |
+| ↳ Rocket Knight Adventures |  |  |  |  |  |  |  |  |  |
+| ↳ Sparkster |  |  |  |  |  |  |  |  |  |
+| ↳ Sparkster: Rocket Knight Adventures 2 |  |  |  |  |  |  |  |  |  |
+| RollerCoaster Tycoon Adventures Deluxe |  |  | EUR-ES |  | Atari |  | 15 | 56 | 57 |
+| Rusted Moss |  |  | JPN |  | PLAYISM |  | 20 | 78 |  |
+| Rusty Rabbit |  |  | JPN |  | Netease Games |  | 25 | 73 | 69 |
+
+## S
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Saga of Sins |  |  | EUR-ES |  | Just For Games |  | 5 | 70 | 65 |
+| Sakuna: Of Rice And Ruin |  |  | EUR-ES |  | Marvelous |  | 50 | 80 | 81 |
+| Samba de Amigo |  |  | EUR-ES |  | Sega |  | 8 | 71 | 73 |
+| Samurai Jack: Battle Through Time |  |  | JPN |  | Adult Swim Games | EXNOA | 10 | 70 | 72 |
+| Sanabi |  |  | EUR-ES |  | Red Art Games | Meridiem Games | 15 | 83 | 82 |
+| Sayonara Wild Hearts |  |  | EUR-DE |  | Annapurna Interactive |  | 10 | 84 | 86 |
+| SCHiM |  |  | EUR-ES |  | Extra Nice | iam8bit | 5 | 70 | 71 |
+| Sea of Solitude: The Director's Cut |  |  | EUR-ES |  | Quantic Dreams | Meridiem Games |  | 69 | 62 |
+| Sea of Stars |  |  | EUR-ES |  | Sabotage Studio | iam8bit | 40 | 90 | 89 |
+| Selfloss |  |  | EUR-ES |  | Silver Lining | Tesura Games | 8 | 73 | 64 |
+| Severed Steel |  |  | EUR-ES |  | Merge Games | Tesura Games | 15 | 76 | 79 |
+| Shadow Labyrinth |  |  | EUR-ES |  | Bandai Namco | Bandai Namco | 35 | 73 | 70 |
+| Shadow of the Ninja - Reborn |  |  | EUR-ES |  | ININ Games | Meridiem Games | 12 | 79 | 78 |
+| Shantae |  | #83 | RF |  | Limited Run | Limited Run | 12 | 74 | 71 |
+| Shantae Advance: Risky Revolution |  |  | RF |  | Limited Run |  | 10 | 74 | 76 |
+| Shantae and the seven sirens |  | #72 | RF |  | Limited Run | Limited Run | 12 | 79 | 75 |
+| Shantae: Half Genie Hero |  | Ultimate Edition | EUR-ES |  | PQube |  | 10 | 84 | 83 |
+| Shantae: Risky Revenge |  | #84 | RF |  | Limited Run | Limited Run | 8 | 74 | 75 |
+| Sheepo |  |  | RF |  | Limited Run | Limited Run | 5 | 70 |  |
+| Shing | Digital |  |  |  |  |  |  |  |  |
+| SHINOBI: Art of Vengeance |  |  | JPN |  | Sega | Sega | 15 | 87 | 88 |
+| Shovel Knight: Treasure Trove |  |  | EUR-ES |  | Yacht Club Games |  | 15 | 91 | 89 |
+| Sid Meier's Civilization VI |  |  | EUR-ES |  | 2K |  | 100 | 86 | 88 |
+| Sifu |  | Vengance Edition | EUR-ES |  | Microids | Meridiem Games | 20 | 81 | 81 |
+| Signalis |  |  | EUR-ES |  | Humble Games |  | 15 | 84 | 82 |
+| Silt |  |  | EUR-ES |  | Fireshine Games | Tesura Games | 5 | 72 | 73 |
+| Sir Lovelot | Digital |  |  |  |  |  | 5 | 66 | 67 |
+| Sir Lovelot |  |  | EUR-ES |  | Pixel Games | Red Art Ganes | 5 | 66 | 67 |
+| Slay the princess |  |  | EUR-ES |  | Serenity Forge |  | 15 | 91 | 89 |
+| Smelter |  |  | EUR-ES |  | DANGEN Entertainment | Red Art Ganes | 15 | 75 | 70 |
+| Snow Bros 2 Special |  |  | EUR-ES |  | Clear River Games | Meridiem Games | 5 | 58 | 65 |
+| Snow Bros. Nick & Tom Special |  |  | EUR-ES |  | Clear River |  |  | 60 | 57 |
+| Souldiers |  |  | EUR-UK |  | Just For Games |  | 40 | 72 | 76 |
+| Space Invaders Forever |  | Special Edition | EUR-ES |  | ININ Games | Tesura Games | 80 | 65 | 66 |
+| Spinch |  |  | USA |  | Akupara Games |  | 10 | 69 | 70 |
+| Spiritfall |  | SRG | EUR-UK |  | Super Rare Games |  | 15 | 90 | 89 |
+| Spiritfarer |  |  | USA |  | Thunder Lotus Games | iam8bit | 35 | 84 | 85 |
+| Splasher |  |  | EUR-ES |  | Red Art Ganes |  | 8 | 82 | 83 |
+| **Spyro Reignited Trilogy** |  |  | EUR-ES |  | Activision |  |  |  |  |
+| ↳ Spyro 2: Ripto's Rage! |  |  |  |  |  |  |  |  |  |
+| ↳ Spyro the Dragon |  |  |  |  |  |  |  |  |  |
+| ↳ Spyro: Year of the Dragon |  |  |  |  |  |  |  |  |  |
+| **Star Wars: Jedi Knight Collection** |  |  | EUR-ES |  | THQ Nordic |  |  |  |  |
+| ↳ Star Wars™ Jedi Knight II: Jedi Outcast |  |  |  |  |  |  | 20 | 64 | 62 |
+| ↳ Star Wars™ Jedi Knight: Jedi Academy |  |  |  |  |  |  | 15 | 68 | 67 |
+| Steamworld Dig | Digital |  |  |  |  |  |  |  |  |
+| SteamWorld Dig 2 |  |  | EUR-ES |  | Rising Star Games |  | 15 | 88 | 88 |
+| Steamworld Heist | Digital |  |  |  |  |  |  |  |  |
+| SteamWorld Hesit II |  |  | EUR-ES |  | Thunderful Publishing | bumble3ee | 30 | 79 | 82 |
+| Steel Assault |  | #179 | RF |  | Tribute Games | Limited Run | 3 | 75 | 78 |
+| Stories from Sol: The Gun-Dog |  | Starship Edition | EUR-ES |  | Astrolabe Games | Merdiem | 13 | 84 | 79 |
+| Streets of Rage 4 |  | Anniversary Edition | EUR-ES |  | Merge Games | Tesura Games | 20 | 87 | 84 |
+| Suika Game |  |  | JPN |  | Aladdin X |  | 15 | 78 |  |
+| Summer in Mara |  |  | EUR-ES |  | Chibig | Tesura Games | 25 | 59 | 61 |
+| Sunblaze |  |  | ASIA |  | Bonus Stage Publishing |  | 15 | 75 | 78 |
+| Super Bomberman R |  |  | EUR-ES |  | Konami |  | 12 | 62 | 65 |
+| Super Bomberman R 2 |  |  | EUR-ES |  | Konami |  | 12 | 68 | 68 |
+| Super Chariot |  |  | EUR-ES |  | Microids |  | 25 | 76 | 77 |
+| Super Life of Pixel |  |  | RF |  | WhiteMoon Dreams | Strictly Limited |  |  |  |
+| **Super Mario 3D All Stars** |  |  | EUR-ES |  | Nintendo | Nintendo |  |  |  |
+| ↳ Super Mario 64 |  |  |  |  |  |  |  |  |  |
+| ↳ Super Mario Galaxy |  |  |  |  |  |  |  |  |  |
+| ↳ Super Mario Sunshine |  |  |  |  |  |  |  |  |  |
+| Super Mario 3D World + Bowser's Fury |  |  | EUR-ES |  | Nintendo | Nintendo | 25 | 89 | 89 |
+| Super Mario Bros Wonder |  |  | EUR-ES |  | Nintendo | Nintendo | 20 | 92 | 91 |
+| Super Mario Galaxy + Super Mario Galaxy 2 |  |  | EUR-ES |  | Nintendo | Nintendo | 45 | 88 | 86 |
+| Super Mario Maker 2 |  |  | EUR-ES |  | Nintendo | Nintendo | 18 | 88 | 88 |
+| Super Mario Odyssey |  |  | EUR-ES |  | Nintendo | Nintendo | 60 | 97 | 97 |
+| Super Monkey Ball Banana Mania |  | Launch Edition | EUR-ES |  | Sega |  | 30 | 76 | 77 |
+| Super Monkey Ball: Banana Rumble |  |  | EUR-ES |  | Sega | Nintendo | 10 | 77 | 77 |
+| Super Smash Bros Ultimate |  |  | EUR-ES |  | Nintendo | Nintendo | 50 | 93 | 92 |
+| Super Zangyura |  |  | EUR-ES |  | Mediascape | Red Art Ganes |  | 80 |  |
+| SuperEpic: The Entertainment War |  |  | EUR-ES |  | Numskull Games |  | 15 | 76 | 75 |
+| Sword of the Vagrant |  |  | EUR-ES |  | RAINYFROG | Red Art Ganes | 15 | 85 | 60 |
+
+## T
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Tactics Ogre: Reborn |  |  | EUR-UK |  | Square Enix | Square Enix | 120 | 84 | 84 |
+| Tardy | Digital |  |  |  |  |  |  |  |  |
+| Teenage Mutant Ninja Turtles: Shredder's Revenge |  |  | EUR-ES |  | Merge Games | Tesura Games | 5 | 87 | 87 |
+| Terminator 2D: NO FATE |  | Day One Edition | EUR-ES |  | Reef Entertainment |  | 3 | 68 | 75 |
+| Terracotta |  |  | EUR-ES |  | Tesura Games | Tesura Games |  |  |  |
+| Teslagrad |  |  | EUR-ES |  | SOEDESCO |  | 7 / 8 | 79 / 81 | 79 / 81 |
+| **Teslagrad Power Pack** |  |  | EUR-ES |  | Maximum Entertainment |  |  |  |  |
+| ↳ Teslagrad |  |  |  |  |  |  | 7 / 8 | 79 / 81 | 79 / 81 |
+| ↳ Teslagrad II |  |  |  |  |  |  | 8 | 69 | 72 |
+| Tetris 99 |  |  | EUR-ES |  | Nintendo |  | 40 | 83 | 83 |
+| Tetris Effect |  |  | JPN |  | Enhance Games | SUPERDELUXE GAMES | 10 | 94 | 89 |
+| Tetris forever |  |  | EUR-ES |  | Digital Eclipse |  | 6 | 85 | 81 |
+| Tevi |  |  | EUR-ES |  | Numskull Games | Meridiem Games | 35 | 81 | 82 |
+| The Cub |  | Back to Earth Edition | EUR-ES |  | Meridiem Games | Meridiem Games | 4 | 74 | 75 |
+| The DioField Chronicle |  |  | EUR-ES |  | Square Enix | Square Enix | 35 | 67 | 71 |
+| **The Doinksoft Collection** |  |  | EUR-ES |  | Devolver Digital | Devolver Digital |  |  |  |
+| ↳ Demon Throttle |  |  |  |  |  |  |  |  |  |
+| ↳ Gato Roboto |  |  |  |  |  |  |  |  |  |
+| ↳ Gunbrella |  |  |  |  |  |  |  |  |  |
+| The First Tree |  |  | RF |  | Strictly Limited |  | 3 | 81 | 80 |
+| **The Friends of Ringo Ishikawa & Arrest of a Stone Buddha** |  |  | ASIA |  | Circel ENT |  |  |  |  |
+| ↳ Arrest of a Stone Buddha |  |  |  |  |  |  |  |  |  |
+| ↳ The Friends of Ringo Ishikawa |  |  |  |  |  |  |  |  |  |
+| **The Great Ace Attorney Chronicles** |  |  | USA |  | Capcom |  |  |  |  |
+| ↳ The Great Ace Attorney 2: Resolve |  |  |  |  |  |  |  |  |  |
+| ↳ The Great Ace Attorney: Adventures |  |  |  |  |  |  |  |  |  |
+| The House in Fata Morgana: Dreams of the Revenants Edition | Físico |  | EUR-ES | 2026-08-20 | Clear River Games | Game Outlet |  | 96 |  |
+| The Karate Kid Street Rumble |  |  | EUR-ES |  | GameMill Entertainment | Meridiem Games | 3 | 55 | 63 |
+| The Knight Witch |  |  | EUR-UK |  | Team17 | bumble3ee | 15 | 72 | 73 |
+| The Last Campfire | Digital |  |  |  |  |  |  |  |  |
+| The Last Faith |  |  | EUR-ES |  | Playstack |  | 25 | 74 | 73 |
+| The Legend of Zelda: Breath of the Wild |  |  | EUR-ES |  | Nintendo | Nintendo | 120 | 97 | 96 |
+| The Legend of Zelda: Echoes of Wisdom |  |  | EUR-ES |  | Nintendo | Nintendo | 30 | 85 | 85 |
+| The Legend of Zelda: Link's Awakening |  |  | EUR-ES |  | Nintendo | Nintendo | 20 | 87 | 87 |
+| The Legend of Zelda: Skyward Sword HD |  |  | EUR-ES |  | Nintendo | Nintendo | 40 | 81 | 82 |
+| The Legend of Zelda: Tears of the Kingdom |  |  | EUR-ES |  | Nintendo | Nintendo | 150 | 96 | 95 |
+| The Making of Karateka |  |  | EUR-ES |  | Clear River Games | Meridiem Games | 5 | 84 | 85 |
+| The Many Pieces of Mr. Coo |  |  | EUR-ES |  | Meridiem Games | Meridiem Games | 3 | 72 | 66 |
+| The Messenger | Digital |  |  |  |  |  | 15 | 86 | 86 |
+| The Messenger |  |  | EUR-ES |  | Devolver Digital | Meridiem Games | 15 | 86 | 86 |
+| The Pathless |  |  | EUR-ES |  | Anapurna | iam8bit | 10 | 77 | 78 |
+| The Pedestrian |  | SRG | EUR-UK |  | Super Rare Games |  | 5 | 83 | 79 |
+| The Plucky Squire |  |  | EUR-ES |  | Devolver Digital | Meridiem Games | 10 | 72 | 82 |
+| The Rogue Prince of Persia |  |  | EUR-ES |  | Ubisoft |  | 20 | 82 | 86 |
+| The Stanley Parable |  | Ultra Deluxe | EUR-ES |  | iam8bit | iam8bit | 8 | 87 | 90 |
+| The Witcher 3: Wild Hunt |  |  | EUR-ES |  | CD Projekt RED |  | 120 | 93 | 93 |
+| Tin Hearts |  |  | EUR-ES |  | Wired Productions |  | 25 | 81 | 79 |
+| Tiny Bookshop |  |  | EUR-ES |  | Skystone Games | Tesura Games | 30 | 82 | 82 |
+| Tinykin |  | #102 | RF |  | Super Rare Games | Super Rare Games | 10 | 87 | 82 |
+| Toki |  |  | EUR-ES |  | Microids | Meridiem Games | 4 | 66 | 66 |
+| Toki Tori | Digital |  |  |  |  |  |  |  |  |
+| TOKOYO: The Tower of Perpetuity |  |  | EUR-ES |  | PLAYISM | Red Art Ganes |  | 74 | 75 |
+| Touhou Luna Nights |  |  | EUR-ES |  | PLAYISM | Selecta Play | 10 | 77 |  |
+| Transiruby |  | Flyhighworks | RF |  | SKIPMORE |  |  |  |  |
+| Transistor | Digital |  |  |  |  |  |  |  |  |
+| Treasures of the Aegean |  | Collector's Edition | EUR-ES |  | Numskull Games |  | 10 |  | 78 |
+| Trek To Yomi |  |  | EUR-ES |  | Devolver Digital |  | 10 | 64 | 72 |
+| Triangle Strategy |  |  | EUR-ES |  | Square Enix | Square Enix | 50 | 83 | 83 |
+| Tumblestone | Digital |  |  |  |  |  |  |  |  |
+| Tunic |  |  | EUR-ES |  | Fangamer |  | 20 | 85 | 88 |
+| Two Point Campus |  | Enrolment Edition | EUR-ES |  | Sega | Sega | 50 | 87 | 83 |
+| Two Point Hospital |  | JUMBO Edition | EUR-ES |  | Sega | Sega | 80 | 85 | 84 |
+
+## U
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| UFO 50 |  |  | EUR-ES |  | Fangamer |  | 120 | 90 | 90 |
+| Ugly |  |  | EUR-ES |  | Graffiti Games |  | 7 |  | 89 |
+| Under the Island | Físico |  | EUR-ES | 2026-10-09 | Top Hat Studios | Curveball Games |  | 82 | 87 |
+| Undertale |  |  | USA |  | fangamer |  | 15 | 93 | 93 |
+| Unicorn Overlord |  |  | EUR-ES |  | Sega |  | 70 | 89 | 88 |
+| Unmetal |  |  | EUR-ES |  | Versus Evil | Tesura Games | 12 | 77 | 82 |
+| Unpacking |  |  | JPN |  | Humble Games | SUPERDELUXE GAMES | 5 | 86 | 82 |
+| Unruly Heroes |  |  | RF |  | Perfect Games Speed | Pix'n Love Games | 15 | 78 | 77 |
+| Unto The End |  |  | EUR-ES |  | Red Art Ganes |  | 5 | 62 | 70 |
+
+## V
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| **Vampire: The Mascarade Coteries of New York + Shadows of New York** |  |  | EUR-ES |  | Funstock |  |  |  |  |
+| ↳ Vampire: Shadows of New York |  |  |  |  |  |  | 7 | 65 | 63 |
+| ↳ Vampire: The Mascarade Coteries of New York |  |  |  |  |  |  | 10 | 70 | 70 |
+| Vampire: The Masquerade - Swansong |  |  | EUR-ES |  | nacon |  | 30 | 64 | 66 |
+| Vasara Collection | Digital |  |  |  |  |  |  |  |  |
+| Vengeful Guardian: Moonrider |  |  | EUR-ES |  | pixnlove |  | 5 | 77 | 79 |
+| Vernal Edge |  |  | EUR-UK |  | Red Art Ganes | Selecta Play | 15 | 76 | 88 |
+| Victory Heat Rally - Champion Edition |  |  | EUR-ES |  | Playtonic | Meridiem Games | 8 | 75 |  |
+| Voez |  |  | USA |  | Flyhigh Works |  | 50 | 81 | 82 |
+
+## W
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Wargroove |  |  | EUR-UK |  | Chucklefish |  | 40 | 84 | 83 |
+| Warhammer 40,000: Shootas, Blood & Teef |  |  | EUR-ES |  | ININ Games | Tesura Games | 8 | 67 | 72 |
+| **WE LOVE KATAMARI REROLL + Royal Reverie** |  |  | EUR-ES |  | Bandai Namco |  |  |  |  |
+| ↳ Royal Reverie |  |  |  |  |  |  |  |  |  |
+| ↳ WE LOVE KATAMARI REROLL |  |  |  |  |  |  |  |  |  |
+| Wild at Heart |  |  | EUR-UK |  | Humble Games |  | 15 | 76 | 80 |
+| Wild guns |  |  | USA |  | Natsume |  | 4 | 80 | 74 |
+| Wildermyth |  |  | EUR-ES |  | Nighthawk Interactive |  | 50 | 86 | 84 |
+| Windjammers |  | Collector's Edition Switch | RF |  | Pix'n Love Games | Pix'n Love Games | 5 | 81 | 78 |
+| Windjammers 2 |  |  | EUR-ES |  | Pix'n Love Games |  | 7 | 78 | 77 |
+| Wingspan |  |  | EUR-ES |  | Merge Games | Tesura Games | 20 | 78 | 83 |
+| World of Goo 2 |  |  | EUR-ES |  | Tomorrow Corporation | bumble3ee | 10 | 76 | 82 |
+| World of Horror |  |  | EUR-ES |  | Ysbryd Games | Fangamer<br>Meridiem Games | 10 | 81 | 79 |
+
+## X
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Xeno Crisis |  |  | EUR-ES |  | Creative Distribution | Meridiem Games | 10 | 74 | 66 |
+| Xenoblade Chronicles 2 |  |  | EUR-UK |  | Nintendo | Nintendo | 120 | 83 | 83 |
+| Xenoblade Chronicles 2: Torna The Golden Country |  |  | EUR-UK |  | Nintendo | Nintendo | 25 | 80 | 81 |
+| Xenoblade Chronicles 3 |  |  | EUR-ES |  | Nintendo | Nintendo | 110 | 89 | 88 |
+| Xenoblade Chronicles: Definitive Edition |  |  | EUR-ES |  | Nintendo | Nintendo | 80 | 89 | 89 |
+| Xenoblade Chronicles X: Definitive Edition |  |  | EUR-ES |  | Nintendo | Nintendo | 110 | 87 | 87 |
+
+## Y
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| Yars Rising |  |  | EUR-ES |  | Atari | Atari | 11 | 75 | 67 |
+| Yoku's Island Express |  |  | EUR-ES |  | Team17 | Avance Discos | 8 | 82 | 83 |
+| Yooka-Laylee and the Impossible Lair |  |  | EUR-UK |  | Team17 | Team17 | 16 | 81 | 82 |
+| Yoshi's Crafted World |  |  | EUR-ES |  | Nintendo | Nintendo | 17 | 79 | 80 |
+| You suck at parking |  |  | EUR-ES |  | Curve Games | Meridiem Games | 16 | 74 | 70 |
+| Young Souls |  |  | EUR-ES |  | The Arcade Crew | Pix'n Love Games | 12 | 76 | 79 |
+
+## 0-9
+
+| Juego | Formato | Edición | Región | Salida | Editora | Distribuidor | Horas | MC | OC |
+|---|---|---|---|---|---|---|--:|--:|--:|
+| 13 Sentinels: Aegis Rim |  |  | EUR-ES |  | Atlus | Plaion | 30 | 88 | 86 |
+| 1971 Project Helios |  |  | EUR-ES |  | RECO Technology | Meridiem Games | 10 | 60 | 49 |
+| **20XX/30XX** |  |  | EUR-ES |  | Fangamer | Meridiem Games |  |  |  |
+| ↳ 20XX |  |  |  |  |  |  | 20 | 77 | 80 |
+| ↳ 30XX |  |  |  |  |  |  | 20 | 86 | 85 |
+| 51 Worldwide Games |  |  | EUR-FR |  | Nintendo | Nintendo | 9 | 82 | 81 |
+| 7th Sector |  |  | EUR |  | Strictly Limited | Strictly Limited | 6 | 70 | 69 |
+| 8 Doors Arum's Afterlife Adventure |  |  | EUR-ES |  | Red Art Ganes | Selecta Play | 10 |  |  |
+
+
+[← Volver al catálogo](README.md)

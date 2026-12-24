@@ -1,132 +1,149 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
-# Lista de deseados
+# Lista de deseos
 
-La comprobación de colección compara el nombre, sin mayúsculas, acentos ni puntuación,
-con los productos poseídos de la misma plataforma y los juegos que incluyen.
+115 juegos. Ordenados por fecha de salida; sin fecha, al final.
+Edición vacía = estándar. «Ya tienes» avisa si ya hay en la colección algo con ese nombre.
 
-## Reservados y comprados, pendientes de recibir (5)
+[Pendientes de recibir](#pendientes-de-recibir-5) · [PlayStation 4](#playstation-4-5) · [PlayStation 5](#playstation-5-33) · [Nintendo Switch](#nintendo-switch-63) · [Nintendo Switch 2](#nintendo-switch-2-9)
 
-| Producto | Plataforma | Estado | Lanzamiento | Tienda | Edición | Formato | Región | Comprobación de colección |
-|---|---|---|---|---|---|---|---|---|
-| ChromaGun 2: Dye Hard | SWITCH2 | Comprado | 2026-02-12 | amazon.es |  | Físico | EUR-ES |  |
-| Aphelion: Pioneer Edition | PS5 | Comprado | 2026-07-16 | aliexpress |  | Físico |  |  |
-| Sports Resort | SWITCH2 | Comprado | 2026-10-22 | fnac |  | Físico |  |  |
-| Planet of Lana 2 - Kindred Spirits Edition | PS5 | Comprado | 2026-10-29 | miravia |  | Físico |  |  |
-| Operation Highjump: The Fall of Berlin | SWITCH | Reservado |  | amazon |  | Físico |  |  |
+## Pendientes de recibir (5)
 
-## Deseados (110)
+| Juego | Plataforma | Estado | Tienda | Salida | Edición | Región |
+|---|---|---|---|---|---|---|
+| ChromaGun 2: Dye Hard | Nintendo Switch 2 | Comprado | amazon.es | 2026-02-12 |  | EUR-ES |
+| Aphelion: Pioneer Edition | PlayStation 5 | Comprado | aliexpress | 2026-07-16 |  |  |
+| Sports Resort | Nintendo Switch 2 | Comprado | fnac | 2026-10-22 |  |  |
+| Planet of Lana 2 - Kindred Spirits Edition | PlayStation 5 | Comprado | miravia | 2026-10-29 |  |  |
+| Operation Highjump: The Fall of Berlin | Nintendo Switch | Reservado | amazon |  |  |  |
 
-| Producto | Plataforma | Lanzamiento | Disponibilidad | Edición | Formato | Región | Comprobación de colección |
-|---|---|---|---|---|---|---|---|
-| The Talos Principle | PS4 | 2015-10-13 |  |  | Sin confirmar |  |  |
-| Retro City Rampage DX | SWITCH | 2017-08-03 | Descatalogado |  | Físico |  | Ya poseído: Retro City Rampage DX (Standard, Digital) |
-| Tiny Barbarian DX | SWITCH | 2017-10-10 | Descatalogado |  | Físico |  |  |
-| Street Fighter V | PS4 | 2018-01-19 |  | Arcade Edition | Sin confirmar |  |  |
-| Hyper Light Drifter | SWITCH | 2018-09-06 | Descatalogado |  | Físico |  |  |
-| Diablo III: Eternal Collection | SWITCH | 2018-11-02 | Descatalogado |  | Físico |  |  |
-| Valiant Hearts | SWITCH | 2018-11-08 | Descatalogado |  | Físico |  |  |
-| Iconoclasts | SWITCH | 2019-01-18 | Descatalogado |  | Físico |  | Ya poseído: Iconoclasts (Standard, Digital) |
-| Maldita Castilla | SWITCH | 2019-01-24 | Descatalogado |  | Físico |  |  |
-| Gigantic Army | SWITCH | 2019-02-21 | Descatalogado |  | Físico |  |  |
-| Momodora: Reverie Under the Moonlight | SWITCH | 2019-06-05 | Descatalogado |  | Físico |  |  |
-| The Ninja Saviors: Return Of The Warriors | SWITCH | 2019-07-11 | Descatalogado |  | Físico |  |  |
-| Fire Emblem: Three Houses | SWITCH | 2019-07-26 |  |  | Físico |  |  |
-| Guacamelee! One-Two Punch Collection | SWITCH | 2019-08-06 | Descatalogado |  | Físico |  |  |
-| Valfaris | SWITCH | 2019-10-10 | Descatalogado |  | Físico |  |  |
-| kunai | SWITCH | 2020-02-06 | Descatalogado |  | Físico |  |  |
-| Xeodrifter | SWITCH | 2020-05-19 | Descatalogado |  | Físico |  |  |
-| Brigandine: The Legend of Runersia | SWITCH | 2020-06-25 |  |  | Físico |  |  |
-| Cadence of Hyrule | SWITCH | 2020-10-23 | Descatalogado |  | Físico |  |  |
-| Wallachia | SWITCH | 2020-10-29 | Descatalogado |  | Físico |  |  |
-| Panzer Paladin | SWITCH | 2020-12-22 | Descatalogado |  | Físico |  |  |
-| The Procession To Calvary | SWITCH | 2021-07-01 | Descatalogado |  | Físico |  |  |
-| Alan Wake | PS4 | 2021-10-05 |  |  | Sin confirmar |  |  |
-| The Touryst | SWITCH | 2022-10-03 | Descatalogado |  | Físico |  |  |
-| Fire Emblem Engage | SWITCH | 2023-01-20 |  |  | Físico |  |  |
-| Tiny Tor | SWITCH | 2023-08-03 | Descatalogado |  | Físico |  |  |
-| Overcooked | SWITCH | 2023-08-09 |  |  | Físico |  |  |
-| Toem | SWITCH | 2023-09-01 |  |  | Físico |  |  |
-| Super Mario RPG | SWITCH | 2023-11-17 |  |  | Físico |  |  |
-| Ruggnar | SWITCH | 2024-01-04 |  |  | Físico |  |  |
-| Haak | SWITCH | 2024-02-15 | Descatalogado |  | Físico |  |  |
-| Wargroove 2 | SWITCH | 2024-05-16 | Descatalogado |  | Físico |  |  |
-| Atlas Fallen | PS5 | 2024-07-25 |  |  | Físico |  |  |
-| Mario & Luigi: Conexión fraternal | SWITCH | 2024-11-07 |  |  | Físico |  |  |
-| Evotinction | PS5 | 2025-03-27 |  |  | Físico |  |  |
-| The First Berserker: Khazan | PS5 | 2025-05-15 |  |  | Físico |  |  |
-| Doom Dark Ages | PS5 | 2025-05-22 |  |  | Físico |  |  |
-| Mighty Morphin Power Rangers: Ritas Rewind | SWITCH | 2025-05-30 |  |  | Físico | EUR-ES |  |
-| The Smurftastic Collection | SWITCH | 2025-06-19 |  |  | Físico | EUR-ES |  |
-| Wuchang: Fallen Feathers Day 1 | PS5 | 2025-08-28 |  |  | Físico |  |  |
-| Astral Ascent | SWITCH | 2025-12-18 |  |  | Físico |  |  |
-| Mario Tennis Fever | SWITCH2 | 2026-02-12 |  |  | Físico |  |  |
-| The Last Ninja Collection | SWITCH | 2026-02-26 |  |  | Físico |  |  |
-| Metal Suits: Counter Attack | SWITCH | 2026-03-30 |  |  | Físico |  |  |
-| Saros | PS5 | 2026-04-30 |  |  | Físico |  |  |
-| Indiana Jones y el Gran Círculo | SWITCH2 | 2026-05-12 |  |  | Físico |  |  |
-| Windswept | SWITCH | 2026-06-12 |  |  | Físico |  |  |
-| Halo: Campaign Evolved | PS5 | 2026-07-28 |  |  | Físico |  |  |
-| Metal Gear Solid Collection Vol. 2 | PS5 | 2026-08-27 |  |  | Físico |  |  |
-| STAR WARS Zero Company | PS5 | 2026-08-27 |  | Standard | Físico | EUR-ES |  |
-| Marsupilami 2 Salsa Palombia | SWITCH | 2026-09-03 |  |  | Físico |  |  |
-| Dune: Awakening Edición Day 1 | PS5 | 2026-09-22 |  |  | Físico |  |  |
-| Arranger: A Role-Puzzling Adventure | SWITCH | 2026-09-29 |  |  | Físico |  |  |
-| Ace Combat 8: Wings Of Theve | PS5 | 2026-10-02 |  |  | Físico | EUR-ES |  |
-| Star Wars Galactic Racer | PS5 | 2026-10-06 |  |  | Físico | EUR-ES |  |
-| Control Resonant | PS5 | 2026-10-15 |  |  | Físico |  |  |
-| Ratatan | SWITCH2 | 2026-10-15 |  |  | Físico |  |  |
-| Nightmare: The Lunatic | SWITCH | 2026-10-16 |  |  | Físico |  |  |
-| Goodboy Galaxy | SWITCH | 2026-10-30 |  |  | Físico |  |  |
-| Demonschool | SWITCH | 2026-11-06 |  |  | Físico |  |  |
-| Hollow Knight: Silksong | SWITCH2 | 2026-11-27 |  |  | Físico |  |  |
-| The Eternal Life of Goldman | SWITCH | 2026-12-03 |  |  | Físico |  |  |
-| Rayman Legends Retold | PS5 | 2026-12-05 |  |  | Físico | EUR-ES |  |
-| Cotton Reboot! | SWITCH2 | 2026-12-10 |  |  | Físico | EUR-ES |  |
-| Cotton Reboot! High Tension! | SWITCH | 2026-12-10 |  |  | Físico | EUR-ES |  |
-| El profesor Layton y el Nuevo Mundo a vapor | SWITCH2 | 2026-12-10 |  |  | Físico |  |  |
-| Farlands | SWITCH | 2026-12-11 |  |  | Físico |  |  |
-| Until Then | SWITCH | 2026-12-11 |  |  | Físico | EUR-ES |  |
-| Stranger than Heaven | PS5 | 2027-01-15 |  |  | Físico | EUR-ES |  |
-| River City Girls: Perfect Attendance Collection | SWITCH | 2027-01-21 |  |  | Físico | EUR-ES |  |
-| Forza Horizon 6 | PS5 | 2027-01-26 |  |  | Físico | EUR-ES |  |
-| Metroid Ravenous | SWITCH2 | 2027-01-28 |  |  | Físico | EUR-ES |  |
-| Nioh 3 | PS5 | 2027-01-28 |  | Complete Edition | Físico | EUR-ES |  |
-| River City: Rival Showdown | SWITCH | 2027-01-29 |  |  | Físico | EUR-ES |  |
-| He-Man and the Masters of the Universe: Dragon Pearl of Destruction | SWITCH | 2027-02-04 |  |  | Físico | EUR-ES |  |
-| Tomb Raider: Legacy of Atlantis | PS5 | 2027-02-12 |  | Day One | Físico | EUR-ES |  |
-| Fable | PS5 | 2027-02-23 |  |  | Físico | EUR-ES |  |
-| BloodRayne: Definitive Collection | SWITCH | 2027-02-25 |  |  | Físico | EUR-ES |  |
-| Shin Chan: Me and the Professor on Summer Vacation & Shiro and the Coal Town Double Pack | SWITCH2 | 2027-03-04 |  |  | Físico | EUR-ES |  |
-| Wo Long 2: Wings of Ember | PS5 | 2027-03-04 |  |  | Físico | EUR-ES |  |
-| Spyro: A Realm Beyond | PS5 | 2027-04-02 |  |  | Físico | EUR-ES |  |
-| Final Fantasy VII: Revelation | PS5 | 2027-04-08 |  |  | Físico | EUR-ES |  |
-| Lords of the Fallen II | PS5 | 2027-04-29 |  |  | Físico | EUR-ES |  |
-| God of War Laufey | PS5 | 2027-05-20 |  |  | Físico | EUR-ES |  |
-| Aeterna Lucis | SWITCH2 |  | Solo digital |  | Físico |  |  |
-| Kena: Scars of Kosmora | PS5 |  |  |  | Físico |  |  |
-| Kunitsu-Gami | PS5 |  | Solo digital |  | Físico |  |  |
-| Lorelei and the Laser Eyes | SWITCH |  | Solo digital |  | Físico |  |  |
-| Lucky Luke: The Lonesome Cowboy Collection | SWITCH |  | Solo digital |  | Físico | EUR-ES |  |
-| Mark of the Ninja: Remastered | PS5 |  | Solo digital |  | Físico |  |  |
-| Order of the Sinking Star | PS5 |  |  |  | Físico | EUR-ES |  |
-| Paper Trail | SWITCH |  |  |  | Físico |  | Ya poseído: Paper Trail (Standard, Digital) |
-| Pillars of Eternity | PS5 |  | Solo digital |  | Físico |  |  |
-| Saviorless | SWITCH |  | Solo digital |  | Físico |  |  |
-| Senua's Saga: Hellblade II | PS5 |  | Solo digital |  | Físico |  |  |
-| Slitterhead | PS5 |  | Solo digital |  | Físico |  |  |
-| Tales of Kenzera: ZAU | SWITCH |  | Solo digital |  | Físico |  |  |
-| Vampire Survivors | PS5 |  | Solo digital |  | Físico |  |  |
-| 9 Years of Shadows | SWITCH | N/D |  |  | Físico | EUR-ES |  |
-| Castlevania Requiem | PS4 | N/D |  |  | Sin confirmar |  |  |
-| City Hunter | SWITCH | N/D |  |  | Físico |  |  |
-| Dandara | SWITCH | N/D | Descatalogado |  | Físico |  |  |
-| Dragon Age: Inquisition | PS4 | N/D |  |  | Sin confirmar |  |  |
-| Flynn: Son of Crimson | SWITCH | N/D | Descatalogado |  | Físico |  |  |
-| Lumines Arise | PS5 | N/D |  |  | Físico |  |  |
-| Parasol Superstars | SWITCH | N/D |  |  | Físico |  |  |
-| River City Saga: Three Kingdoms | SWITCH | N/D |  |  | Físico | EUR-ES |  |
-| Shantae and the Pirate's Curse | SWITCH | N/D | Descatalogado |  | Físico |  |  |
-| The Mummy Demastered | SWITCH | N/D | Descatalogado |  | Físico |  |  |
-| Timespinner | SWITCH | N/D | Descatalogado |  | Físico |  |  |
+## PlayStation 4 (5)
 
-[Volver al índice](README.md)
+| Juego | Salida | Disponibilidad | Edición | Región | Ya tienes |
+|---|---|---|---|---|---|
+| The Talos Principle | 2015-10-13 |  |  |  |  |
+| Street Fighter V | 2018-01-19 |  | Arcade Edition |  |  |
+| Alan Wake | 2021-10-05 |  |  |  |  |
+| Castlevania Requiem | N/D |  |  |  |  |
+| Dragon Age: Inquisition | N/D |  |  |  |  |
+
+## PlayStation 5 (33)
+
+| Juego | Salida | Disponibilidad | Edición | Región | Ya tienes |
+|---|---|---|---|---|---|
+| Atlas Fallen | 2024-07-25 |  |  |  |  |
+| Evotinction | 2025-03-27 |  |  |  |  |
+| The First Berserker: Khazan | 2025-05-15 |  |  |  |  |
+| Doom Dark Ages | 2025-05-22 |  |  |  |  |
+| Wuchang: Fallen Feathers Day 1 | 2025-08-28 |  |  |  |  |
+| Saros | 2026-04-30 |  |  |  |  |
+| Halo: Campaign Evolved | 2026-07-28 |  |  |  |  |
+| Metal Gear Solid Collection Vol. 2 | 2026-08-27 |  |  |  |  |
+| STAR WARS Zero Company | 2026-08-27 |  |  | EUR-ES |  |
+| Dune: Awakening Edición Day 1 | 2026-09-22 |  |  |  |  |
+| Ace Combat 8: Wings Of Theve | 2026-10-02 |  |  | EUR-ES |  |
+| Star Wars Galactic Racer | 2026-10-06 |  |  | EUR-ES |  |
+| Control Resonant | 2026-10-15 |  |  |  |  |
+| Rayman Legends Retold | 2026-12-05 |  |  | EUR-ES |  |
+| Stranger than Heaven | 2027-01-15 |  |  | EUR-ES |  |
+| Forza Horizon 6 | 2027-01-26 |  |  | EUR-ES |  |
+| Nioh 3 | 2027-01-28 |  | Complete Edition | EUR-ES |  |
+| Tomb Raider: Legacy of Atlantis | 2027-02-12 |  | Day One | EUR-ES |  |
+| Fable | 2027-02-23 |  |  | EUR-ES |  |
+| Wo Long 2: Wings of Ember | 2027-03-04 |  |  | EUR-ES |  |
+| Spyro: A Realm Beyond | 2027-04-02 |  |  | EUR-ES |  |
+| Final Fantasy VII: Revelation | 2027-04-08 |  |  | EUR-ES |  |
+| Lords of the Fallen II | 2027-04-29 |  |  | EUR-ES |  |
+| God of War Laufey | 2027-05-20 |  |  | EUR-ES |  |
+| Kena: Scars of Kosmora |  |  |  |  |  |
+| Kunitsu-Gami |  | Solo digital |  |  |  |
+| Mark of the Ninja: Remastered |  | Solo digital |  |  |  |
+| Order of the Sinking Star |  |  |  | EUR-ES |  |
+| Pillars of Eternity |  | Solo digital |  |  |  |
+| Senua's Saga: Hellblade II |  | Solo digital |  |  |  |
+| Slitterhead |  | Solo digital |  |  |  |
+| Vampire Survivors |  | Solo digital |  |  |  |
+| Lumines Arise | N/D |  |  |  |  |
+
+## Nintendo Switch (63)
+
+| Juego | Salida | Disponibilidad | Edición | Región | Ya tienes |
+|---|---|---|---|---|---|
+| Retro City Rampage DX | 2017-08-03 | Descatalogado |  |  | Retro City Rampage DX (digital) |
+| Tiny Barbarian DX | 2017-10-10 | Descatalogado |  |  |  |
+| Hyper Light Drifter | 2018-09-06 | Descatalogado |  |  |  |
+| Diablo III: Eternal Collection | 2018-11-02 | Descatalogado |  |  |  |
+| Valiant Hearts | 2018-11-08 | Descatalogado |  |  |  |
+| Iconoclasts | 2019-01-18 | Descatalogado |  |  | Iconoclasts (digital) |
+| Maldita Castilla | 2019-01-24 | Descatalogado |  |  |  |
+| Gigantic Army | 2019-02-21 | Descatalogado |  |  |  |
+| Momodora: Reverie Under the Moonlight | 2019-06-05 | Descatalogado |  |  |  |
+| The Ninja Saviors: Return Of The Warriors | 2019-07-11 | Descatalogado |  |  |  |
+| Fire Emblem: Three Houses | 2019-07-26 |  |  |  |  |
+| Guacamelee! One-Two Punch Collection | 2019-08-06 | Descatalogado |  |  |  |
+| Valfaris | 2019-10-10 | Descatalogado |  |  |  |
+| kunai | 2020-02-06 | Descatalogado |  |  |  |
+| Xeodrifter | 2020-05-19 | Descatalogado |  |  |  |
+| Brigandine: The Legend of Runersia | 2020-06-25 |  |  |  |  |
+| Cadence of Hyrule | 2020-10-23 | Descatalogado |  |  |  |
+| Wallachia | 2020-10-29 | Descatalogado |  |  |  |
+| Panzer Paladin | 2020-12-22 | Descatalogado |  |  |  |
+| The Procession To Calvary | 2021-07-01 | Descatalogado |  |  |  |
+| The Touryst | 2022-10-03 | Descatalogado |  |  |  |
+| Fire Emblem Engage | 2023-01-20 |  |  |  |  |
+| Tiny Tor | 2023-08-03 | Descatalogado |  |  |  |
+| Overcooked | 2023-08-09 |  |  |  |  |
+| Toem | 2023-09-01 |  |  |  |  |
+| Super Mario RPG | 2023-11-17 |  |  |  |  |
+| Ruggnar | 2024-01-04 |  |  |  |  |
+| Haak | 2024-02-15 | Descatalogado |  |  |  |
+| Wargroove 2 | 2024-05-16 | Descatalogado |  |  |  |
+| Mario & Luigi: Conexión fraternal | 2024-11-07 |  |  |  |  |
+| Mighty Morphin Power Rangers: Ritas Rewind | 2025-05-30 |  |  | EUR-ES |  |
+| The Smurftastic Collection | 2025-06-19 |  |  | EUR-ES |  |
+| Astral Ascent | 2025-12-18 |  |  |  |  |
+| The Last Ninja Collection | 2026-02-26 |  |  |  |  |
+| Metal Suits: Counter Attack | 2026-03-30 |  |  |  |  |
+| Windswept | 2026-06-12 |  |  |  |  |
+| Marsupilami 2 Salsa Palombia | 2026-09-03 |  |  |  |  |
+| Arranger: A Role-Puzzling Adventure | 2026-09-29 |  |  |  |  |
+| Nightmare: The Lunatic | 2026-10-16 |  |  |  |  |
+| Goodboy Galaxy | 2026-10-30 |  |  |  |  |
+| Demonschool | 2026-11-06 |  |  |  |  |
+| The Eternal Life of Goldman | 2026-12-03 |  |  |  |  |
+| Cotton Reboot! High Tension! | 2026-12-10 |  |  | EUR-ES |  |
+| Farlands | 2026-12-11 |  |  |  |  |
+| Until Then | 2026-12-11 |  |  | EUR-ES |  |
+| River City Girls: Perfect Attendance Collection | 2027-01-21 |  |  | EUR-ES |  |
+| River City: Rival Showdown | 2027-01-29 |  |  | EUR-ES |  |
+| He-Man and the Masters of the Universe: Dragon Pearl of Destruction | 2027-02-04 |  |  | EUR-ES |  |
+| BloodRayne: Definitive Collection | 2027-02-25 |  |  | EUR-ES |  |
+| Lorelei and the Laser Eyes |  | Solo digital |  |  |  |
+| Lucky Luke: The Lonesome Cowboy Collection |  | Solo digital |  | EUR-ES |  |
+| Paper Trail |  |  |  |  | Paper Trail (digital) |
+| Saviorless |  | Solo digital |  |  |  |
+| Tales of Kenzera: ZAU |  | Solo digital |  |  |  |
+| 9 Years of Shadows | N/D |  |  | EUR-ES |  |
+| City Hunter | N/D |  |  |  |  |
+| Dandara | N/D | Descatalogado |  |  |  |
+| Flynn: Son of Crimson | N/D | Descatalogado |  |  |  |
+| Parasol Superstars | N/D |  |  |  |  |
+| River City Saga: Three Kingdoms | N/D |  |  | EUR-ES |  |
+| Shantae and the Pirate's Curse | N/D | Descatalogado |  |  |  |
+| The Mummy Demastered | N/D | Descatalogado |  |  |  |
+| Timespinner | N/D | Descatalogado |  |  |  |
+
+## Nintendo Switch 2 (9)
+
+| Juego | Salida | Disponibilidad | Edición | Región | Ya tienes |
+|---|---|---|---|---|---|
+| Mario Tennis Fever | 2026-02-12 |  |  |  |  |
+| Indiana Jones y el Gran Círculo | 2026-05-12 |  |  |  |  |
+| Ratatan | 2026-10-15 |  |  |  |  |
+| Hollow Knight: Silksong | 2026-11-27 |  |  |  |  |
+| Cotton Reboot! | 2026-12-10 |  |  | EUR-ES |  |
+| El profesor Layton y el Nuevo Mundo a vapor | 2026-12-10 |  |  |  |  |
+| Metroid Ravenous | 2027-01-28 |  |  | EUR-ES |  |
+| Shin Chan: Me and the Professor on Summer Vacation & Shiro and the Coal Town Double Pack | 2027-03-04 |  |  | EUR-ES |  |
+| Aeterna Lucis |  | Solo digital |  |  |  |
+
+[← Volver al catálogo](README.md)
