@@ -6,7 +6,7 @@ name: Catálogo
 
 on:
   push:
-    branches: [main]
+    branches: [master, develop]
     paths:
       - "data/**"
       - "tools/**"
