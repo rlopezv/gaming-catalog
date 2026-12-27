@@ -4,12 +4,13 @@
 112 juegos. Ordenados por fecha de salida; sin fecha, al final.
 Edición vacía = estándar. «Ya tienes» avisa si ya hay en la colección algo con ese nombre.
 
-[Pendientes de recibir](#pendientes-de-recibir-2) · [PlayStation 4](#playstation-4-5) · [PlayStation 5](#playstation-5-33) · [Nintendo Switch](#nintendo-switch-63) · [Nintendo Switch 2](#nintendo-switch-2-9)
+[Pendientes de recibir](#pendientes-de-recibir-3) · [PlayStation 4](#playstation-4-5) · [PlayStation 5](#playstation-5-33) · [Nintendo Switch](#nintendo-switch-62) · [Nintendo Switch 2](#nintendo-switch-2-9)
 
-## Pendientes de recibir (2)
+## Pendientes de recibir (3)
 
 | Juego | Plataforma | Estado | Tienda | Salida | Edición | Región |
 |---|---|---|---|---|---|---|
+| The Smurftastic Collection | Nintendo Switch | Comprado | amazon.es | 2025-06-19 |  | EUR-ES |
 | ChromaGun 2: Dye Hard | Nintendo Switch 2 | Comprado | amazon.es | 2026-02-12 |  | EUR-ES |
 | Operation Highjump: The Fall of Berlin | Nintendo Switch | Reservado | amazon |  |  |  |
 
@@ -61,7 +62,7 @@ Edición vacía = estándar. «Ya tienes» avisa si ya hay en la colección algo
 | Vampire Survivors |  | Solo digital |  |  |  |
 | Lumines Arise | N/D |  |  |  |  |
 
-## Nintendo Switch (63)
+## Nintendo Switch (62)
 
 | Juego | Salida | Disponibilidad | Edición | Región | Ya tienes |
 |---|---|---|---|---|---|
@@ -96,7 +97,6 @@ Edición vacía = estándar. «Ya tienes» avisa si ya hay en la colección algo
 | Wargroove 2 | 2024-05-16 | Descatalogado |  |  |  |
 | Mario & Luigi: Conexión fraternal | 2024-11-07 |  |  |  |  |
 | Mighty Morphin Power Rangers: Ritas Rewind | 2025-05-30 |  |  | EUR-ES |  |
-| The Smurftastic Collection | 2025-06-19 |  |  | EUR-ES |  |
 | Astral Ascent | 2025-12-18 |  |  |  |  |
 | The Last Ninja Collection | 2026-02-26 |  |  |  |  |
 | Metal Suits: Counter Attack | 2026-03-30 |  |  |  |  |
