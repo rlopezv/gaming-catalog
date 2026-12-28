@@ -344,7 +344,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Lumo |  | EUR-ES |  | Rising Star Games | Rising Star Games |  | 10 | 77 | 75 |
 | Lumo 2 |  | EUR-ES |  | Triple Eh? | Numskull Games |  | 10 | 67 | 73 |
 | Lumote |  | EUR-UK |  | Luminawesome Games | Wired Productions |  | 7 | 81 | 72 |
-| Lunar Lander Beyond |  | EUR-ES |  | Dreams Uncorporated | Meridiem Games |  | 6 | 64 | 74 |
+| Lunar Lander Beyond |  | EUR-ES |  | Dreams Uncorporated | Atari | Meridiem Games | 6 | 64 | 74 |
 
 ## M
 
