@@ -168,7 +168,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | CrossCode |  | EUR-ES |  | Radical Fish Games | ININ Games |  | 55 | 82 | 84 |
 | Crown Trick | Special Edition | EUR-ES |  | NEXT Studios | Numskull Games | Selecta Vision | 27 | 80 | 81 |
 | Cruis'n Blast |  | EUR-UK |  | Maximum Games | Raw Thrills |  | 5 | 70 | 72 |
-| Crypt Custodian |  | EUR-ES |  | Kyle Thompson | Curve Ball<br>Top Hat Studios | Meridiem | 12 | 83 | 83 |
+| Crypt Custodian |  | EUR-ES |  | Kyle Thompson | Curve Ball<br>Top Hat Studios | Meridiem Games | 12 | 83 | 83 |
 | Crypt of the NecroDancer |  | EUR-ES |  | Brace Yourself Games | Brace Yourself Games |  | 23 |  | 87 |
 | Cult of the Lamb |  | EUR-ES |  | Massive Monster | Devolver Digital |  | 20 | 79 | 84 |
 | Cuphead |  | EUR-ES |  | Studido MDHR | Skybound Games | Meridiem Games | 16 | 87 | 88 |
@@ -199,7 +199,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Donut Dodo |  | EUR-ES |  | Pixel Games | Flynns Arcade | Pix'n Love Games | 3 | 79 | 76 |
 | Dordogne |  | EUR-ES |  | Un Je Ne Sais Quoi | Pix'n Love Games | Tesura Games | 5 | 74 | 77 |
 | Dredge | Deluxe Edition | EUR-UK |  | Black Salt Games | astragon Entertainment GmbH | bumble3ee | 15 | 84 | 82 |
-| Dunjungle: Premium Edition |  | EUR-ES |  | Patapez Interactive | Astrolabe Games | Meridiem | 10 | 81 | 82 |
+| Dunjungle: Premium Edition |  | EUR-ES |  | Patapez Interactive | Astrolabe Games | Meridiem Games | 10 | 81 | 82 |
 
 ## E
 
@@ -344,7 +344,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Lumo |  | EUR-ES |  | Rising Star Games | Rising Star Games |  | 10 | 77 | 75 |
 | Lumo 2 |  | EUR-ES |  | Triple Eh? | Numskull Games |  | 10 | 67 | 73 |
 | Lumote |  | EUR-UK |  | Luminawesome Games | Wired Productions |  | 7 | 81 | 72 |
-| Lunar Lander Beyond |  | EUR-ES |  | Dreams Uncorporated | Meridiem |  | 6 | 64 | 74 |
+| Lunar Lander Beyond |  | EUR-ES |  | Dreams Uncorporated | Meridiem Games |  | 6 | 64 | 74 |
 
 ## M
 
@@ -451,7 +451,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Off |  | USA |  | Unproductive Fun Time | Fangamer |  | 10 | 83 | 79 |
 | Okami HD |  | JPN |  | Capcom | Capcom |  | 50 | 89 | 87 |
 | Okinawa Rush |  | EUR-ES |  | Storybird | PixelHeart | PixelHeart | 10 | 81 | 82 |
-| Old School Rally - Special Edition |  | EUR-ES |  | Frozen Lake Games | Astrolabe Games | Meridiem | 20 | 77 | 75 |
+| Old School Rally - Special Edition |  | EUR-ES |  | Frozen Lake Games | Astrolabe Games | Meridiem Games | 20 | 77 | 75 |
 | OmegaBot |  | EUR-ES |  | New Blood Interactive | Red Art Ganes | Red Art Ganes | 6 | 63 | 67 |
 | Once Upon A Katamari |  | EUR-ES |  | RENGAME | Bandai Namco | Bandai Namco | 20 | 79 | 81 |
 | **Operation Night Strikers** |  | EUR-ES | 2026-01-23 |  | Clear River Games | Game Outlet |  |  |  |

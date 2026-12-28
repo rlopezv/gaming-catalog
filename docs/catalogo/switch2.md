@@ -3,6 +3,8 @@
 
 15 productos físicos.
 
+[Ver catálogo digital](switch2-digital.md)
+
 Edición vacía = estándar. Horas = historia principal (HowLongToBeat).
 Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 
