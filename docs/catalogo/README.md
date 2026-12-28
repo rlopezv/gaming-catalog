@@ -6,8 +6,8 @@
 | PlayStation 4 | [142](ps4.md) | 0 | 140 |
 | PlayStation 5 | [129](ps5.md) | [3](ps5-digital.md) | 149 |
 | Nintendo Switch | [484](switch.md) | [31](switch-digital.md) | 593 |
-| Nintendo Switch 2 | [14](switch2.md) | 0 | 15 |
+| Nintendo Switch 2 | [15](switch2.md) | 0 | 16 |
 
-**[Lista de deseos](deseados.md)**: 112 juegos, 3 de ellos reservados o comprados pendientes de recibir.
+**[Lista de deseos](deseados.md)**: 111 juegos, 2 de ellos reservados o comprados pendientes de recibir.
 
 Las tablas se generan desde `data/` con cada push.

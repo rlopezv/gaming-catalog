@@ -1,13 +1,14 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
 # Nintendo Switch 2 · Físico
 
-14 productos físicos.
+15 productos físicos.
 
 Edición vacía = estándar. Horas = historia principal (HowLongToBeat).
 Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
+| ChromaGun 2: Dye Hard |  | EUR-ES | 2026-02-12 | Pixel Maniacs | PM Studios | Meridiem Games | 11.5 | N/D | 78 |
 | Donkey Kong Bananza |  | EUR-ES | 2025-07-17 | Nintendo EPD | Nintendo | Nintendo | 19 | 91 | 91 |
 | Hades II |  | EUR-ES | 2025-09-25 | Supergiant Games | Supergiant Games | Supergiant Games | 32 | 95 | 94 |
 | Hyrule Warriors: Age of Imprisonment |  | EUR-ES | 2025-11-06 | Koei Tecmo | Nintendo | Nintendo | 21.5 | 79 | 79 |

@@ -1,17 +1,16 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
 # Lista de deseos
 
-112 juegos. Ordenados por fecha de salida; sin fecha, al final.
+111 juegos. Ordenados por fecha de salida; sin fecha, al final.
 Edición vacía = estándar. «Ya tienes» avisa si ya hay en la colección algo con ese nombre.
 
-[Pendientes de recibir](#pendientes-de-recibir-3) · [PlayStation 4](#playstation-4-5) · [PlayStation 5](#playstation-5-33) · [Nintendo Switch](#nintendo-switch-62) · [Nintendo Switch 2](#nintendo-switch-2-9)
+[Pendientes de recibir](#pendientes-de-recibir-2) · [PlayStation 4](#playstation-4-5) · [PlayStation 5](#playstation-5-33) · [Nintendo Switch](#nintendo-switch-62) · [Nintendo Switch 2](#nintendo-switch-2-9)
 
-## Pendientes de recibir (3)
+## Pendientes de recibir (2)
 
 | Juego | Plataforma | Estado | Tienda | Salida | Edición | Región |
 |---|---|---|---|---|---|---|
 | The Smurftastic Collection | Nintendo Switch | Comprado | amazon.es | 2025-06-19 |  | EUR-ES |
-| ChromaGun 2: Dye Hard | Nintendo Switch 2 | Comprado | amazon.es | 2026-02-12 |  | EUR-ES |
 | Operation Highjump: The Fall of Berlin | Nintendo Switch | Reservado | amazon |  |  |  |
 
 ## PlayStation 4 (5)
