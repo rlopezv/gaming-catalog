@@ -13,8 +13,8 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Archaica: The Path of Light |  | EUR-ES | 2020-04-24 | Two Mammoths | Drageus Games | 9 |  |  |
 | ATOMIK: RunGunJumpGun |  |  |  |  |  |  |  |  |
 | Bastion |  |  |  |  |  |  |  |  |
-| Casttlevania Collection |  |  |  |  |  |  |  |  |
-| Contra Collection |  |  |  |  |  |  |  |  |
+| Castlevania Anniversary Collection |  |  |  |  |  |  |  |  |
+| Contra Anniversary Collection |  |  |  |  |  |  |  |  |
 | Dex |  |  |  | Dreadlocks Ltd. |  | 14 | 72 | 74 |
 | Downwell |  |  |  |  |  |  |  |  |
 | Flat Heroes |  |  |  |  |  |  |  |  |
@@ -29,7 +29,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Paper Trail |  |  |  |  |  |  |  |  |
 | Profesor Rubik's Brain Fitness |  |  |  |  |  |  |  |  |
 | Retro City Rampage DX |  |  |  |  |  |  |  |  |
-| Rive |  |  |  |  |  |  |  |  |
+| Rive | Ultimate Edition |  |  |  |  |  |  |  |
 | Shing |  |  |  |  |  |  |  |  |
 | Sir Lovelot |  |  |  | pixel.lu |  | 5 | 66 | 67 |
 | Steamworld Dig |  |  |  |  |  |  |  |  |
