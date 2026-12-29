@@ -1,10 +1,10 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
 # Lista de deseos
 
-111 juegos. Ordenados por fecha de salida; sin fecha, al final.
+112 juegos. Ordenados por fecha de salida; sin fecha, al final.
 Edición vacía = estándar. «Ya tienes» avisa si ya hay en la colección algo con ese nombre.
 
-[Pendientes de recibir](#pendientes-de-recibir-2) · [PlayStation 4](#playstation-4-5) · [PlayStation 5](#playstation-5-33) · [Nintendo Switch](#nintendo-switch-62) · [Nintendo Switch 2](#nintendo-switch-2-9)
+[Pendientes de recibir](#pendientes-de-recibir-2) · [PlayStation 4](#playstation-4-5) · [PlayStation 5](#playstation-5-33) · [Nintendo Switch](#nintendo-switch-62) · [Nintendo Switch 2](#nintendo-switch-2-10)
 
 ## Pendientes de recibir (2)
 
@@ -128,7 +128,7 @@ Edición vacía = estándar. «Ya tienes» avisa si ya hay en la colección algo
 | The Mummy Demastered | N/D | Descatalogado |  |  |  |
 | Timespinner | N/D | Descatalogado |  |  |  |
 
-## Nintendo Switch 2 (9)
+## Nintendo Switch 2 (10)
 
 | Juego | Salida | Disponibilidad | Edición | Región | Ya tienes |
 |---|---|---|---|---|---|
@@ -141,5 +141,6 @@ Edición vacía = estándar. «Ya tienes» avisa si ya hay en la colección algo
 | Metroid Ravenous | 2027-01-28 |  |  | EUR-ES |  |
 | Shin Chan: Me and the Professor on Summer Vacation & Shiro and the Coal Town Double Pack | 2027-03-04 |  |  | EUR-ES |  |
 | Aeterna Lucis |  | Solo digital |  |  |  |
+| Dispatch |  |  | Deluxe Edition | EUR-ES |  |
 
 [← Volver al catálogo](README.md)
