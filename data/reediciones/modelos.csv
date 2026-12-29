@@ -1,24 +1,26 @@
 model_id,family,model,manufacturer,model_number,release_year,resolution,media,builtin_games_count
-reediciones-model-nintendo-classic-mini-nes-856440d6e222,Nintendo Classic Mini,Nintendo Classic Mini: NES,Nintendo,,,,,
-reediciones-model-nintendo-classic-mini-snes-dab2798ffa96,Nintendo Classic Mini,Nintendo Classic Mini: SNES,Nintendo,,,,,
-reediciones-model-super-nes-classic-edition-26ee25d247ce,Nintendo Classic Mini,Super NES Classic Edition,Nintendo,,,,,
-reediciones-model-nintendo-classic-mini-family-compute-ed5a166818d5,Nintendo Classic Mini,Nintendo Classic Mini: Family Computer,Nintendo,,,,,
-reediciones-model-playstation-classic-7c6d2f8f32a6,PlayStation Classic,PlayStation Classic,Sony,,,,,
-reediciones-model-mega-drive-mini-1586afbfcc1a,Mega Drive Mini,Mega Drive Mini,Sega,,,,,
-reediciones-model-mega-drive-mini-2-5d6b577d7c50,Mega Drive Mini,Mega Drive Mini 2,Sega,,,,,
-reediciones-model-game-gear-micro-negra-bf7b91a01993,Game Gear Micro,Game Gear Micro (negra),Sega,,,,,
-reediciones-model-game-gear-micro-azul-745d2c1ab93b,Game Gear Micro,Game Gear Micro (azul),Sega,,,,,
-reediciones-model-game-gear-micro-amarilla-dc45cc05892f,Game Gear Micro,Game Gear Micro (amarilla),Sega,,,,,
-reediciones-model-game-gear-micro-roja-6857545b9062,Game Gear Micro,Game Gear Micro (roja),Sega,,,,,
-reediciones-model-astro-city-mini-f78cec71e2ec,Astro City Mini,Astro City Mini,Sega,,,,,
-reediciones-model-astro-city-mini-v-b37bed37de00,Astro City Mini,Astro City Mini V,Sega,,,,,
-reediciones-model-neo-geo-mini-1b55105c70e5,Neo Geo Mini,Neo Geo Mini,SNK,,,,,
-reediciones-model-mvs-mini-4372c7d5c478,Neo Geo Mini,MVS Mini,SNK,,,,,
-reediciones-model-pc-engine-mini-7f25e21b844b,PC Engine Mini,PC Engine Mini,Konami,,,,,
-reediciones-model-pc-engine-core-grafx-mini-e743e2c2f027,PC Engine Mini,PC Engine Core Grafx Mini,Konami,,,,,
-reediciones-model-egret-ii-mini-6d8d4d7eac74,Egret II Mini,Egret II Mini,Taito,,,,,
-reediciones-model-thec64-mini-bc461238614c,Retro Games,THEC64 Mini,Retro Games,,,,,
-reediciones-model-a500-mini-365dde768e16,Retro Games,A500 Mini,Retro Games,,,,,
-reediciones-model-the-spectrum-1ac47cdb2ac1,Retro Games,The Spectrum,Retro Games,,,,,
-reediciones-model-atari-flashback-12-gold-81f27fadff5e,Atari,Atari Flashback 12 Gold,AtGames,,,,,
-reediciones-model-atari-retro-handheld-d3727c571e82,Atari,Atari Retro Handheld,Blaze,,,,,
+reediciones-model-nintendo-classic-mini-nes-856440d6e222,Nintendo Classic Mini,Nintendo Classic Mini: NES,Nintendo,,2016,HDMI 720p,Integrado,30
+reediciones-model-nintendo-classic-mini-snes-dab2798ffa96,Nintendo Classic Mini,Nintendo Classic Mini: SNES,Nintendo,,2017,HDMI 720p,Integrado,21
+reediciones-model-super-nes-classic-edition-26ee25d247ce,Nintendo Classic Mini,Super NES Classic Edition,Nintendo,,2017,HDMI 720p,Integrado,21
+reediciones-model-nintendo-classic-mini-family-compute-ed5a166818d5,Nintendo Classic Mini,Nintendo Classic Mini: Family Computer,Nintendo,CLV-101,2016,HDMI 720p,Integrado,30
+reediciones-model-playstation-classic-7c6d2f8f32a6,PlayStation Classic,PlayStation Classic,Sony,,2018,HDMI 720p / 480p,Integrado,20
+reediciones-model-mega-drive-mini-1586afbfcc1a,Mega Drive Mini,Mega Drive Mini,Sega,,2019,,Integrado,42
+reediciones-model-mega-drive-mini-2-5d6b577d7c50,Mega Drive Mini,Mega Drive Mini 2,Sega,MK-16310-50,2022,,Integrado,60
+reediciones-model-game-gear-micro-negra-bf7b91a01993,Game Gear Micro,Game Gear Micro (negra),Sega,,2020,"LCD 1,15""",Integrado,4
+reediciones-model-game-gear-micro-azul-745d2c1ab93b,Game Gear Micro,Game Gear Micro (azul),Sega,,2020,"LCD 1,15""",Integrado,4
+reediciones-model-game-gear-micro-amarilla-dc45cc05892f,Game Gear Micro,Game Gear Micro (amarilla),Sega,,2020,"LCD 1,15""",Integrado,4
+reediciones-model-game-gear-micro-roja-6857545b9062,Game Gear Micro,Game Gear Micro (roja),Sega,,2020,"LCD 1,15""",Integrado,4
+reediciones-model-astro-city-mini-f78cec71e2ec,Astro City Mini,Astro City Mini,Sega Toys,,2020,"LCD 4"" 800×480; HDMI 720p",Integrado,37
+reediciones-model-astro-city-mini-v-b37bed37de00,Astro City Mini,Astro City Mini V,Sega Toys,,2022,"LCD 4,6"" 3:4",Integrado,22
+reediciones-model-neo-geo-mini-1b55105c70e5,Neo Geo Mini,Neo Geo Mini International,SNK,FM1I1X1800,2018,"LCD 3,5""; mini HDMI 720p",Integrado,40
+reediciones-model-mvs-mini-4372c7d5c478,Neo Geo Mini,MVS Mini,Unico,,2024,"LCD 3,5"" 4:3; mini HDMI",Integrado,45
+reediciones-model-pc-engine-mini-7f25e21b844b,PC Engine Mini,PC Engine Mini,Konami,,2020,,Integrado,58
+reediciones-model-pc-engine-core-grafx-mini-e743e2c2f027,PC Engine Mini,PC Engine Core Grafx Mini,Konami,,2020,,Integrado,57
+reediciones-model-egret-ii-mini-6d8d4d7eac74,Egret II Mini,Egret II Mini,Taito,,2022,"LCD 5"" 4:3 giratoria; HDMI",Integrado; SD,40
+reediciones-model-thec64-mini-bc461238614c,Retro Games,THEC64 Mini,Retro Games,,2018,HDMI 720p (50/60 Hz),Integrado; USB,64
+reediciones-model-a500-mini-365dde768e16,Retro Games,A500 Mini,Retro Games,,2022,HDMI 720p (50/60 Hz),Integrado; USB,25
+reediciones-model-the-spectrum-1ac47cdb2ac1,Retro Games,The Spectrum,Retro Games,,2024,HDMI 720p (50/60 Hz),Integrado; USB,48
+reediciones-model-atari-flashback-12-gold-81f27fadff5e,Atari,Atari Flashback 12 Gold,AtGames,AR3080B,2023,,Integrado,130
+reediciones-model-atari-retro-handheld-d3727c571e82,Atari,Atari Retro Handheld,Blaze,,,,Integrado,60
+reediciones-model-game-watch-super-mario-bros-1c87984468fa,Game & Watch,Game & Watch: Super Mario Bros.,Nintendo,,2020,"LCD 2,36"" 320×240",Integrado,3
+reediciones-model-game-watch-the-legend-of-zelda-93f32009d143,Game & Watch,Game & Watch: The Legend of Zelda,Nintendo,,2021,"LCD 2,36"" 320×240",Integrado,4

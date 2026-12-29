@@ -19,4 +19,4 @@ Las tablas se generan desde `data/` con cada push.
 | [Consolas retro](retro.md) | 27 | 0 | 0 |
 | [Evercade y Hyper Mega Tech](evercade.md) | 14 | 90 | 0 |
 | [My Arcade](myarcade.md) | 39 | 0 | 0 |
-| [Reediciones](reediciones.md) | 23 | 0 | 0 |
+| [Reediciones](reediciones.md) | 25 | 0 | 0 |
