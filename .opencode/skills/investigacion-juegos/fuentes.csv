@@ -16,13 +16,13 @@ distributor,USA,1,Mayorista o web del publisher en EE. UU.,0,0,Lost in Cult no n
 release_date,todas,1,Anuncio oficial del publisher o desarrollador,0,0,Suele dar ventanas («Q4») más que días.,
 release_date,todas,2,Tienda oficial de la plataforma (eShop; PlayStation Store),0,0,Es la fecha digital: no vale para el físico.,
 release_date,todas,4,IGDB,0,0,,
-release_date,todas,3,VGCollect (ficha de la edición regional),0,0,Una ficha por edición y región; editada por usuarios.,"vgcollect.com/search/<juego> → item/<id> de la plataforma y región ([EU], [NA]…): «Publisher(s)», «Release Date», «Barcode», «Item Number». Se lee con curl."
+release_date,todas,3,VGCollect (ficha de la edición regional),0,5,"A veces guarda la fecha anunciada antes de un retraso (Returnal, Skull and Bones, Jedi: Survivor, Wo Long, Midnight Suns) o solo el año: contrastar.","Búsqueda: POST vgcollect.com/search/process con search-query=<juego> (redirige a /search/<juego>); en el HTML, item-platform («PS5 [EU]», «[NA]», «[JP]») e item-name con href item/<id>. Ficha item/<id>: «Publisher(s)», «Developer(s)», «Release Date», «Barcode», «Item Number». [EU] es toda Europa, no un país."
 release_date,todas,5,Infinite Backlog,0,0,Propuesta por el usuario; comunidad de colecciones.,"Web JS (SPA): no se lee con curl ni web-fetch. Tiene un servidor MCP propio (pendiente de valorar). De momento, pedir el dato al usuario."
 publisher,EUR-ES,1,Ficha de tienda de la región,0,0,,
 publisher,EUR-ES,2,PEGI,0,0,,
 publisher,todas,1,Web del publisher,0,0,,
 publisher,todas,3,MobyGames Releases,0,0,,
-publisher,todas,2,VGCollect (ficha de la edición regional),1,0,Una ficha por edición y región; editada por usuarios. Acertó la editora física de Jusant.,"vgcollect.com/search/<juego> → item/<id> de la plataforma y región ([EU], [NA]…): «Publisher(s)», «Release Date», «Barcode», «Item Number». Se lee con curl."
+publisher,todas,2,VGCollect (ficha de la edición regional),1,0,Una ficha por edición y región; editada por usuarios. Acertó la editora física de Jusant.,"Búsqueda: POST vgcollect.com/search/process con search-query=<juego> (redirige a /search/<juego>); en el HTML, item-platform («PS5 [EU]», «[NA]», «[JP]») e item-name con href item/<id>. Ficha item/<id>: «Publisher(s)», «Developer(s)», «Release Date», «Barcode», «Item Number». [EU] es toda Europa, no un país."
 publisher,todas,4,Infinite Backlog,0,0,Propuesta por el usuario; comunidad de colecciones.,"Web JS (SPA): no se lee con curl ni web-fetch. Tiene un servidor MCP propio (pendiente de valorar). De momento, pedir el dato al usuario."
 distributor,EUR-ES,2,Web del distribuidor,0,0,,
 distributor,EUR-ES,3,Noticias de lanzamiento físico en España,0,0,,
@@ -31,11 +31,11 @@ developer,todas,1,MobyGames,0,0,,
 developer,todas,2,IGDB,0,0,,
 developer,todas,3,Wikipedia,0,0,Solo para contrastar.,
 main_story_hours,todas,1,HowLongToBeat (Main Story),0,0,No se puede leer desde aquí: pedir al usuario la URL o las horas.,No se lee desde aquí: pedir al usuario la URL howlongtobeat.com/game/<id> o las horas.
-metacritic,todas,1,Metacritic (nota de la plataforma),0,0,Se lee bien; «tbd» = N/D.,metacritic.com/game/<slug>/critic-reviews/?platform=<playstation-5|nintendo-switch|nintendo-switch-2>; sin nota de plataforma («tbd») = N/D.
+metacritic,todas,1,Metacritic (nota de la plataforma),0,0,Se lee bien; «tbd» = N/D.,"metacritic.com/game/<slug>/ y leer el JSON __NUXT_DATA__: cada plataforma («PlayStation 5», «Nintendo Switch 2»…) va seguida de un objeto con índices score y reviewCount. La meta description da la nota de la plataforma principal, no la pedida. Sin nota de la plataforma = N/D (no usar la del original de otra consola)."
 opencritic,todas,1,OpenCritic (Top Critic Average),0,0,Búsqueda solo con JS y a veces no responde: pedir al usuario la URL.,opencritic.com/game/<id>/<slug>; la búsqueda es JS y a veces no responde: pedir la URL al usuario.
 edition,EUR-ES,1,Ficha de tienda de la región,0,0,,
 barcode,todas,1,La copia del usuario,0,0,,
-barcode,todas,2,VGCollect (ficha de la edición regional),0,0,Una ficha por edición y región; editada por usuarios.,"vgcollect.com/search/<juego> → item/<id> de la plataforma y región ([EU], [NA]…): «Publisher(s)», «Release Date», «Barcode», «Item Number». Se lee con curl."
+barcode,todas,2,VGCollect (ficha de la edición regional),0,0,Una ficha por edición y región; editada por usuarios.,"Búsqueda: POST vgcollect.com/search/process con search-query=<juego> (redirige a /search/<juego>); en el HTML, item-platform («PS5 [EU]», «[NA]», «[JP]») e item-name con href item/<id>. Ficha item/<id>: «Publisher(s)», «Developer(s)», «Release Date», «Barcode», «Item Number». [EU] es toda Europa, no un país."
 carrier,todas,1,La copia del usuario,0,0,,
 cover_language,todas,1,La copia del usuario,0,0,,
 release_date,EUR-ES,7,spawn.es,0,0,Comparador de precios: no muestra fecha ni distribuidor.,No usar.

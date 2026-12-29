@@ -36,6 +36,16 @@ Utilidades sin dependencias (solo Python 3 estándar).
   python3 tools/receive_wish.py wish-ps5-5494ba8fc25b --date 2026-12-28 --apply
   ```
 
+- **`pending.py`** — lista, por producto poseído de una plataforma, los campos
+  de producto, juego y ficha de plataforma vacíos (sin investigar) o en `N/D`
+  (investigado, no encontrado), para completarlos a mano. `--copy` añade EAN,
+  soporte e idioma de la caja.
+
+  ```sh
+  python3 tools/pending.py PS5
+  python3 tools/pending.py SWITCH --copy
+  ```
+
 - **`import_wishlist.py`** — importa la hoja «Deseos» de `.data/gamelist.ods`
   a `data/wishlist.csv`. Con tienda, `Purchased` si ya ha salido y `Reserved`
   si no; 31/12/AAAA se
