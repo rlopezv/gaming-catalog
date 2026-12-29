@@ -36,7 +36,12 @@ se queda en la wishlist.
    Si el usuario no da la fecha de lanzamiento, búscala (skill
    `investigacion-juegos`): sirve para saber cuándo comprarlo. Vale la fecha de
    la edición física en la región del deseo (la de su distribuidor o tiendas de
-   esa región), no la digital ni la de otra región. Una fecha sin día concreto
+   esa región), no la digital ni la de otra región. Compruébala en la ficha de
+   al menos dos tiendas de esa región (en España: GAME, Amazon, El Corte
+   Inglés, xtralife) y no solo en noticias: los anuncios se retrasan y una
+   noticia antigua puede estar desfasada. Si las fuentes no coinciden, enseña
+   cada fecha con su fuente y su fecha de consulta y pregunta al usuario
+   antes de escribirla. Una fecha sin día concreto
    («en 2026») va vacía con «Previsto 2026» en `notes`; si no hay edición
    física, `DigitalOnly` con «Digital AAAA-MM-DD». Si no se encuentra, `N/D`.
    El resto de campos, solo si el usuario los da.
