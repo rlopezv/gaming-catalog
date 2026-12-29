@@ -1,5 +1,5 @@
 campo,ambito,rango,fuente,aciertos,fallos,nota
-release_date,EUR-ES,1,GAME.es (ficha del producto),0,0,Se lee con una petición normal; muestra «Lanzamiento».
+release_date,EUR-ES,1,GAME.es (ficha del producto),1,0,Se lee con una petición normal; muestra «Lanzamiento».
 release_date,EUR-ES,2,Amazon.es (ficha del producto),0,0,Bloquea la lectura automática (503): pedir al usuario la fecha de la ficha.
 release_date,EUR-ES,3,El Corte Inglés (ficha del producto),0,0,La ficha no devuelve la fecha a una petición normal.
 release_date,EUR-ES,4,xtralife (ficha del producto),0,0,
