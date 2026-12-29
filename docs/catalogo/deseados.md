@@ -1,10 +1,10 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
 # Lista de deseos
 
-112 juegos. Ordenados por fecha de salida; sin fecha, al final.
+113 juegos. Ordenados por fecha de salida; sin fecha, al final.
 Edición vacía = estándar. «Ya tienes» avisa si ya hay en la colección algo con ese nombre.
 
-[Pendientes de recibir](#pendientes-de-recibir-2) · [PlayStation 4](#playstation-4-5) · [PlayStation 5](#playstation-5-33) · [Nintendo Switch](#nintendo-switch-62) · [Nintendo Switch 2](#nintendo-switch-2-10)
+[Pendientes de recibir](#pendientes-de-recibir-2) · [PlayStation 4](#playstation-4-5) · [PlayStation 5](#playstation-5-33) · [Nintendo Switch](#nintendo-switch-63) · [Nintendo Switch 2](#nintendo-switch-2-10)
 
 ## Pendientes de recibir (2)
 
@@ -61,7 +61,7 @@ Edición vacía = estándar. «Ya tienes» avisa si ya hay en la colección algo
 | Vampire Survivors |  | Solo digital |  |  |  |
 | Lumines Arise | N/D |  |  |  |  |
 
-## Nintendo Switch (62)
+## Nintendo Switch (63)
 
 | Juego | Salida | Disponibilidad | Edición | Región | Ya tienes |
 |---|---|---|---|---|---|
@@ -106,7 +106,9 @@ Edición vacía = estándar. «Ya tienes» avisa si ya hay en la colección algo
 | Goodboy Galaxy | 2026-10-30 |  |  |  |  |
 | Demonschool | 2026-11-06 |  |  |  |  |
 | The Eternal Life of Goldman | 2026-12-03 |  |  |  |  |
+| Paper Trail | 2026-12-09 |  |  | USA | Paper Trail (digital) |
 | Cotton Reboot! High Tension! | 2026-12-10 |  |  | EUR-ES |  |
+| Arco | 2026-12-11 |  |  | USA |  |
 | Farlands | 2026-12-11 |  |  |  |  |
 | Until Then | 2026-12-11 |  |  | EUR-ES |  |
 | River City Girls: Perfect Attendance Collection | 2027-01-21 |  |  | EUR-ES |  |
@@ -115,7 +117,6 @@ Edición vacía = estándar. «Ya tienes» avisa si ya hay en la colección algo
 | BloodRayne: Definitive Collection | 2027-02-25 |  |  | EUR-ES |  |
 | Lorelei and the Laser Eyes |  | Solo digital |  |  |  |
 | Lucky Luke: The Lonesome Cowboy Collection |  | Solo digital |  | EUR-ES |  |
-| Paper Trail |  |  |  |  | Paper Trail (digital) |
 | Saviorless |  | Solo digital |  |  |  |
 | Tales of Kenzera: ZAU |  | Solo digital |  |  |  |
 | 9 Years of Shadows | N/D |  |  | EUR-ES |  |

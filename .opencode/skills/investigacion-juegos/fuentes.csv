@@ -5,6 +5,13 @@ release_date,EUR-ES,3,El Corte Inglés (ficha del producto),0,0,La ficha no devu
 release_date,EUR-ES,4,xtralife (ficha del producto),0,0,
 release_date,EUR-ES,5,Web del distribuidor en España (Meridiem; Tesura; PLAION…),0,0,
 release_date,EUR-ES,6,Noticias (TwoHitGames; Nintenduo…),0,1,Se quedan desfasadas si el juego se retrasa: solo para localizar.
+release_date,USA,1,Tiendas norteamericanas Shopify (VideoGamesPlus; Shopverse; Crudelane),0,0,Se leen con una petición normal o añadiendo .json a la URL (vendor y UPC); la fecha va en la descripción y puede desaparecer tras el lanzamiento.
+release_date,USA,2,Amazon.com (ficha del producto),0,0,Confirma UPC y marca; suele bloquear la lectura automática.
+release_date,USA,3,Bitjump Games (ficha del producto),0,0,Indica región NA y ESRB; no siempre da fecha.
+release_date,USA,4,Fichas de mayoristas (Vast; PNP Games),0,1,Fechas de reserva antiguas: no se actualizan con los retrasos.
+release_date,USA,5,Noticias (Nintendo Life; Noisy Pixel…),0,0,Solo para localizar.
+publisher,USA,1,Campo vendor de la tienda norteamericana,0,0,
+distributor,USA,1,Mayorista o web del publisher en EE. UU.,0,0,Lost in Cult no nombra distribuidor; Vast Inc aparece como mayorista.
 release_date,todas,1,Anuncio oficial del publisher o desarrollador,0,0,Suele dar ventanas («Q4») más que días.
 release_date,todas,2,Tienda oficial de la plataforma (eShop; PlayStation Store),0,0,Es la fecha digital: no vale para el físico.
 release_date,todas,3,IGDB,0,0,
