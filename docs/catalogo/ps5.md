@@ -23,7 +23,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | ANNO 117: Pax Romana |  | EUR-ES | 2025-11-13 | Ubisoft Mainz | Ubisoft | N/D | 13.5 | 83 | 83 |
 | Anno 1800 |  | EUR-ES | 2023-03-16 | Ubisoft Blue Byte | Ubisoft |  | 15.5 | 83 | 82 |
 | Antro |  | EUR-ES | 2025-06-27 | Gatera Studio | Selecta Play | Selecta Play | 2 | 60 |  |
-| Aphelion | Pioneer Edition | EUR-ES | 2026-07-16 | DONT NOD | DONT NOD |  | 7.5 | 65 | 67 |
+| Aphelion | Pioneer Edition | EUR-ES | 2026-07-16 | DONT NOD | Maximum Entertainment | Meridiem Games | 7.5 | 65 | 67 |
 | Armored Core Vi Fires Of Rubicon | Launch Edition | EUR-ES | 2023-08-25 | FromSoftware | Bandai Namco Entertainment Europe | Bandai Namco Entertainment | 29 | 86 | 85 |
 | Assassin's Creed Mirage |  | EUR-ES | 2023-10-05 | Ubisoft Bordeaux | Ubisoft | Ubisoft | 16 | 76 | 76 |
 | Assassin's Creed Shadows |  | EUR-ES | 2025-03-20 | Ubisoft Quebec | Ubisoft | Ubisoft | 36.5 | 81 | 81 |
@@ -49,7 +49,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Civilization VII |  | EUR-ES | 2025-02-11 | Firaxis Games | 2K |  | 19 | 78 | 79 |
 | Clair Obscur: Expedition 33 |  | EUR-ES | 2025-04-24 | Sandfall Interactive | Kepler Interactive | Kepler Interactive | 29.5 | 92 | 92 |
 | Cyberpunk 2077: Ultimate Edition | Ultimate Edition | EUR-ES | 2023-12-05 | CD Projekt Red | CD Projekt Red |  | 40.5 | 75 | 76 |
-| CYGNI: All Guns Blazing |  | EUR-ES | 2024-08-06 | KeelWorks | Konami |  | 2.5 | 74 | 74 |
+| CYGNI: All Guns Blazing |  | EUR-ES | 2024-08-06 | KeelWorks | Konami | Flashpoint | 2.5 | 74 | 74 |
 
 ## D
 
@@ -121,13 +121,13 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
-| Jusant |  | EUR-ES |  | Don't Nod | Don't Nod |  | 6 | 85 | 84 |
+| Jusant |  | EUR-ES | 2024-10-31 | Don't Nod | Pix'n Love Games | Meridiem Games | 6 | 85 | 84 |
 
 ## K
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
-| Kong: Survivor Instinct | Titans Edition | EUR-ES |  | Meridiem Games | 7Levels |  | 8 | 57 | 63 |
+| Kong: Survivor Instinct | Titans Edition | EUR-ES | 2025-09-09 | Meridiem Games | Meridiem Games | Meridiem Games | 8 | 57 | 63 |
 
 ## L
 
@@ -191,11 +191,11 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
-| Ratchet & Clank: Una Dimensión Aparte |  | EUR-ES |  | Insomniac Games | Sony Interactive Entertainment |  | 15 | 88 | 88 |
+| Ratchet & Clank: Una Dimensión Aparte |  | EUR-ES |  | Insomniac Games | Sony Interactive Entertainment | Sony Interactive Entertainment | 15 | 88 | 88 |
 | Recompile | Limited Edition | EUR-ES |  | Phigames | Mindscape |  | 7 | 56 | 54 |
 | Resonance: A Plague Tale Legacy | Regular | EUR-ES | 2026-08-27 | Asobo Studio | Focus Entertainment | Focus Entertainment | 11.5 | 80 | 81 |
 | Returnal |  | EUR-ES |  | Housemarque | Sony Interactive Entertainment |  | 31 | 86 | 86 |
-| Rise of the Ronin |  | EUR-ES |  | Team Ninja | Sony Interactive Entertainment |  | 53 | 76 | 77 |
+| Rise of the Ronin |  | EUR-ES |  | Team Ninja | Sony Interactive Entertainment | Sony Interactive Entertainment | 53 | 76 | 77 |
 | Robocop |  | EUR-FR |  | Teyon | Nacon |  | 16 | 72 | 73 |
 | RoboCop: Rogue City - Unfinished Business |  | EUR-ES | 2025-05-17 | Teyon | Nacon |  | 35 | 74 | 76 |
 
@@ -212,7 +212,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Star Wars Jedi: Survivor |  | EUR-ES |  | Respawn Entertainment | Electronic Arts |  | 34 | 85 | 84 |
 | Star Wars Outlaws |  | EUR-ES |  | Massive Entertainment | Ubisoft |  | 35 | 75 | 75 |
 | Starfield |  | EUR-ES |  | Bethesda | Bethesda |  | 80 | 80 | 85 |
-| Steelrising |  | EUR-ES |  | Spiders | Nacon |  | 22 | 72 | 71 |
+| Steelrising |  | EUR-ES |  | Spiders | Nacon | Nacon | 22 | 72 | 71 |
 | Stellar Blade |  | EUR-ES | 2024-04-26 | Shift Up | Sony Interactive Entertainment |  | 38 | 81 | 81 |
 | Stray |  | EUR-ES |  | BlueTwelve Studio | Anapurna Interactive |  | 7 | 80 | 84 |
 | Street Fighter 6 | Lenticular | EUR-ES |  | Capcom | Capcom |  | 33 | 87 | 91 |
@@ -229,7 +229,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | The Elder Scrolls IV: Oblivion Remastered |  | EUR-ES | 2025-10-13 | Bethesda | Bethesda |  | 80 | 82 | 82 |
 | The Invincible |  | EUR-ES |  | Starward Industries | 11 Bit Studios |  | 8 | 71 | 73 |
 | The Last Of Us Parte I |  | EUR-ES | 2022-09-02 | Naughty Dog | Sony Interactive Entertainment |  | 15 | 89 | 89 |
-| The Last of Us: Parte II Remastered |  | EUR-ES | 2024-01-19 | Naughty Dog | Sony Interactive Entertainment |  | 24 | 90 | 90 |
+| The Last of Us: Parte II Remastered |  | EUR-ES | 2024-01-19 | Naughty Dog | Sony Interactive Entertainment | Sony Interactive Entertainment | 24 | 90 | 90 |
 | The Precinct |  | EUR-ES | 2025-05-13 | Fallen Tree Games | Kwalee<br>Microids |  | 13 | 66 | 70 |
 | The Talos Principle 2 |  | EUR-ES |  | Croteam | Devolver Digital |  | 31 | 90 | 89 |
 | The Thaumaturge |  | EUR-ES |  | Fool's Theory | 11 Bit Studios |  | 26 | 82 | 76 |
@@ -246,7 +246,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
-| Ultros | Deluxe Edition | EUR-ES |  | Hadoque | Kepler Interactive |  | 20 | 79 | 79 |
+| Ultros | Deluxe Edition | EUR-ES | 2025-09-30 | Hadoque | Maximum Entertainment | Meridiem Games | 20 | 79 | 79 |
 | Unbound: Worlds Apart |  | EUR-UK |  | Alien Pixel Studios | Digerati |  | 8 | 78 | 77 |
 | **Uncharted: Legacy of Thieves Collection** |  | EUR-ES |  |  | Sony Interactive Entertainment |  |  |  |  |
 | ↳ Uncharted 4: A Thief's End |  |  |  | Naughty Dog |  |  |  |  |  |

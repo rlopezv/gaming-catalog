@@ -3,7 +3,7 @@ release_date,EUR-ES,1,GAME.es (ficha del producto),1,0,Solo muestra «Lanzamient
 release_date,EUR-ES,2,Amazon.es (ficha del producto),0,0,Bloquea la lectura automática (503): pedir al usuario la fecha de la ficha.,No se lee (503). Pedir al usuario la fecha de la ficha.
 release_date,EUR-ES,3,El Corte Inglés (ficha del producto),0,0,La ficha no devuelve la fecha a una petición normal.,La ficha no trae la fecha en el HTML.
 release_date,EUR-ES,4,xtralife (ficha del producto),0,0,,
-release_date,EUR-ES,5,Web del distribuidor en España (Meridiem; Tesura; PLAION…),0,0,,"Meridiem: meridiem-games.com/game/<slug>, texto «Publicado por: X» y «Fecha de lanzamiento: DD/MM/AAAA»."
+release_date,EUR-ES,5,Web del distribuidor en España (Meridiem; Tesura; PLAION…),0,0,"Meridiem: el listado JSON está incompleto (no trae Jusant); si no aparece, probar la ficha directa.","Meridiem: catálogo JSON en meridiem-games.com/services/get_games.php (name, platforms, release_date_formatted); ficha meridiem-games.com/game/<slug> con «Publicado por: X» y «Fecha de lanzamiento: DD/MM/AAAA». Si el juego está en su web, lo distribuye Meridiem."
 release_date,EUR-ES,6,Noticias (TwoHitGames; Nintenduo…),0,1,Se quedan desfasadas si el juego se retrasa: solo para localizar.,
 release_date,USA,1,Tiendas norteamericanas Shopify (VideoGamesPlus; Shopverse; Crudelane),0,0,Se leen con una petición normal o añadiendo .json a la URL (vendor y UPC); la fecha va en la descripción y puede desaparecer tras el lanzamiento.,URL de la ficha + .json: vendor (editora) y barcode (UPC); la fecha va en body_html («RELEASE DATE: …») o en el fragmento del buscador.
 release_date,USA,2,Amazon.com (ficha del producto),0,0,Confirma UPC y marca; suele bloquear la lectura automática.,No se lee; el fragmento del buscador da UPC y marca.
@@ -11,7 +11,7 @@ release_date,USA,3,Bitjump Games (ficha del producto),0,0,Indica región NA y ES
 release_date,USA,4,Fichas de mayoristas (Vast; PNP Games),0,1,Fechas de reserva antiguas: no se actualizan con los retrasos.,
 release_date,USA,5,Noticias (Nintendo Life; Noisy Pixel…),0,0,Solo para localizar.,
 publisher,USA,1,Campo vendor de la tienda norteamericana,0,0,,
-distributor,EUR-ES,1,GAME.es (bloque legal Fabricante/Proveedor),0,0,El «Proveedor» que no es GAME Stores Iberia es la empresa que lo suministra en España. Solo aparece en algunas fichas.,Misma ficha que la fecha; texto «<EMPRESA> Proveedor <dirección>».
+distributor,EUR-ES,1,GAME.es (bloque legal Fabricante/Proveedor),0,0,"El «Proveedor» que no es GAME Stores Iberia suministra el juego en España. Solo en algunas fichas. Puede ser un importador: en Dispatch da Flashpoint Germany y la noticia dice Meridiem; fiable cuando coincide con la editora (Sony, Nacon).",Misma ficha que la fecha; texto «<EMPRESA> Proveedor <dirección>».
 distributor,USA,1,Mayorista o web del publisher en EE. UU.,0,0,Lost in Cult no nombra distribuidor; Vast Inc aparece como mayorista.,
 release_date,todas,1,Anuncio oficial del publisher o desarrollador,0,0,Suele dar ventanas («Q4») más que días.,
 release_date,todas,2,Tienda oficial de la plataforma (eShop; PlayStation Store),0,0,Es la fecha digital: no vale para el físico.,
