@@ -18,7 +18,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | A little golf |  | RF |  | Okidokico | Limited Run Games | Limited Run Games | 10 | 80 | 78 |
 | A Little to the Left |  | EUR-ES |  | Max Inferno | Secret Mode |  | 3 | 76 | 77 |
 | A Space For The Unbound |  | EUR-ES |  | Serenity Forge | Chorus Worldwide Games | Tesura Games | 10 | 85 | 85 |
-| Aaero | Complete Edition | RF |  | FreeStyle Games | Strictly Limited |  | 3 | 80 | 84 |
+| Aaero | Complete Edition | RF |  | FreeStyle Games | Strictly Limited Games |  | 3 | 80 | 84 |
 | Abathor | Collector's Edition | EUR-ES |  | Pow Pixel Games | Jandusoft | Tesura Games | 8 | 78 | 78 |
 | Absolum |  | EUR-ES |  | Dotemu<br>Guard Crush Games<br>Supamonks | Dotemu |  | 30 | 90 | 86 |
 | **Ace Attorney Investigations Collection** |  | USA |  |  | Capcom |  |  |  |  |
@@ -36,7 +36,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | ↳ Alwa'S Legacy |  |  |  | Elden Pixels |  |  | 14 | 80 | 78 |
 | American Arcadia |  | EUR-ES | 2026-10-09 | Out of the Blue Games | Raw Fury | Tesura Games |  |  |  |
 | Animal Crossing: New Horizons |  | EUR-ES |  | Nintendo | Nintendo | Nintendo | 100 | 90 | 90 |
-| Animal Well |  | RF |  | Shared Memory | Limited Run |  | 7 | 90 | 89 |
+| Animal Well |  | RF |  | Shared Memory | Limited Run Games |  | 7 | 90 | 89 |
 | Another Code: Recollection |  | EUR-ES |  | Arc System Works | Nintendo | Nintendo | 17 | 73 | 74 |
 | Antonblast |  | EUR-ES |  | Summitsphere | Fangamer |  | 20 | 87 | 84 |
 | **Apollo Justice: Ace Attorney Trilogy** |  | USA |  |  | Capcom |  |  |  |  |
@@ -44,14 +44,14 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | ↳ Phoenix Wright: Ace Attorney - Dual Destinies |  |  |  | Capcom |  |  |  |  |  |
 | ↳ Phoenix Wright: Ace Attorney - Spirit of Justice |  |  |  | Capcom |  |  |  |  |  |
 | Arcade Paradise |  | EUR-ES |  | Nosebleed Interactive | Wired Productions |  | 26 | 82 | 76 |
-| Arise: A Simple Story |  | EUR-ES |  | Untold Tales | Red Art Ganes | Selecta Play | 6 | 81 |  |
+| Arise: A Simple Story |  | EUR-ES |  | Untold Tales | Red Art Games | Selecta Play | 6 | 81 |  |
 | Arkanoid Eternal Battle | Limited Edition | EUR-ES |  | Pastagames | Microids | Meridiem Games | 5 | 72 | 70 |
 | Arms |  | EUR-ES |  | Nintendo | Nintendo | Nintendo | 20 | 77 | 78 |
 | Art of rally | Deluxe Edition | EUR-ES |  | Funselektor Labs | Meridiem Games | Meridiem Games | 71 | 74 | 81 |
 | Assault Suit Leynos 2 |  | JPN |  | City Connection | City Connection |  | 3 | 81 | 80 |
 | Assault Suit Leynos 2 Saturn Tribute |  | EUR-ES |  | City Connection | Clear River Games |  | 3 | 81 | 80 |
 | Assault Suits Valken |  | JPN |  | M2 | Rainmaker Productions |  | 3 | 76 | 76 |
-| Astalon: Tears Of The Earth | #138 | RF |  | LABS works | Limited Run | Limited Run Games | 12 | 82 | 84 |
+| Astalon: Tears Of The Earth | #138 | RF |  | LABS works | Limited Run Games | Limited Run Games | 12 | 82 | 84 |
 | **Asterix Maxi Collection** |  | EUR-ES |  |  | Microids | Meridiem Games |  |  |  |
 | ↳ Asterix & Obelix – Slap Them All! |  |  |  | Nutz Studio |  |  |  |  |  |
 | ↳ Asterix & Obelix – Slap Them All! 2 |  |  |  | Nutz Studio |  |  |  |  |  |
@@ -65,7 +65,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Atari 50: The Anniversary Celebration | Steelbook Edition | EUR-ES |  | Atari | Atari |  |  |  |  |
 | Atari 50 The Anniversary Celebration | Steelbook Expandida | EUR-ES |  | Atari | Atari |  | 9 | 89 | 86 |
 | Axiom Verge | Multiverse Edition | EUR-FR |  | Thomas Happ Games | Badland |  | 11 | 87 | 85 |
-| Axiom Verge 2 | #123 | RF |  | Thomas Happ Games | Limited Run |  | 9 | 76 | 78 |
+| Axiom Verge 2 | #123 | RF |  | Thomas Happ Games | Limited Run Games |  | 9 | 76 | 78 |
 | **Azure Striker Gunvolt Trilogy Enhanced** |  | JPN |  |  | Inti Creates | Inti Creates |  |  |  |
 | ↳ Azure Striker Gunvolt |  |  |  | Inti Creates |  |  |  |  |  |
 | ↳ Azure Striker Gunvolt 2 |  |  |  | Inti Creates |  |  |  |  |  |
@@ -81,7 +81,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Baldo: the Guardian Owls |  | EUR-ES |  | NAPS | Pix'n Love Games |  | 41 | 59 | 57 |
 | Baldur’s Gate: Enhanced Edition |  | EUR-ES |  | Beamdog | Beamdog | Meridiem Games | 55 | 72 |  |
 | BALL x PIT |  | EUR-ES |  | Kenny Sun | Devolver Digital | Meridiem Games | 20 | 80 | 86 |
-| Baten Kaitos I & II HD Remaster |  | EUR-ES |  | Monolith Soft | Bandai Namco | Bandai Namco Entertainment | 120 | 77 | 75 |
+| Baten Kaitos I & II HD Remaster |  | EUR-ES |  | Monolith Soft | Bandai Namco Entertainment | Bandai Namco Entertainment | 120 | 77 | 75 |
 | Battle Axe |  | EUR-UK |  | Bitmat Bureau | Numskull Games |  | 12 | 72 | 69 |
 | Bayonetta |  | JPN |  | Platinum Games | Nintendo | Nintendo | 16 | 84 | 85 |
 | Bayonetta 2 + Bayonetta 1 |  | EUR-UK |  | Platinum Games | Nintendo | Nintendo | 13 | 92 | 91 |
@@ -99,7 +99,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | ↳ Blaster Master Zero 2 |  |  |  | Inti Creates |  |  |  |  |  |
 | ↳ Blaster Master Zero 3 |  |  |  | Inti Creates |  |  |  |  |  |
 | Blazing Chrome |  | RF |  | JoyMasher | The Arcade Crew | Pix'n Love Games | 5 | 79 | 80 |
-| Bloodstained: Curse Of The Moon 2 | #98 | RF |  | Inti Creates | Limited Run | Limited Run Games | 10 | 82 | 81 |
+| Bloodstained: Curse Of The Moon 2 | #98 | RF |  | Inti Creates | Limited Run Games | Limited Run Games | 10 | 82 | 81 |
 | Bloodstained : Ritual of the Night |  | EUR-ES |  | Artplay | 505 Games |  | 21 | 74 | 83 |
 | Blue Fire |  | EUR-ES |  | Robi Studios | Graffiti Games |  | 13 | 71 | 71 |
 | Bō: Path of the Teal Lotus |  | JPN |  | Squid Shock Studios | Marvellous |  | 14 | 74 | 80 |
@@ -117,7 +117,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Candleman |  | EUR-FR |  | Candleman Games | Candleman Games | Red Art Games | 7 | 75 | 77 |
 | Captain Toad: Treasure Tracker |  | EUR-ES |  | Nintendo | Nintendo | Nintendo | 12 | 82 | 82 |
 | Captain Tsubasa 2: World Fighters |  | EUR-ES | 2026-08-28 | Tamsoft Corporation | Bandai Namco Entertainment | Bandai Namco Entertainment |  |  |  |
-| Captain Tsubasa: Rise of New Champions |  | EUR-ES |  | Tamsoft | Bandai Namco | Bandai Namco Entertainment | 24 | 71 | 72 |
+| Captain Tsubasa: Rise of New Champions |  | EUR-ES |  | Tamsoft | Bandai Namco Entertainment | Bandai Namco Entertainment | 24 | 71 | 72 |
 | Carrion |  | EUR-ES |  | Phobia Game Studio | Devolver Digital |  | 6 | 76 | 76 |
 | Carto |  | USA |  | Sunhead Games | Humble Games |  | 6 | 79 | 77 |
 | **Castlevania Advance Collection** |  | JPN |  |  | Konami | SUPERDELUXE GAMES |  |  |  |
@@ -140,10 +140,10 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Cat Quest + Cat Quest 2 Pawsome Pack |  | EUR-ES |  | The Gentlebros | PQube | Meridiem Games |  |  |  |
 | Cat Quest III |  | EUR-ES |  | The Gentlebros | Maximum Games | Meridiem Games | 8 | 82 | 86 |
 | Catherine: Full Body |  | EUR-ES |  | Atlus | Atlus |  | 18 | 80 | 81 |
-| Catmaze |  | EUR-UK |  | Redblack Spade | Red Art Ganes | Selecta Play | 10 | 70 |  |
+| Catmaze |  | EUR-UK |  | Redblack Spade | Red Art Games | Selecta Play | 10 | 70 |  |
 | Celeste |  | EUR-ES |  | Maddy Makes | fangamer |  | 15 | 92 | 92 |
 | Chants of Sennaar |  | EUR-ES |  | Rundisc | Pix'n Love Games | Meridiem Games | 10 | 84 | 82 |
-| Chicory: A Colorful Tale |  | RF |  | Finji | Limited Run |  | 20 | 90 | 88 |
+| Chicory: A Colorful Tale |  | RF |  | Finji | Limited Run Games |  | 20 | 90 | 88 |
 | Children of morta |  | EUR-ES |  | Dead Mage | Merge Games | Tesura Games | 25 | 80 | 83 |
 | Chronicles of 2 Heroes: Amaterasu's Wrath |  | EUR-ES |  | Infinity Experience | Tesura Games | Tesura Games | 9 |  | 74 |
 | Chronicles of the Wolf |  | EUR-ES |  | Migami | PQube | Merrdiem Games | 17 | 78 | 76 |
@@ -153,7 +153,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | ↳ Coffee Talk 2 |  |  |  | Toge Productions |  |  | 11 | 82 | 81 |
 | Coffee Talk Tokyo |  | EUR-ES | 2026-09-04 | Chorus Worldwide<br>Toge Productions | Chorus Worldwide Games | PM Studios |  | 83 |  |
 | Cogen |  | JPN |  | Gemdrops | Gemdrops |  | 8 |  | 80 |
-| Colt Canyon |  | EUR-ES |  | Retrific Game Studio | Red Art Ganes | Selecta Play | 10 | 72 | 78 |
+| Colt Canyon |  | EUR-ES |  | Retrific Game Studio | Red Art Games | Selecta Play | 10 | 72 | 78 |
 | Core Keeper |  | EUR-ES |  | Pugstorm | Fireshine Games | bumble3ee | 53 | 87 | 85 |
 | Cotton Fantasy |  | EUR-ES |  | Success | ININ Games | Tesura Games | 3 | 78 | 80 |
 | Cotton Reboot! |  | EUR-ES |  | Success | ININ Games | Tesura Games | 1 | 81 | 76 |
@@ -265,7 +265,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Greak: Memories of Azur |  | EUR-ES |  | Navegante Entertainment | Team17 |  | 10 | 70 | 72 |
 | Grindstone |  | USA |  | Capybara Games | iam8bit |  | 50 | 87 | 86 |
 | Gris |  | EUR-ES |  | Nomada Studio | Devolver Digital | Meridiem Games | 10 | 83 | 86 |
-| Gunborg: Dark Matters |  | EUR-ES |  | RICPAU STUDIOS | Red Art Ganes |  | 5 | 76 | 78 |
+| Gunborg: Dark Matters |  | EUR-ES |  | RICPAU STUDIOS | Red Art Games |  | 5 | 76 | 78 |
 | Gunbrick: Reloaded |  | USA |  | Nitrome | Nitrome |  |  | 74 | 70 |
 
 ## H
@@ -273,10 +273,10 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
 | Hades |  | USA |  | Supergiant Games | Supergiant Games |  | 100 | 93 | 94 |
-| Hardcore Mecha |  | EUR-ES |  | RocketPunch Games | Red Art Ganes | Red Art Games | 15 | 77 |  |
+| Hardcore Mecha |  | EUR-ES |  | RocketPunch Games | Red Art Games | Red Art Games | 15 | 77 |  |
 | Have a Nice Death |  | EUR-ES |  | Magic Design Studios | Pix'n Love Games | Meridiem Games | 70 | 78 | 80 |
-| Heaven's Vault |  | RF |  | Inkle Studios | Strictly Limited | Strictly Limited Games | 40 | 77 | 76 |
-| Helvetii |  | EUR-ES |  | Team kwakwa | Red Art Ganes | Selecta Play | 20 | 77 | 70 |
+| Heaven's Vault |  | RF |  | Inkle Studios | Strictly Limited Games | Strictly Limited Games | 40 | 77 | 76 |
+| Helvetii |  | EUR-ES |  | Team kwakwa | Red Art Games | Selecta Play | 20 | 77 | 70 |
 | Hidden Through Time | Definitive Edition | EUR-ES |  | Rogueside | ININ Games | Tesura Games | 10 | 79 | 77 |
 | HOA |  | EUR-ES |  | Skrollcat Studio | PM Studios | Microids | 3 | 68 | 72 |
 | Hollow Knight |  | EUR-ES |  | Team Cherry | Fangamer |  | 80 | 90 | 90 |
@@ -297,7 +297,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Immortals Fenyx Rising |  | EUR-ES |  | Ubisoft | Ubisoft |  | 60 | 78 | 79 |
 | Indivisible |  | EUR-ES |  | Lab Zero Games | 505 Games |  | 30 | 79 | 79 |
 | Infernax |  | EUR-ES |  | Berzerk Studio | The Arcade Crew | Merge Games | 20 | 84 | 82 |
-| Inked: A Tale of Love |  | EUR-ES |  | Somnium Games | Red Art Ganes |  | 5 | 75 |  |
+| Inked: A Tale of Love |  | EUR-ES |  | Somnium Games | Red Art Games |  | 5 | 75 |  |
 | Into the Breach |  | EUR-ES |  | Subset Games | Fangamer |  | 60 | 89 | 88 |
 
 ## J
@@ -318,7 +318,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Kirby's Return to Dreamland Deluxe |  | EUR-ES |  | HAL Laboratory | Nintendo | Nintendo | 25 | 79 | 81 |
 | Kirby Star Allies |  | EUR-ES |  | HAL Laboratory | Nintendo | Nintendo | 15 | 73 | 74 |
 | Kirby y la Tierra Olvidada |  | EUR-ES |  | HAL Laboratory | Nintendo | Nintendo | 25 | 85 | 85 |
-| Klonoa Phantasy Reverie Series |  | EUR-ES |  | Monkey Craft | Bandai Namco | Bandai Namco Entertainment | 12 | 78 | 78 |
+| Klonoa Phantasy Reverie Series |  | EUR-ES |  | Monkey Craft | Bandai Namco Entertainment | Bandai Namco Entertainment | 12 | 78 | 78 |
 | Koa and the Five Pirates of Mara |  | EUR-ES |  | Chibig | Tesura Games | Tesura Games | 8 | 73 | 74 |
 | Kusan: City of Wolves |  | EUR-ES | 2026-07-30 | CIRCLEfromDOT | PQube | Maximum Entertainment France |  |  |  |
 
@@ -394,7 +394,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Metal Slug Tactics |  | EUR-ES |  | Leikir Studio | Dotemu | Pix'n Love Games | 40 | 77 | 76 |
 | Metroid Dread |  | EUR-ES |  | MercurySteam | Nintendo | Nintendo | 15 | 88 | 87 |
 | Metroid Prime Remastered |  | EUR-ES |  | Retro Studios | NIntendo | Nintendo | 20 | 94 | 94 |
-| Mighty Goose |  | USA |  | Blastmode | Limited Run |  | 6 | 74 | 73 |
+| Mighty Goose |  | USA |  | Blastmode | Limited Run Games |  | 6 | 74 | 73 |
 | Ministry of Broadcast |  | EUR-ES |  | PM Studios | Microids |  | 10 | 74 | 71 |
 | minit |  | USA |  | Dominik Johann<br>Jan Willem Nijman<br>Jukio Kallio<br>Kitty Calis | Devolver Digital |  | 5 | 80 | 80 |
 | Monster Hunter Rise |  | EUR-DE |  | Capcom | Capcom |  | 100 | 88 | 87 |
@@ -408,7 +408,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | ↳ Kombinera |  |  |  | Graphite Lab |  |  | 36 | 77 | 81 |
 | ↳ Mr. Run and Jump |  |  |  | Graphite Lab |  |  | 20 | 75 | 80 |
 | My friend Pedro |  | EUR-ES |  | DeadTost | Devolver Digital |  | 10 | 78 | 80 |
-| My Memory of Us |  | EUR-FR |  | Juggler Games | Red Art Ganes | Meridiem Games | 8 | 77 | 74 |
+| My Memory of Us |  | EUR-FR |  | Juggler Games | Red Art Games | Meridiem Games | 8 | 77 | 74 |
 
 ## N
 
@@ -422,8 +422,8 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | New Joe & Mac: Caveman Ninja | T-Rex Edition | EUR-ES |  | Mr. Nutz Studio | Microids | Tesura Games |  |  |  |
 | New Super Lucky's Tale |  | EUR-ES |  | Playful Studios | PQube |  | 12 | 76 | 79 |
 | New Super Mario Bros. U Deluxe |  | EUR-ES |  | Nintendo | Nintendo | Nintendo | 28 | 80 | 79 |
-| Ni No Kuni II: Revenant Kingdom Prince's Edition |  | EUR-ES |  | LEVEL-5 | Bandai Namco | Bandai Namco Entertainment |  | 81 | 83 |
-| Ni no Kuni: La ira de la Bruja Blanca |  | EUR-ES |  | LEVEL-5 | Bandai Namco | Bandai Namco Entertainment | 80 | 82 | 86 |
+| Ni No Kuni II: Revenant Kingdom Prince's Edition |  | EUR-ES |  | LEVEL-5 | Bandai Namco Entertainment | Bandai Namco Entertainment |  | 81 | 83 |
+| Ni no Kuni: La ira de la Bruja Blanca |  | EUR-ES |  | LEVEL-5 | Bandai Namco Entertainment | Bandai Namco Entertainment | 80 | 82 | 86 |
 | NieR:Automata The End of YoRHa Edition |  | EUR-ES |  | Platinum Games | Square Enix | Square Enix |  | 89 | 88 |
 | Nikoderiko |  | EUR-ES |  | VEA Games | MY.GAMES | Meridiem Games | 15 | 82 | 88 |
 | Nine Sols |  | EUR-ES |  | RED CANDLE GAMES | Fangamer |  | 30 | 86 | 86 |
@@ -435,7 +435,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Nintendo Switch Sports |  | EUR-ES |  | Nintendo | Nintendo | Nintendo | 15 | 72 | 70 |
 | Nintendo World Championships: NES |  | EUR-UK |  | Nintendo | Nintendo | Nintendo | 12 | 73 | 71 |
 | Nocturnal |  | EUR-ES |  | SunnySide Games | Pix'n Love Games | Meridiem Games | 5 | 81 | 76 |
-| Nuclear Blaze |  | EUR-ES |  | Deepnight Games | Red Art Ganes | Selecta Play | 5 | 80 | 77 |
+| Nuclear Blaze |  | EUR-ES |  | Deepnight Games | Red Art Games | Selecta Play | 5 | 80 | 77 |
 
 ## O
 
@@ -452,8 +452,8 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Okami HD |  | JPN |  | Capcom | Capcom |  | 50 | 89 | 87 |
 | Okinawa Rush |  | EUR-ES |  | Storybird | PixelHeart | PixelHeart | 10 | 81 | 82 |
 | Old School Rally - Special Edition |  | EUR-ES |  | Frozen Lake Games | Astrolabe Games | Meridiem Games | 20 | 77 | 75 |
-| OmegaBot |  | EUR-ES |  | New Blood Interactive | Red Art Ganes | Red Art Games | 6 | 63 | 67 |
-| Once Upon A Katamari |  | EUR-ES |  | RENGAME | Bandai Namco | Bandai Namco Entertainment | 20 | 79 | 81 |
+| OmegaBot |  | EUR-ES |  | New Blood Interactive | Red Art Games | Red Art Games | 6 | 63 | 67 |
+| Once Upon A Katamari |  | EUR-ES |  | RENGAME | Bandai Namco Entertainment | Bandai Namco Entertainment | 20 | 79 | 81 |
 | **Operation Night Strikers** |  | EUR-ES | 2026-01-23 |  | Clear River Games | Game Outlet |  |  |  |
 | ↳ Night Striker |  |  |  | M2<br>Taito |  |  |  |  |  |
 | ↳ Operation Thunderbolt |  |  |  | M2<br>Taito |  |  |  |  |  |
@@ -474,10 +474,10 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Paper Mario: La puerta milenaria |  | EUR-ES |  | Intelligent Systems | Nintendo | Nintendo | 50 | 88 | 88 |
 | Paper Mario: The Origami King |  | EUR-ES |  | Nintendo | Nintendo | Nintendo | 35 | 80 | 78 |
 | Papetura |  | EUR-ES |  | Petums | Feardemic | Meridiem Games | 2 | 69 | 78 |
-| **Patapon 1+2 Replay** |  | EUR-ES |  |  | Bandai Namco<br>Sony Interactive Entertainment | Bandai Namco Entertainment |  |  |  |
+| **Patapon 1+2 Replay** |  | EUR-ES |  |  | Bandai Namco Entertainment<br>Sony Interactive Entertainment | Bandai Namco Entertainment |  |  |  |
 | ↳ Patapon |  |  |  | Japan Studio<br>Pyramid |  |  |  |  |  |
 | ↳ Patapon 2 |  |  |  | Japan Studio<br>Pyramid |  |  |  |  |  |
-| Pentiment | #229 | RF |  | Obsidian | Limited Run | Limited Run Games | 25 | 90 | 86 |
+| Pentiment | #229 | RF |  | Obsidian | Limited Run Games | Limited Run Games | 25 | 90 | 86 |
 | Pepper Grinder |  | EUR-ES |  | Ahr Ech | Devolver Digital | Devolver Digital | 8 | 79 | 79 |
 | **Phoenix Wright: Ace Attorney** |  | JPN |  |  | Capcom |  |  |  |  |
 | ↳ Justice for All |  |  |  | Capcom |  |  |  |  |  |
@@ -515,14 +515,14 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | ↳ 2064: Read Only Memories |  |  |  | Midboss |  |  |  |  |  |
 | ↳ Read Only Memories: NEURODIVER |  |  |  | Midboss |  |  |  |  |  |
 | Rebel Transmute |  | EUR-ES |  | Evan Tor Games | Jandusoft | Tesura Games | 25 |  |  |
-| Record of Lodoss War: Deedlit in Wonder Labyrinth |  | EUR-ES |  | Team Ladybug | Red Art Ganes | Selecta Vision | 10 | 83 | 78 |
+| Record of Lodoss War: Deedlit in Wonder Labyrinth |  | EUR-ES |  | Team Ladybug | Red Art Games | Selecta Vision | 10 | 83 | 78 |
 | Red Dead Redemption |  | EUR-ES |  | Rockstar | Take Two |  | 40 | 83 | 79 |
 | Revita |  | EUR-ES |  | BenStar | Plug In Digital | Red Art Games | 40 | 78 |  |
 | Rhythm Paradise Groove |  | EUR-ES | 2026-07-02 | Nintendo | Nintendo | Nintendo |  |  |  |
 | **River City Girls 1 & 2** |  | JPN |  |  | Arc System Works |  |  |  |  |
 | ↳ River City Girls |  |  |  | WayForward |  |  |  |  |  |
 | ↳ River City Girls 2 |  |  |  | WayForward |  |  |  |  |  |
-| **Rocket Knight Adventures: Re-Sparked** | #209 | RF |  |  | Limited Run | Limited Run Games |  |  |  |
+| **Rocket Knight Adventures: Re-Sparked** | #209 | RF |  |  | Limited Run Games | Limited Run Games |  |  |  |
 | ↳ Rocket Knight Adventures |  |  |  | Konami |  |  |  |  |  |
 | ↳ Sparkster |  |  |  | Konami |  |  |  |  |  |
 | ↳ Sparkster: Rocket Knight Adventures 2 |  |  |  | Konami |  |  |  |  |  |
@@ -545,14 +545,14 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Sea of Stars |  | EUR-ES |  | Sabotage Studio | Sabotage Studio | iam8bit | 40 | 90 | 89 |
 | Selfloss |  | EUR-ES |  | Goodwin Games | Silver Lining | Tesura Games | 8 | 73 | 64 |
 | Severed Steel |  | EUR-ES |  | Graylock | Merge Games | Tesura Games | 15 | 76 | 79 |
-| Shadow Labyrinth |  | EUR-ES |  | Bandai Namco | Bandai Namco | Bandai Namco Entertainment | 35 | 73 | 70 |
+| Shadow Labyrinth |  | EUR-ES |  | Bandai Namco | Bandai Namco Entertainment | Bandai Namco Entertainment | 35 | 73 | 70 |
 | Shadow of the Ninja - Reborn |  | EUR-ES |  | Tengo Project | ININ Games | Meridiem Games | 12 | 79 | 78 |
-| Shantae | #83 | RF |  | Wayfoward | Limited Run | Limited Run Games | 12 | 74 | 71 |
-| Shantae Advance: Risky Revolution |  | RF |  | WayForward | Limited Run |  | 10 | 74 | 76 |
-| Shantae and the seven sirens | #72 | RF |  | Wayfoward | Limited Run | Limited Run Games | 12 | 79 | 75 |
+| Shantae | #83 | RF |  | Wayfoward | Limited Run Games | Limited Run Games | 12 | 74 | 71 |
+| Shantae Advance: Risky Revolution |  | RF |  | WayForward | Limited Run Games |  | 10 | 74 | 76 |
+| Shantae and the seven sirens | #72 | RF |  | Wayfoward | Limited Run Games | Limited Run Games | 12 | 79 | 75 |
 | Shantae: Half Genie Hero | Ultimate Edition | EUR-ES |  | Wayfoward | PQube |  | 10 | 84 | 83 |
-| Shantae: Risky Revenge | #84 | RF |  | Wayfoward | Limited Run | Limited Run Games | 8 | 74 | 75 |
-| Sheepo |  | RF |  | Top Hat Studios | Limited Run | Limited Run Games | 5 | 70 |  |
+| Shantae: Risky Revenge | #84 | RF |  | Wayfoward | Limited Run Games | Limited Run Games | 8 | 74 | 75 |
+| Sheepo |  | RF |  | Top Hat Studios | Limited Run Games | Limited Run Games | 5 | 70 |  |
 | SHINOBI: Art of Vengeance |  | JPN |  | Lizardcube | Sega | Sega | 15 | 87 | 88 |
 | Shovel Knight: Treasure Trove |  | EUR-ES |  | Yacht Club Games | Yacht Club Games |  | 15 | 91 | 89 |
 | Sid Meier's Civilization VI |  | EUR-ES |  | Firaxis Games | 2K |  | 100 | 86 | 88 |
@@ -569,7 +569,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Spinch |  | USA |  | Queen Bee Games | Akupara Games |  | 10 | 69 | 70 |
 | Spiritfall | SRG | EUR-UK |  | Gentle Giant | Super Rare Games |  | 15 | 90 | 89 |
 | Spiritfarer |  | USA |  | Thunder Lotus Games | Thunder Lotus Games | iam8bit | 35 | 84 | 85 |
-| Splasher |  | EUR-ES |  | VIllagers | Red Art Ganes |  | 8 | 82 | 83 |
+| Splasher |  | EUR-ES |  | VIllagers | Red Art Games |  | 8 | 82 | 83 |
 | **Spyro Reignited Trilogy** |  | EUR-ES |  |  | Activision |  |  |  |  |
 | ↳ Spyro 2: Ripto's Rage! |  |  |  | Toys for Bob |  |  |  |  |  |
 | ↳ Spyro the Dragon |  |  |  | Toys for Bob |  |  |  |  |  |
@@ -627,7 +627,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | ↳ Demon Throttle |  |  |  | Doinksoft |  |  |  |  |  |
 | ↳ Gato Roboto |  |  |  | Doinksoft |  |  |  |  |  |
 | ↳ Gunbrella |  |  |  | Doinksoft |  |  |  |  |  |
-| The First Tree |  | RF |  | David Wehle | Strictly Limited |  | 3 | 81 | 80 |
+| The First Tree |  | RF |  | David Wehle | Strictly Limited Games |  | 3 | 81 | 80 |
 | **The Friends of Ringo Ishikawa & Arrest of a Stone Buddha** |  | ASIA |  |  | Circel ENT |  |  |  |  |
 | ↳ Arrest of a Stone Buddha |  |  |  | yeo |  |  |  |  |  |
 | ↳ The Friends of Ringo Ishikawa |  |  |  | yeo |  |  |  |  |  |
@@ -678,7 +678,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Unmetal |  | EUR-ES |  | Unepic Fran | Versus Evil | Tesura Games | 12 | 77 | 82 |
 | Unpacking |  | JPN |  | Witch beam | Humble Games | SUPERDELUXE GAMES | 5 | 86 | 82 |
 | Unruly Heroes |  | RF |  | Magic Design Studios | Perfect Games Speed | Pix'n Love Games | 15 | 78 | 77 |
-| Unto The End |  | EUR-ES |  | Stephen & Sara | Red Art Ganes |  | 5 | 62 | 70 |
+| Unto The End |  | EUR-ES |  | Stephen & Sara | Red Art Games |  | 5 | 62 | 70 |
 
 ## V
 
@@ -689,7 +689,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | ↳ Vampire: The Mascarade Coteries of New York |  |  |  | Draw Distance |  |  | 10 | 70 | 70 |
 | Vampire: The Masquerade - Swansong |  | EUR-ES |  | Marjorie ROY | nacon |  | 30 | 64 | 66 |
 | Vengeful Guardian: Moonrider |  | EUR-ES |  | JoyMasher | pixnlove |  | 5 | 77 | 79 |
-| Vernal Edge |  | EUR-UK |  | Hello Penguin Team LLC | Red Art Ganes | Selecta Play | 15 | 76 | 88 |
+| Vernal Edge |  | EUR-UK |  | Hello Penguin Team LLC | Red Art Games | Selecta Play | 15 | 76 | 88 |
 | Victory Heat Rally - Champion Edition |  | EUR-ES |  | Skydevilpalm | Playtonic | Meridiem Games | 8 | 75 |  |
 | Voez |  | USA |  | Rayark | Flyhigh Works |  | 50 | 81 | 82 |
 
@@ -699,7 +699,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 |---|---|---|---|---|---|---|--:|--:|--:|
 | Wargroove |  | EUR-UK |  | Chucklefish | Chucklefish |  | 40 | 84 | 83 |
 | Warhammer 40,000: Shootas, Blood & Teef |  | EUR-ES |  | Rogueside | ININ Games | Tesura Games | 8 | 67 | 72 |
-| **WE LOVE KATAMARI REROLL + Royal Reverie** |  | EUR-ES |  |  | Bandai Namco |  |  |  |  |
+| **WE LOVE KATAMARI REROLL + Royal Reverie** |  | EUR-ES |  |  | Bandai Namco Entertainment |  |  |  |  |
 | ↳ Royal Reverie |  |  |  | MONKEYCRAFT Co. Ltd. |  |  |  |  |  |
 | ↳ WE LOVE KATAMARI REROLL |  |  |  | MONKEYCRAFT Co. Ltd. |  |  |  |  |  |
 | Wild at Heart |  | EUR-UK |  | Moonlight Kids | Humble Games |  | 15 | 76 | 80 |
@@ -743,8 +743,8 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | ↳ 20XX |  |  |  | Batterystaple Games |  |  | 20 | 77 | 80 |
 | ↳ 30XX |  |  |  | Batterystaple Games |  |  | 20 | 86 | 85 |
 | 51 Worldwide Games |  | EUR-FR |  | NDcube Co., Ltd. | Nintendo | Nintendo | 9 | 82 | 81 |
-| 7th Sector |  | EUR |  | Sergey Noskov | Strictly Limited | Strictly Limited Games | 6 | 70 | 69 |
-| 8 Doors Arum's Afterlife Adventure |  | EUR-ES |  | Rootless Studio | Red Art Ganes | Selecta Play | 10 |  |  |
+| 7th Sector |  | EUR |  | Sergey Noskov | Strictly Limited Games | Strictly Limited Games | 6 | 70 | 69 |
+| 8 Doors Arum's Afterlife Adventure |  | EUR-ES |  | Rootless Studio | Red Art Games | Selecta Play | 10 |  |  |
 
 
 [← Volver al catálogo](README.md)

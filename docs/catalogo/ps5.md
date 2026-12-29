@@ -204,8 +204,8 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
 | Sackboy: Una Aventura a lo Grande |  | EUR-ES |  | Sumo Digital | Sony Interactive Entertainment |  | 17 | 79 | 80 |
-| Sand Land |  | EUR-ES | 2024-04-26 | ILCA | Bandai Namco |  | 40 | 71 | 74 |
-| Scarlet Nexus |  | EUR-UK |  | Bandai Namco<br>Tose | Bandai Namco |  | 36 | 80 | 79 |
+| Sand Land |  | EUR-ES | 2024-04-26 | ILCA | Bandai Namco Entertainment |  | 40 | 71 | 74 |
+| Scarlet Nexus |  | EUR-UK |  | Bandai Namco<br>Tose | Bandai Namco Entertainment |  | 36 | 80 | 79 |
 | Shadow Gambit: The Cursed Crew | Complete Edition | EUR-ES | 2026-06-24 | Mimimi Games | Strictly Limited Games | Strictly Limited Games | 26.2 | 85 | 85 |
 | Skull & Bones | Limited Edition | EUR-ES |  | Ubisoft Singapore | Ubisoft |  | 38 | 59 | 60 |
 | Slave Zero X |  | EUR-ES |  | Poppy Works | Ziggurat Interactive |  | 11 | 69 | 69 |
@@ -221,7 +221,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
-| Tekken 8 |  | EUR-ES | 2024-01-26 | Bandai Namco | Bandai Namco |  | 11 | 90 | 90 |
+| Tekken 8 |  | EUR-ES | 2024-01-26 | Bandai Namco | Bandai Namco Entertainment |  | 11 | 90 | 90 |
 | The Adventures of Elliot: The Millennium Tales |  | EUR-ES | 2026-06-18 | Claytechworks<br>Square Enix | Square Enix | Square Enix | 18.2 | 78 | 80 |
 | The Alters |  | EUR-ES | 2025-07-18 | 11 bit studios | 11 bit studios |  | 25 | 83 | 86 |
 | The Callisto Protocol |  | EUR-UK |  | Striking Distance Studios | Krafton |  | 12 | 69 | 67 |
