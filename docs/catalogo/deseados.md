@@ -138,9 +138,9 @@ Edición vacía = estándar. «Ya tienes» avisa si ya hay en la colección algo
 | Hollow Knight: Silksong | 2026-11-27 |  |  |  |  |
 | Cotton Reboot! | 2026-12-10 |  |  | EUR-ES |  |
 | El profesor Layton y el Nuevo Mundo a vapor | 2026-12-10 |  |  |  |  |
+| Dispatch | 2026-12-31 |  | Deluxe Edition | EUR-ES |  |
 | Metroid Ravenous | 2027-01-28 |  |  | EUR-ES |  |
 | Shin Chan: Me and the Professor on Summer Vacation & Shiro and the Coal Town Double Pack | 2027-03-04 |  |  | EUR-ES |  |
 | Aeterna Lucis |  | Solo digital |  |  |  |
-| Dispatch |  |  | Deluxe Edition | EUR-ES |  |
 
 [← Volver al catálogo](README.md)

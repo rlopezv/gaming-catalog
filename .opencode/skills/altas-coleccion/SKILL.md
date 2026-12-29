@@ -31,10 +31,15 @@ se queda en la wishlist.
 ## Añadir un deseo, una reserva o una compra
 
 1. Necesitas nombre y plataforma (`PS4`, `PS5`, `SWITCH`, `SWITCH2`); si
-   falta alguno, pregunta. Lo demás, solo si el usuario lo da: no lo busques en
-   la web. Traduce a los dominios de `data/schema.json` («España» → `EUR-ES`).
-   Una fecha sin día concreto («en 2026») va vacía con «Previsto 2026» en
-   `notes`.
+   falta alguno, pregunta. Traduce a los dominios de `data/schema.json`
+   («España» → `EUR-ES`).
+   Si el usuario no da la fecha de lanzamiento, búscala (skill
+   `investigacion-juegos`): sirve para saber cuándo comprarlo. Vale la fecha de
+   la edición física en la región del deseo (la de su distribuidor o tiendas de
+   esa región), no la digital ni la de otra región. Una fecha sin día concreto
+   («en 2026») va vacía con «Previsto 2026» en `notes`; si no hay edición
+   física, `DigitalOnly` con «Digital AAAA-MM-DD». Si no se encuentra, `N/D`.
+   El resto de campos, solo si el usuario los da.
 2. Busca por nombre en esa plataforma, sin distinguir mayúsculas, acentos ni
    puntuación, y con coincidencias parciales (sin subtítulo o edición):
    - en `wishlist.csv`, si ya está deseado, reservado o comprado, y dónde;
