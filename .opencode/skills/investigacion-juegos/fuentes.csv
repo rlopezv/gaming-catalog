@@ -11,12 +11,12 @@ release_date,USA,3,Bitjump Games (ficha del producto),0,0,Indica región NA y ES
 release_date,USA,4,Fichas de mayoristas (Vast; PNP Games),0,1,Fechas de reserva antiguas: no se actualizan con los retrasos.,
 release_date,USA,5,Noticias (Nintendo Life; Noisy Pixel…),0,0,Solo para localizar.,
 publisher,USA,1,Campo vendor de la tienda norteamericana,0,0,,
-distributor,EUR-ES,1,GAME.es (bloque legal Fabricante/Proveedor),0,0,"El «Proveedor» que no es GAME Stores Iberia suministra el juego en España. Solo en algunas fichas. Puede ser un importador: en Dispatch da Flashpoint Germany y la noticia dice Meridiem; fiable cuando coincide con la editora (Sony, Nacon).",Misma ficha que la fecha; texto «<EMPRESA> Proveedor <dirección>».
+distributor,EUR-ES,1,GAME.es (bloque legal Fabricante/Proveedor),1,0,"El «Proveedor» que no es GAME Stores Iberia suministra el juego en España. Solo en algunas fichas. Puede ser un importador: en Dispatch da Flashpoint Germany y la noticia dice Meridiem; fiable cuando coincide con la editora (Sony, Nacon).",Misma ficha que la fecha; texto «<EMPRESA> Proveedor <dirección>».
 distributor,USA,1,Mayorista o web del publisher en EE. UU.,0,0,Lost in Cult no nombra distribuidor; Vast Inc aparece como mayorista.,
 release_date,todas,1,Anuncio oficial del publisher o desarrollador,0,0,Suele dar ventanas («Q4») más que días.,
 release_date,todas,2,Tienda oficial de la plataforma (eShop; PlayStation Store),0,0,Es la fecha digital: no vale para el físico.,
 release_date,todas,4,IGDB,0,0,,
-release_date,todas,3,VGCollect (ficha de la edición regional),0,5,"A veces guarda la fecha anunciada antes de un retraso (Returnal, Skull and Bones, Jedi: Survivor, Wo Long, Midnight Suns) o solo el año: contrastar.","Búsqueda: POST vgcollect.com/search/process con search-query=<juego> (redirige a /search/<juego>); en el HTML, item-platform («PS5 [EU]», «[NA]», «[JP]») e item-name con href item/<id>. Ficha item/<id>: «Publisher(s)», «Developer(s)», «Release Date», «Barcode», «Item Number». [EU] es toda Europa, no un país."
+release_date,todas,3,VGCollect (ficha de la edición regional),1,5,"A veces guarda la fecha anunciada antes de un retraso (Returnal, Skull and Bones, Jedi: Survivor, Wo Long, Midnight Suns) o solo el año: contrastar.","Búsqueda: POST vgcollect.com/search/process con search-query=<juego> (redirige a /search/<juego>); en el HTML, item-platform («PS5 [EU]», «[NA]», «[JP]») e item-name con href item/<id>. Ficha item/<id>: «Publisher(s)», «Developer(s)», «Release Date», «Barcode», «Item Number». [EU] es toda Europa, no un país."
 release_date,todas,5,Infinite Backlog,0,0,Propuesta por el usuario; comunidad de colecciones.,"Web JS (SPA): no se lee con curl ni web-fetch. Tiene un servidor MCP propio (pendiente de valorar). De momento, pedir el dato al usuario."
 publisher,EUR-ES,1,Ficha de tienda de la región,0,0,,
 publisher,EUR-ES,2,PEGI,0,0,,
@@ -24,7 +24,7 @@ publisher,todas,1,Web del publisher,0,0,,
 publisher,todas,3,MobyGames Releases,0,0,,
 publisher,todas,2,VGCollect (ficha de la edición regional),1,0,Una ficha por edición y región; editada por usuarios. Acertó la editora física de Jusant.,"Búsqueda: POST vgcollect.com/search/process con search-query=<juego> (redirige a /search/<juego>); en el HTML, item-platform («PS5 [EU]», «[NA]», «[JP]») e item-name con href item/<id>. Ficha item/<id>: «Publisher(s)», «Developer(s)», «Release Date», «Barcode», «Item Number». [EU] es toda Europa, no un país."
 publisher,todas,4,Infinite Backlog,0,0,Propuesta por el usuario; comunidad de colecciones.,"Web JS (SPA): no se lee con curl ni web-fetch. Tiene un servidor MCP propio (pendiente de valorar). De momento, pedir el dato al usuario."
-distributor,EUR-ES,2,Web del distribuidor,0,0,,
+distributor,EUR-ES,2,Web del distribuidor,1,0,,
 distributor,EUR-ES,3,Noticias de lanzamiento físico en España,0,0,,
 distributor,EUR-ES,4,Ficha de tienda de la región,0,0,A veces confunde distribuidor con desarrollador o editora.,
 developer,todas,1,MobyGames,0,0,,
