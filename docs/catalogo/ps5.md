@@ -1,9 +1,7 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
 # PlayStation 5 · Físico
 
-129 productos físicos.
-
-[Ver catálogo digital](ps5-digital.md)
+132 productos físicos.
 
 Edición vacía = estándar. Horas = historia principal (HowLongToBeat).
 Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
@@ -19,6 +17,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | ↳ A Plague Tale: Requiem |  |  |  | Asobo Studio |  |  | 17 | 82 | 83 |
 | A Tale of Paper: Refolded |  | USA | 2024-05-03 | Open House Games | Selecta Play | N/D | 2 | 76 | 73 |
 | Adventure of Samsara |  | EUR-ES | 2025-12-18 | Ilex Games | Clear River Games | N/D | 7.5 | 82 | 68 |
+| Alan Wake 2 | Deluxe Edition | EUR-ES | 2024-10-22 | Remedy Entertainment | Epic Games | N/D | 19 | 89 | 89 |
 | Alone in the Dark |  | EUR-ES | 2024-03-20 | Pieces Interactive | THQ Nordic | THQ Nordic | 8 | 63 | 64 |
 | ANNO 117: Pax Romana |  | EUR-ES | 2025-11-13 | Ubisoft Mainz | Ubisoft | N/D | 13.5 | 83 | 83 |
 | Anno 1800 |  | EUR-ES | 2023-03-16 | Ubisoft Blue Byte | Ubisoft | N/D | 15.5 | 83 | 82 |
@@ -28,6 +27,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Assassin's Creed Mirage |  | EUR-ES | 2023-10-05 | Ubisoft Bordeaux | Ubisoft | Ubisoft | 16 | 76 | 76 |
 | Assassin's Creed Shadows |  | EUR-ES | 2025-03-20 | Ubisoft Quebec | Ubisoft | Ubisoft | 36.5 | 81 | 81 |
 | Astro Bot |  | EUR-ES | 2024-09-06 | Team Asobi | Sony Interactive Entertainment | Sony Interactive Entertainment | 11 | 94 | 94 |
+| Aureole - Wings of Hope | Celestial Edition | EUR-ES | N/D | Team Stargazers | Tesura Games | Tesura Games |  | N/D | 82 |
 | Avatar: Frontiers of Pandora |  | EUR-ES | 2023-12-07 | Massive Entertainment | Ubisoft | Ubisoft | 23.5 | 72 | 72 |
 | Awaken - Astral Blade | Tania's Edition | EUR-ES | 2024-10-22 | Dark Pigeon Games | Meridiem Games | Meridiem Games | 10 | 64 | 58 |
 | Awesome Pea 3 |  | EUR-ES | 2025-08-22 | PigeonDev | Red Art Games | Meridiem Games | 1.5 | N/D |  |
@@ -59,6 +59,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Death Stranding 2: On the Beach |  | EUR-ES | 2025-06-26 | Kojima Productions | Sony Interactive Entertainment | Sony Interactive Entertainment | 36.2 | 90 | 90 |
 | Death Stranding: Director's Cut | Director's Cut | EUR-ES | 2021-09-24 | Kojima Productions | Sony Interactive Entertainment | Sony Interactive Entertainment | 38 | 85 | 86 |
 | Deathloop | Steel Poster Edition | EUR-UK | 2021-09-14 | Arkane Lyon | Bethesda Softworks | Bethesda Softworks | 16.5 | 88 | 88 |
+| Deliver At All Costs |  | EUR-ES | N/D | Far Out Games | Konami | Flashpoint |  | 69 | 71 |
 | Deliver Us The Moon |  | EUR-ES | 2022-06-23 | KeokeN Interactive | Wired Productions | Wired Productions | 5 | 71 | 73 |
 | Demon's Souls |  | EUR-ES | 2020-11-19 | Bluepoint Games | Sony Interactive Entertainment | Sony Interactive Entertainment | 24 | 92 | 92 |
 | Diablo IV |  | EUR-ES | 2023-06-06 | Blizzard Entertainment | Blizzard Entertainment | Activision Blizzard | 26 | 86 | 88 |
