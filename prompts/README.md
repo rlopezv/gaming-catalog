@@ -2,7 +2,6 @@
 
 Plantillas para rellenar el repositorio con ayuda de un LLM (Claude u otro).
 
-- **`catalogar-consolas.md`** — de una foto/descripción de aparatos a filas de `consoles/*.csv`.
 - **`catalogar-juegos.md`** — de un título/caja a filas de `games/<plataforma>.csv`.
 
 ## Flujo

@@ -12,20 +12,6 @@
     "dates_iso": ["Fecha de Lanzamiento"],
     "numeric": {"Duración": {"min": 0}, "Metacritic": {"min": 0, "max": 100}, "Opencritic": {"min": 0, "max": 100}}
   },
-  "consoles": {
-    "path_glob": "consoles/*.csv",
-    "key": "Modelo",
-    "columns": ["Modelo","Fabricante","Tipo","Variante","Nº de Modelo","Región","Juegos integrados","Estado","Operativa","Completa","Notas"],
-    "enums": {
-      "Tipo": ["Sobremesa","Portátil","Híbrida","Mini recreativa","Reedición sobremesa","Mini ordenador","Mini portátil"],
-      "Juegos integrados": ["Sí","No"],
-      "Estado": ["Nuevo","Como nuevo","Bueno","Aceptable","Para reparar"],
-      "Operativa": ["Funcional","Con fallos","Averiada","Para piezas"],
-      "Completa": ["Completa en caja","Caja incompleta","Solo consola"]
-    },
-    "dates_iso": [],
-    "numeric": {}
-  },
   "wishlist": {
     "path_glob": "wishlist.csv",
     "key": "Título",

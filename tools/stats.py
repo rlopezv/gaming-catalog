@@ -35,15 +35,6 @@ def main():
         print(f"  {path.stem:10} {len(rows):3} juegos | dur. media {dur:5.1f}h | MC {mc:4.1f} | OC {oc:4.1f}")
     print(f"  {'TOTAL':10} {total:3} juegos")
 
-    print("\n== Consolas por tipo ==")
-    tipos = Counter()
-    for path in sorted(ROOT.glob("consoles/*.csv")):
-        for r in read(path):
-            tipos[r.get("Tipo", "?")] += 1
-    for tipo, n in tipos.most_common():
-        print(f"  {tipo:22} {n}")
-    print(f"  {'TOTAL':22} {sum(tipos.values())}")
-
 
 if __name__ == "__main__":
     main()

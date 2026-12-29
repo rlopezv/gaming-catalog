@@ -11,3 +11,12 @@
 **[Lista de deseos](deseados.md)**: 113 juegos, 2 de ellos reservados o comprados pendientes de recibir.
 
 Las tablas se generan desde `data/` con cada push.
+
+## Otras colecciones
+
+| Colección | Consolas | Juegos | Deseos |
+|---|--:|--:|--:|
+| [Consolas retro](retro.md) | 27 | 0 | 0 |
+| [Evercade y Hyper Mega Tech](evercade.md) | 14 | 90 | 0 |
+| [My Arcade](myarcade.md) | 39 | 0 | 0 |
+| [Reediciones](reediciones.md) | 23 | 0 | 0 |

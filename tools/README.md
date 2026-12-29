@@ -36,6 +36,11 @@ Utilidades sin dependencias (solo Python 3 estándar).
   python3 tools/receive_wish.py wish-ps5-5494ba8fc25b --date 2026-12-28 --apply
   ```
 
+- **`colecciones.py`** — catálogos `retro`, `evercade`, `myarcade` y
+  `reediciones` de `data/`: los valida (lo llama `validate_data.py`), genera
+  su página (lo llama `build_markdown.py`) y crea IDs:
+  `python3 tools/colecciones.py id retro consolas "Game Boy Pocket"`.
+
 - **`pending.py`** — lista, por producto poseído de una plataforma, los campos
   de producto, juego y ficha de plataforma vacíos (sin investigar) o en `N/D`
   (investigado, no encontrado), para completarlos a mano. `--copy` añade EAN,

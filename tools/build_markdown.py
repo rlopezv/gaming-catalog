@@ -9,9 +9,13 @@ never published.
 import argparse
 import csv
 import re
+import sys
 import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import colecciones  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -188,6 +192,13 @@ def make_index(data, groups):
     return "\n".join(lines)
 
 
+def make_collections_index(collections):
+    lines = ["", "## Otras colecciones", "", "| Colección | Consolas | Juegos | Deseos |", "|---|--:|--:|--:|"]
+    for catalog, title, counts in collections:
+        lines.append(f"| {link(title, catalog + '.md')} | {counts['consolas']} | {counts['juegos']} | {counts['deseos']} |")
+    return "\n".join(lines) + "\n"
+
+
 def make_platform(platform, entries, data, digital):
     if digital:
         title = f"{platform_name(platform)} · Digital"
@@ -330,6 +341,12 @@ def generate(output):
     groups = by_platform(data)
     data["platform_groups"] = groups
     pages = {"README.md": make_index(data, groups), "deseados.md": make_wishlist(data)}
+    collections = []
+    for catalog, title in colecciones.schema(DATA)["catalogs"].items():
+        page, counts = colecciones.render(catalog, HEADER, DATA)
+        pages[f"{catalog}.md"] = page
+        collections.append((catalog, title, counts))
+    pages["README.md"] += make_collections_index(collections)
     for platform, entries in groups.items():
         for digital in (False, True):
             subset = [(p, c) for p, c in entries if is_digital(p) == digital]

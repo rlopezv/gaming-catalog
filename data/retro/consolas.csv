@@ -1,0 +1,28 @@
+console_id,model_id,color,edition,region,condition,complete,owned,status,store,acquired_date,notes
+retro-unit-game-boy-5591bb56f56b,retro-model-game-boy-2e9a56d739e9,Gris,,,,,Yes,,,,
+retro-unit-game-boy-pocket-731647907733,retro-model-game-boy-pocket-8c0cedba2322,,,,,,Yes,,,,Con estuche transparente
+retro-unit-game-boy-color-e84a61d3c0f3,retro-model-game-boy-color-37fc4e8e6b5e,Gris,,,,,Yes,,,,Botones de colores: ¿carcasa personalizada?
+retro-unit-game-boy-advance-f1a6df8eb34a,retro-model-game-boy-advance-d8a7e2db8d23,Carcasa Super Famicom,,,,,Yes,,,,
+retro-unit-game-boy-advance-sp-32b5b0ab5dc5,retro-model-game-boy-advance-sp-18bee59e7d9d,,NES Classic Edition,,,,Yes,,,,
+retro-unit-game-boy-advance-sp-e588c6c73d72,retro-model-game-boy-advance-sp-18bee59e7d9d,Plateada,,,,,Yes,,,,Detrás en la foto: por confirmar
+retro-unit-game-boy-micro-d433097362bc,retro-model-game-boy-micro-965757fd6720,Azul,,,,,Yes,,,,
+retro-unit-nintendo-ds-d047b2dec39d,retro-model-nintendo-ds-42e6e4fa88a7,,,,,,Yes,,,,
+retro-unit-nintendo-ds-lite-ab42e7374f0d,retro-model-nintendo-ds-lite-77d9635d6c91,Negra,,,,,Yes,,,,
+retro-unit-nintendo-dsi-f0a33bae5324,retro-model-nintendo-dsi-760c2f298c37,Negra,,,,,Yes,,,,
+retro-unit-nintendo-dsi-xl-826e3066efca,retro-model-nintendo-dsi-xl-d2908e5fed71,Roja,Super Mario Bros. 25th Anniversary,,,,Yes,,,,
+retro-unit-nintendo-3ds-17f9dfc755f5,retro-model-nintendo-3ds-e83882db41bd,Negra,,,,,Yes,,,,
+retro-unit-nintendo-3ds-xl-65465fc010b2,retro-model-nintendo-3ds-xl-1c4c951090fc,Gris,,,,,Yes,,,,
+retro-unit-nintendo-2ds-f96843bb6b13,retro-model-nintendo-2ds-c86a59972b32,Gris y azul,,,,,Yes,,,,
+retro-unit-new-nintendo-2ds-xl-a7f0aafc080e,retro-model-new-nintendo-2ds-xl-6ecf231f9a80,Blanca,,,,,Yes,,,,
+retro-unit-psp-1000-046bcb8e974e,retro-model-psp-1000-9c3f2d0e2e97,Negra,,,,,Yes,,,,
+retro-unit-psp-2000-110fe258250b,retro-model-psp-2000-cc02360c5e7d,Negra,,,,,Yes,,,,
+retro-unit-psp-3000-c67eee68e192,retro-model-psp-3000-0288f4c75b7a,Negra,,,,,Yes,,,,
+retro-unit-psp-go-eb5da49fd3b6,retro-model-psp-go-4af82fe722bf,Negra,,,,,Yes,,,,
+retro-unit-psp-street-e1000-44d32343e9bd,retro-model-psp-street-e1000-ea64425bbb97,Negra,,,,,Yes,,,,
+retro-unit-ps-vita-pch-1000-c71494be9a1f,retro-model-ps-vita-pch-1000-5b95ca8ffe27,Negra,,,,,Yes,,,,
+retro-unit-ps-vita-pch-2000-c1208dcf55b9,retro-model-ps-vita-pch-2000-e8fd075c87eb,Negra,,,,,Yes,,,,
+retro-unit-neo-geo-pocket-color-53cfb979e031,retro-model-neo-geo-pocket-color-79629e3a651b,Carbono,,,,,Yes,,,,
+retro-unit-neo-geo-pocket-color-2fda355ad060,retro-model-neo-geo-pocket-color-79629e3a651b,Blanca platino,,,,,Yes,,,,
+retro-unit-wonderswan-8ea9cba29853,retro-model-wonderswan-80da54dc17c2,Azul translúcida,,,,,Yes,,,,
+retro-unit-wonderswan-color-63f99424d278,retro-model-wonderswan-color-b9224b0e24d2,Azul translúcida,,,,,Yes,,,,
+retro-unit-game-gear-01cb87ce1084,retro-model-game-gear-4e751c12ca8c,Negra,,,,,Yes,,,,

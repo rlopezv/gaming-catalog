@@ -104,6 +104,22 @@ script lista en «Para curar». Usa los IDs que imprime la ejecución con
    se investigó sin poder confirmarlo se escribe `N/D`, para no volver a
    buscarlo.
 
+## Otras colecciones (retro, Evercade, My Arcade, reediciones)
+
+Se rellenan desde fotos del usuario, no desde su hoja de cálculo. Modelo en
+`data/README.md`, «Otras colecciones».
+
+1. Identifica en la foto cada aparato: familia, modelo, color, edición. Lo que
+   no se distinga, márcalo y pregúntalo; no lo adivines.
+2. Si el modelo no existe en `modelos.csv`, créalo con familia, modelo y
+   fabricante; sus datos técnicos (número de modelo, año, resolución, soporte,
+   juegos integrados y su lista en `contenido.csv`) se investigan con la skill
+   `investigacion-juegos`.
+3. Una fila en `consolas.csv` por unidad (`owned` = `Yes`) o en `juegos.csv`
+   por cartucho; un deseo lleva `owned` = `No`.
+4. Enseña las filas al usuario antes de escribirlas. IDs con
+   `python3 tools/colecciones.py id <catálogo> <tabla> "<nombre>"`.
+
 ## Cancelación
 
 - Si sigue queriéndolo: vacía `status` y `store`, y anota en `notes` dónde se

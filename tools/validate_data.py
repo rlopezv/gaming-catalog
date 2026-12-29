@@ -177,6 +177,12 @@ def validate_relationships(tables, indexes):
 def main():
     tables = load_tables()
     validate_rows(tables)
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import colecciones
+
+    extra_errors, extra_warnings = colecciones.validate(DATA)
+    errors.extend(extra_errors)
+    warnings.extend(extra_warnings)
     for warning in warnings:
         print("AVISO ", warning)
     for error in errors:
