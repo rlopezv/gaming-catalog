@@ -1,0 +1,27 @@
+campo,ambito,rango,fuente,aciertos,fallos,nota
+release_date,EUR-ES,1,GAME.es (ficha del producto),0,0,Se lee con una petición normal; muestra «Lanzamiento».
+release_date,EUR-ES,2,Amazon.es (ficha del producto),0,0,Bloquea la lectura automática (503): pedir al usuario la fecha de la ficha.
+release_date,EUR-ES,3,El Corte Inglés (ficha del producto),0,0,La ficha no devuelve la fecha a una petición normal.
+release_date,EUR-ES,4,xtralife (ficha del producto),0,0,
+release_date,EUR-ES,5,Web del distribuidor en España (Meridiem; Tesura; PLAION…),0,0,
+release_date,EUR-ES,6,Noticias (TwoHitGames; Nintenduo…),0,1,Se quedan desfasadas si el juego se retrasa: solo para localizar.
+release_date,todas,1,Anuncio oficial del publisher o desarrollador,0,0,Suele dar ventanas («Q4») más que días.
+release_date,todas,2,Tienda oficial de la plataforma (eShop; PlayStation Store),0,0,Es la fecha digital: no vale para el físico.
+release_date,todas,3,IGDB,0,0,
+publisher,EUR-ES,1,Ficha de tienda de la región,0,0,
+publisher,EUR-ES,2,PEGI,0,0,
+publisher,todas,1,Web del publisher,0,0,
+publisher,todas,2,MobyGames Releases,0,0,
+distributor,EUR-ES,1,Web del distribuidor,0,0,
+distributor,EUR-ES,2,Noticias de lanzamiento físico en España,0,0,
+distributor,EUR-ES,3,Ficha de tienda de la región,0,0,A veces confunde distribuidor con desarrollador o editora.
+developer,todas,1,MobyGames,0,0,
+developer,todas,2,IGDB,0,0,
+developer,todas,3,Wikipedia,0,0,Solo para contrastar.
+main_story_hours,todas,1,HowLongToBeat (Main Story),0,0,No se puede leer desde aquí: pedir al usuario la URL o las horas.
+metacritic,todas,1,Metacritic (nota de la plataforma),0,0,Se lee bien; «tbd» = N/D.
+opencritic,todas,1,OpenCritic (Top Critic Average),0,0,Búsqueda solo con JS y a veces no responde: pedir al usuario la URL.
+edition,EUR-ES,1,Ficha de tienda de la región,0,0,
+barcode,todas,1,La copia del usuario,0,0,
+carrier,todas,1,La copia del usuario,0,0,
+cover_language,todas,1,La copia del usuario,0,0,

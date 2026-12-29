@@ -16,6 +16,27 @@ Las fuentes se consultan para verificar, no se registran: no hay tabla de
 evidencias. La confianza conseguida queda en `information_quality` de cada
 entidad, y las fuentes se enseñan al usuario en la propuesta antes de escribir.
 
+## Ranking de fuentes (`fuentes.csv`)
+
+`fuentes.csv`, junto a esta skill, ordena las fuentes de cada campo: una fila
+por campo, ámbito (región o `todas`) y fuente, con su `rango` (1 = la primera
+que se consulta), y cuántas veces acertó o falló. No se registra nada por
+juego.
+
+- **Consulta:** empieza por el rango 1 del campo y del ámbito del producto
+  (primero el de su región, luego `todas`). Para una fecha o un dato de
+  edición física, contrasta al menos dos fuentes; las noticias solo sirven
+  para localizar.
+- **Aprendizaje:** cuando el usuario confirma o corrige un dato, suma un
+  acierto a las fuentes que daban el valor bueno y un fallo a las que daban
+  otro. Si una fuente acumula más fallos que aciertos, o una de rango inferior
+  acierta más, intercambia sus rangos. Anota en `nota` lo que se aprenda del
+  acceso (bloqueos, campos que no muestra).
+- **Fuente nueva:** añádela al final de su campo con 0 aciertos y 0 fallos.
+
+Las secciones siguientes explican qué ofrece cada fuente; el orden lo manda
+`fuentes.csv`.
+
 ## Fuentes por campo
 
 - **Título y desarrollador (`games.csv`):** MobyGames para créditos y juegos
