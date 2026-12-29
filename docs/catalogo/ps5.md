@@ -24,11 +24,11 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Anno 1800 |  | EUR-ES | 2023-03-16 | Ubisoft Blue Byte | Ubisoft |  | 15.5 | 83 | 82 |
 | Antro |  | EUR-ES | 2025-06-27 | Gatera Studio | Selecta Play | Selecta Play | 2 | 60 |  |
 | Aphelion | Pioneer Edition | EUR-ES | 2026-07-16 | DONT NOD | DONT NOD |  | 7.5 | 65 | 67 |
-| Armored Core Vi Fires Of Rubicon | Launch Edition | EUR-ES | 2023-08-25 | FromSoftware | Bandai Namco Entertainment Europe | Bandai Namco Games Ibérica S.A. | 29 | 86 | 85 |
+| Armored Core Vi Fires Of Rubicon | Launch Edition | EUR-ES | 2023-08-25 | FromSoftware | Bandai Namco Entertainment Europe | Bandai Namco Entertainment | 29 | 86 | 85 |
 | Assassin's Creed Mirage |  | EUR-ES | 2023-10-05 | Ubisoft Bordeaux | Ubisoft | Ubisoft | 16 | 76 | 76 |
-| Assassin's Creed Shadows |  | EUR-ES | 2025-03-20 | Ubisoft Quebec | Ubisoft | Ubisoft España S.A. | 36.5 | 81 | 81 |
+| Assassin's Creed Shadows |  | EUR-ES | 2025-03-20 | Ubisoft Quebec | Ubisoft | Ubisoft | 36.5 | 81 | 81 |
 | Astro Bot |  | EUR-ES | 2024-09-06 | Team Asobi | Sony Interactive Entertainment | Sony Interactive Entertainment | 11 | 94 | 94 |
-| Avatar: Frontiers of Pandora |  | EUR-ES | 2023-12-07 | Massive Entertainment | Ubisoft | Ubisoft España S.A. | 23.5 | 72 | 72 |
+| Avatar: Frontiers of Pandora |  | EUR-ES | 2023-12-07 | Massive Entertainment | Ubisoft | Ubisoft | 23.5 | 72 | 72 |
 | Awaken - Astral Blade | Tania's Edition | EUR-ES | 2024-10-22 | Dark Pigeon Games | Meridiem Games | Meridiem Games | 10 | 64 | 58 |
 | Awesome Pea 3 |  | EUR-ES | 2025-08-22 | PigeonDev | Red Art Games | Meridiem Games | 1.5 |  |  |
 
