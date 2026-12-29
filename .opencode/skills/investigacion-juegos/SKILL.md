@@ -32,6 +32,13 @@ juego.
   otro. Si una fuente acumula más fallos que aciertos, o una de rango inferior
   acierta más, intercambia sus rangos. Anota en `nota` lo que se aprenda del
   acceso (bloqueos, campos que no muestra).
+- **Acceso:** la columna `acceso` dice cómo llegar al dato (patrón de URL,
+  qué texto buscar, si hay que pedírselo al usuario). Síguela; si falla o
+  descubres un camino mejor, corrígela en el momento.
+- **Región:** el ámbito manda. Fecha, editora, distribuidor y edición física
+  de un producto se buscan en fuentes de su `region` (EUR-ES → tiendas y
+  distribuidores españoles; EUR-UK → británicos; USA → norteamericanos…). Si
+  no hay filas para esa región, añádelas al descubrir fuentes.
 - **Fuente nueva:** añádela al final de su campo con 0 aciertos y 0 fallos.
 
 Las secciones siguientes explican qué ofrece cada fuente; el orden lo manda
