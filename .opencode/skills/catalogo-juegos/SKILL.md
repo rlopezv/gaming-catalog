@@ -40,7 +40,7 @@ durante la curación normal.
   IDs del título visible.
 - Nunca infieras el formato por la región, el publisher o el aspecto de una
   edición.
-- Publisher y distribuidor son datos separados.
+- Publisher y distribuidor son datos separados. La editora es la de la edición (la de la caja) y el distribuidor se escribe con el nombre de la matriz, solo si una fuente lo confirma: ver «Editora y distribuidor» en la skill `investigacion-juegos`.
 - Si el usuario no indica edición, es la estándar: `edition` = `Standard`.
 - Vacío significa «aún sin investigar». Si se investigó y no se pudo averiguar
   (o las fuentes no se ponen de acuerdo), escribe `N/D`; así no se vuelve a

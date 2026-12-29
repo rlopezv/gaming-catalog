@@ -85,8 +85,8 @@ a productos distintos.
 | `edition` | Nombre o variante de la edición; `Standard` si no es una edición especial. |
 | `release_date` | Fecha de lanzamiento de este producto, en formato `YYYY-MM-DD`. |
 | `format` | `Physical` o `Digital`; vacío si no está confirmado. |
-| `publisher` | Publisher de esta edición. |
-| `distributor` | Distribuidor de esta edición, separado del publisher. |
+| `publisher` | Editora de esta edición, la que figura en la caja de su región (puede no ser la del juego ni la de la versión digital). |
+| `distributor` | Distribuidor en la región del producto, con el nombre de la matriz; solo si una fuente lo confirma (nunca se deduce de la editora). |
 | `release_type` | `Single` para un juego o `Compilation` para un recopilatorio. |
 | `information_quality` | Confianza global: `High`, `Medium` o `Low`. |
 

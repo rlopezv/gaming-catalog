@@ -15,11 +15,15 @@ distributor,EUR-ES,1,GAME.es (bloque legal Fabricante/Proveedor),0,0,El «Provee
 distributor,USA,1,Mayorista o web del publisher en EE. UU.,0,0,Lost in Cult no nombra distribuidor; Vast Inc aparece como mayorista.,
 release_date,todas,1,Anuncio oficial del publisher o desarrollador,0,0,Suele dar ventanas («Q4») más que días.,
 release_date,todas,2,Tienda oficial de la plataforma (eShop; PlayStation Store),0,0,Es la fecha digital: no vale para el físico.,
-release_date,todas,3,IGDB,0,0,,
+release_date,todas,4,IGDB,0,0,,
+release_date,todas,3,VGCollect (ficha de la edición regional),0,0,Una ficha por edición y región; editada por usuarios.,"vgcollect.com/search/<juego> → item/<id> de la plataforma y región ([EU], [NA]…): «Publisher(s)», «Release Date», «Barcode», «Item Number». Se lee con curl."
+release_date,todas,5,Infinite Backlog,0,0,Propuesta por el usuario; comunidad de colecciones.,"Web JS (SPA): no se lee con curl ni web-fetch. Tiene un servidor MCP propio (pendiente de valorar). De momento, pedir el dato al usuario."
 publisher,EUR-ES,1,Ficha de tienda de la región,0,0,,
 publisher,EUR-ES,2,PEGI,0,0,,
 publisher,todas,1,Web del publisher,0,0,,
-publisher,todas,2,MobyGames Releases,0,0,,
+publisher,todas,3,MobyGames Releases,0,0,,
+publisher,todas,2,VGCollect (ficha de la edición regional),1,0,Una ficha por edición y región; editada por usuarios. Acertó la editora física de Jusant.,"vgcollect.com/search/<juego> → item/<id> de la plataforma y región ([EU], [NA]…): «Publisher(s)», «Release Date», «Barcode», «Item Number». Se lee con curl."
+publisher,todas,4,Infinite Backlog,0,0,Propuesta por el usuario; comunidad de colecciones.,"Web JS (SPA): no se lee con curl ni web-fetch. Tiene un servidor MCP propio (pendiente de valorar). De momento, pedir el dato al usuario."
 distributor,EUR-ES,2,Web del distribuidor,0,0,,
 distributor,EUR-ES,3,Noticias de lanzamiento físico en España,0,0,,
 distributor,EUR-ES,4,Ficha de tienda de la región,0,0,A veces confunde distribuidor con desarrollador o editora.,
@@ -31,6 +35,8 @@ metacritic,todas,1,Metacritic (nota de la plataforma),0,0,Se lee bien; «tbd» =
 opencritic,todas,1,OpenCritic (Top Critic Average),0,0,Búsqueda solo con JS y a veces no responde: pedir al usuario la URL.,opencritic.com/game/<id>/<slug>; la búsqueda es JS y a veces no responde: pedir la URL al usuario.
 edition,EUR-ES,1,Ficha de tienda de la región,0,0,,
 barcode,todas,1,La copia del usuario,0,0,,
+barcode,todas,2,VGCollect (ficha de la edición regional),0,0,Una ficha por edición y región; editada por usuarios.,"vgcollect.com/search/<juego> → item/<id> de la plataforma y región ([EU], [NA]…): «Publisher(s)», «Release Date», «Barcode», «Item Number». Se lee con curl."
 carrier,todas,1,La copia del usuario,0,0,,
 cover_language,todas,1,La copia del usuario,0,0,,
 release_date,EUR-ES,7,spawn.es,0,0,Comparador de precios: no muestra fecha ni distribuidor.,No usar.
+edition,todas,1,Infinite Backlog,0,0,Propuesta por el usuario; comunidad de colecciones.,"Web JS (SPA): no se lee con curl ni web-fetch. Tiene un servidor MCP propio (pendiente de valorar). De momento, pedir el dato al usuario."

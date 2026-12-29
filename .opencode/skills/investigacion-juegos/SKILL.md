@@ -83,6 +83,24 @@ La API, cobertura y condiciones de uso de servicios externos pueden cambiar.
 No uses scrapers no oficiales, no eludas bloqueos ni envíes credenciales
 personales.
 
+## Editora y distribuidor
+
+- **Editora (`publisher`):** la de esa edición, tal como figura en la caja de
+  su región; no la del juego ni la de la versión digital. Ejemplo: Jusant PS5
+  físico en Europa → `Pix'n Love Games` (el juego es de Don't Nod). En un
+  producto digital, la editora de la tienda oficial. El estudio va en
+  `games.developer`.
+- **Distribuidor (`distributor`):** la empresa que lo pone en las tiendas de
+  la región del producto, con el nombre de la matriz, no de la filial
+  («SONY INTERACTIVE ESPAÑA S.A.» → `Sony Interactive Entertainment`; «NACON
+  GAMING ESPAÑA, S.L.» → `Nacon`).
+- **Nunca deduzcas que el distribuidor es la editora.** A menudo no lo es (2K
+  o Atari usan a veces Meridiem en España, pero no siempre). Escríbelo solo si
+  lo confirma una fuente de la región: el «Proveedor» de la ficha de GAME.es,
+  el catálogo de un distribuidor (si el juego está en la web de Meridiem,
+  Tesura, Selecta o PLAION, lo distribuye ese) o una noticia del lanzamiento
+  físico en esa región. Si no, `N/D`.
+
 ## Calidad de la información
 
 `information_quality` de cada entidad resume la certeza de sus datos:
