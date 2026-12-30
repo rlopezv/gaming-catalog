@@ -240,6 +240,7 @@ esquema está en `colecciones.json` y lo valida `tools/validate_data.py`.
   se busca (se guarda para tener la serie completa). Un deseo puede estar
   `Reserved` o `Purchased` (`status`) en una tienda (`store`); al llegar se
   cambia `owned` a `Yes` y se vacían `status` y `store`.
+- `region`: `EUR`, `JPN`, `USA`… o `RF` (region free) si la consola no tenía bloqueo regional.
 - Las fechas admiten `AAAA`, `AAAA-MM` o `AAAA-MM-DD`; `N/D` como siempre.
 - Un catálogo puede tener columnas propias (`extra_columns` en
   `colecciones.json`): retro añade `refurbished` y `mods` a `consolas.csv`.

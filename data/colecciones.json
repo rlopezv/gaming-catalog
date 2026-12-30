@@ -36,7 +36,7 @@
     "retro": {"consolas": ["refurbished", "mods"]}
   },
   "enums": {
-    "region": ["", "ASIA", "EUR", "EUR-DE", "EUR-ES", "EUR-FR", "EUR-IT", "EUR-UK", "JPN", "USA", "N/D"],
+    "region": ["", "ASIA", "EUR", "EUR-DE", "EUR-ES", "EUR-FR", "EUR-IT", "EUR-UK", "JPN", "USA", "RF", "N/D"],
     "owned": ["Yes", "Wish", "No"],
     "status": ["", "Reserved", "Purchased"],
     "complete": ["", "Complete", "Boxed", "Loose", "N/D"],
