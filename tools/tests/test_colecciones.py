@@ -47,9 +47,9 @@ class ColeccionesTest(unittest.TestCase):
         self.assertEqual((errors, warnings), ([], []))
         page, counts = colecciones.render("retro", "<!-- x -->", self.data)
         self.assertEqual(counts, {"consolas": 1, "cartuchos": 0, "juegos": 2, "deseos": 1})
-        self.assertIn("| Game Boy Pocket | Sí | Nintendo |  | 1996 |", page)
+        self.assertIn("| Modelo | Colección | Fabricante | Año | Color | Reacondicionada | Modificaciones | Integrados |", page)
+        self.assertIn("| Game Boy Pocket | Sí | Nintendo | 1996 | Plata | Sí | Pantalla IPS | <details>", page)
         self.assertIn("| Tetris | Comprado (Amazon) |", page)
-        self.assertIn("| Plata |  |  |  | Sí | Pantalla IPS | <details>", page)
 
     def test_retro_only_columns(self):
         self.assertIn("refurbished", colecciones.columns(self.spec, "retro", "consolas"))
@@ -60,6 +60,19 @@ class ColeccionesTest(unittest.TestCase):
         })
         page, _ = colecciones.render("evercade", "<!-- x -->", self.data)
         self.assertNotIn("Reacondicionada", page)
+
+    def test_model_extra_columns(self):
+        self.write("emulacion", {
+            "modelos": [dict(model_id="m1", family="Anbernic", model="RG35XX", manufacturer="Anbernic",
+                             release_year="2022", resolution="3,5\" 640×480 (4:3)", media="2× microSD",
+                             cpu="Actions ATM7039S", ram="256 MB", form_factor="Vertical")],
+            "consolas": [dict(console_id="u1", model_id="m1", owned="Yes")],
+        })
+        self.assertEqual(colecciones.validate(self.data), ([], []))
+        page, counts = colecciones.render("emulacion", "<!-- x -->", self.data)
+        self.assertEqual(counts["consolas"], 1)
+        self.assertIn("| Modelo | Colección | Fabricante | Año | Procesador | Memoria | Formato | Resolución | Soporte |", page)
+        self.assertNotIn("Integrados", page)
 
     def test_errors(self):
         self.write("evercade", {

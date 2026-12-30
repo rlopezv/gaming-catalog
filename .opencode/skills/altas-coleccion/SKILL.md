@@ -104,7 +104,7 @@ script lista en «Para curar». Usa los IDs que imprime la ejecución con
    se investigó sin poder confirmarlo se escribe `N/D`, para no volver a
    buscarlo.
 
-## Otras colecciones (retro, Evercade, My Arcade, reediciones)
+## Otras colecciones (retro, Evercade, My Arcade, reediciones, emulación)
 
 Se rellenan desde fotos del usuario, no desde su hoja de cálculo. Modelo en
 `data/README.md`, «Otras colecciones».

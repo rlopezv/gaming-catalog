@@ -2,8 +2,9 @@
 """Catálogos de hardware y colecciones fuera del catálogo de juegos.
 
 Cada catálogo es una carpeta de ``data/`` (``retro``, ``evercade``,
-``myarcade``, ``reediciones``) con las mismas cuatro tablas, descritas en
-``data/colecciones.json``:
+``myarcade``, ``reediciones``, ``emulacion``) con las mismas cuatro tablas,
+descritas en ``data/colecciones.json`` (más las columnas propias de cada
+catálogo en ``extra_columns``):
 
 - ``modelos.csv``: modelos de hardware y sus datos técnicos (familia, modelo,
   fabricante, número de modelo, año, resolución, soporte, juegos integrados).
@@ -178,6 +179,27 @@ def situation(item: dict) -> str:
     return f"{state} ({item['store']})" if item["store"] else state
 
 
+def unit_columns(spec: dict, catalog: str, units: list, models: dict, content: dict) -> list:
+    """(cabecera, celda) de la tabla de unidades: las comunes y las propias del catálogo (con su
+    etiqueta de ``labels``). Se omiten las columnas vacías en todo el catálogo, salvo Modelo y
+    Colección."""
+    labels = spec.get("labels", {})
+    model_extra = spec.get("extra_columns", {}).get(catalog, {}).get("modelos", [])
+    unit_extra = spec.get("extra_columns", {}).get(catalog, {}).get("consolas", [])
+    yes = lambda v: "Sí" if v == "Yes" else v
+    cols = [("Modelo", lambda u, m: m["model"]), ("Colección", lambda u, m: situation(u)),
+            ("Fabricante", lambda u, m: m["manufacturer"]), ("Nº modelo", lambda u, m: m["model_number"]),
+            ("Año", lambda u, m: m["release_year"])]
+    cols += [(labels.get(f, f), lambda u, m, f=f: m[f]) for f in model_extra]
+    cols += [("Resolución", lambda u, m: m["resolution"]), ("Soporte", lambda u, m: m["media"]),
+             ("Color", lambda u, m: u["color"]), ("Edición", lambda u, m: u["edition"]),
+             ("Región", lambda u, m: u["region"]), ("Estado", lambda u, m: COMPLETE.get(u["complete"], u["complete"]))]
+    cols += [(labels.get(f, f), lambda u, m, f=f: yes(u[f])) for f in unit_extra]
+    cols += [("Integrados", lambda u, m: details(content.get(m["model_id"], [])) or text(m["builtin_games_count"]))]
+    pairs = [(u, models[u["model_id"]]) for u in units if u["model_id"] in models]
+    return [c for i, c in enumerate(cols) if i < 2 or any(text(c[1](u, m)) for u, m in pairs)]
+
+
 def render(catalog: str, header: str, data_dir: Path = DATA) -> tuple[str, dict]:
     """Página Markdown de un catálogo y sus cifras (sin notas)."""
     spec = schema(data_dir)
@@ -200,7 +222,7 @@ def render(catalog: str, header: str, data_dir: Path = DATA) -> tuple[str, dict]
     lines = [header, f"# {spec['catalogs'][catalog]}", "",
              f"{len(units)} consolas · {len(games)} cartuchos · {titles} juegos · {len(wishes)} deseos", ""]
     all_units, all_games = tables["consolas"], tables["juegos"]
-    refurb = "refurbished" in columns(spec, catalog, "consolas")
+    unit_cols = unit_columns(spec, catalog, all_units, models, content)
     families = sorted({models[u["model_id"]]["family"] for u in all_units if u["model_id"] in models} |
                       {g["family"] for g in all_games}, key=str.casefold)
     for family in families:
@@ -208,16 +230,10 @@ def render(catalog: str, header: str, data_dir: Path = DATA) -> tuple[str, dict]
         fam_units = sorted((u for u in all_units if models.get(u["model_id"], {}).get("family") == family),
                            key=lambda u: (models[u["model_id"]]["release_year"] or "9999", models[u["model_id"]]["model"].casefold()))
         if fam_units:
-            head = ["Modelo", "Colección", "Fabricante", "Nº modelo", "Año", "Resolución", "Color", "Edición",
-                    "Región", "Estado"] + (["Reacondicionada", "Modificaciones"] if refurb else []) + ["Integrados"]
-            lines += ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
+            lines += ["| " + " | ".join(label for label, _ in unit_cols) + " |", "|" + "---|" * len(unit_cols)]
             for u in fam_units:
                 m = models[u["model_id"]]
-                builtin = details(content.get(m["model_id"], [])) or text(m["builtin_games_count"])
-                extra = ["Sí" if u["refurbished"] == "Yes" else "", u["mods"]] if refurb else []
-                lines.append(row(m["model"], situation(u), m["manufacturer"], m["model_number"], m["release_year"],
-                                 m["resolution"], u["color"], u["edition"], u["region"],
-                                 COMPLETE.get(u["complete"], u["complete"]), *extra, builtin))
+                lines.append(row(*(cell(u, m) for _, cell in unit_cols)))
             lines.append("")
         fam_games = [g for g in all_games if g["family"] == family]
         for line_name in sorted({g["line"] for g in fam_games}, key=str.casefold):

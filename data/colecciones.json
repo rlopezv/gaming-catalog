@@ -3,7 +3,8 @@
     "retro": "Consolas retro",
     "evercade": "Evercade y Hyper Mega Tech",
     "myarcade": "My Arcade",
-    "reediciones": "Reediciones"
+    "reediciones": "Reediciones",
+    "emulacion": "Emulación"
   },
   "tables": {
     "modelos": {
@@ -33,7 +34,15 @@
     }
   },
   "extra_columns": {
-    "retro": {"consolas": ["refurbished", "mods"]}
+    "retro": {"consolas": ["refurbished", "mods"]},
+    "emulacion": {"modelos": ["cpu", "ram", "form_factor"]}
+  },
+  "labels": {
+    "refurbished": "Reacondicionada",
+    "mods": "Modificaciones",
+    "cpu": "Procesador",
+    "ram": "Memoria",
+    "form_factor": "Formato"
   },
   "enums": {
     "region": ["", "ASIA", "EUR", "EUR-DE", "EUR-ES", "EUR-FR", "EUR-IT", "EUR-UK", "JPN", "USA", "RF", "N/D"],

@@ -1,0 +1,76 @@
+model_id,family,model,manufacturer,model_number,release_year,resolution,media,builtin_games_count,cpu,ram,form_factor
+emulacion-model-powkiddy-a13-e91fe4264840,PowKiddy,A13,PowKiddy,,2020,"10,1"" 1024×600 (16:9 aprox.)",microSD,,Rockchip RK3128,256 MB,Mini bartop plegable / horizontal
+emulacion-model-pocketgo-bitboy-91039f8f720a,PocketGo,Bitboy,PocketGo,,2018,"2,4"" 320×240 (4:3)",microSD,,Allwinner F1C100S/F1C500S,32 MB,Horizontal
+emulacion-model-powkiddy-ldk-landscape-31b5be93bd02,PowKiddy,LDK Landscape,PowKiddy,,2019,"2,6"" 320×240 (4:3)",microSD,,Ingenic JZ4760B,128 MB,Horizontal
+emulacion-model-pocketgo-pocket-go-7566d720eaf7,PocketGo,Pocket Go,PocketGo,,2019,"2,4"" 320×240 (4:3)",microSD,,Allwinner F1C100S/F1C500S,32 MB,Horizontal
+emulacion-model-powkiddy-ldk-vertical-611904748268,PowKiddy,LDK Vertical,PowKiddy,,2019,"2,6"" 320×240 (4:3)",microSD,,Ingenic JZ4760B,128 MB,Vertical
+emulacion-model-anbernic-rg350-e76f331cfbc3,Anbernic,RG350,Anbernic,,2019,"3,5"" 320×240 (4:3)",2× microSD,,Ingenic JZ4770,512 MB,Horizontal
+emulacion-model-retrogame-rs97-fa1e0068540b,Retrogame,RS97,Retrogame,,2017,"3,0"" 480×320 (3:2)",microSD interna; microSD,,Ingenic JZ4760B,128 MB,Horizontal
+emulacion-model-pocketgo-pocketgo2-v1-6fca8dfadeed,PocketGo,PocketGo2 V1,PocketGo,,2019,"3,5"" 320×240 (4:3)",2× microSD,,Ingenic JZ4770,512 MB,Horizontal
+emulacion-model-retroflag-gpi-case-2019-40767585a7cb,Retroflag,GPi Case (2019),Retroflag,,2019,"2,8"" 320×240 (4:3)",microSD,,Broadcom BCM2835 (1x ARM11 @ 1.0 GHz),512 MB LPDDR2,Vertical
+emulacion-model-powkiddy-q90-8cf433935329,PowKiddy,Q90,PowKiddy,,2020,"3,0"" 320×240 (4:3)",microSD,,Allwinner F1C100S/F1C500S,32 MB,Horizontal
+emulacion-model-hardkernel-odroid-go-advance-09135cb8e8a7,Hardkernel,Odroid-Go-Advance,Hardkernel,,2020,"3,5"" 480×320 (3:2)",microSD,,Rockchip RK3326,1 GB,Horizontal
+emulacion-model-powkiddy-v90-16bfce8ce878,PowKiddy,V90,PowKiddy,,2020,"2,8"" 320×240 (4:3)",microSD,,Allwinner F1C100S/F1C500S,32 MB,Clamshell horizontal
+emulacion-model-anbernic-rg99-a6df640f9a4b,Anbernic,RG99,Anbernic,,2018,"2,8"" 960×480 (2:1)",microSD,,Ingenic JZ4725B,32 MB,Vertical
+emulacion-model-rk2020-rk2020-4b5c6bf70edc,RK2020,RK2020,RK2020,,2020,"3,5"" 480×320 (3:2)",microSD,,Rockchip RK3326,1 GB,Horizontal
+emulacion-model-powkiddy-rgb10-afee7bc8e060,PowKiddy,RGB10,PowKiddy,,2020,"3,5"" 480×320 (3:2)",microSD,,Rockchip RK3326,1 GB,Horizontal
+emulacion-model-anbernic-rg280m-64be044b3f57,Anbernic,RG280M,Anbernic,,2020,"2,8"" 480×320 (3:2)",2× microSD,,Ingenic JZ4770,512 MB,Horizontal
+emulacion-model-anbernic-rg350m-c140a0032b1c,Anbernic,RG350M,Anbernic,,2020,"3,5"" 640×480 (4:3)",2× microSD,,Ingenic JZ4770,512 MB,Horizontal
+emulacion-model-powkiddy-rgb20-75d384d0cd4d,PowKiddy,RGB20,PowKiddy,,2020,"3,5"" 480×320 (3:2)",2× microSD,,Rockchip RK3326,1 GB,Vertical
+emulacion-model-pocketgo-s30-76727b54a0ff,PocketGo,S30,PocketGo,,2020,"3,5"" 480×320 (3:2)",microSD,,Actions ATM7051,512 MB,Horizontal
+emulacion-model-anbernic-rg280v-60c198c8c741,Anbernic,RG280V,Anbernic,,2020,"2,8"" 480×320 (3:2)",2× microSD,,Ingenic JZ4770,512 MB,Vertical
+emulacion-model-anbernic-rg350p-419632452a3f,Anbernic,RG350P,Anbernic,,2020,"3,5"" 320×240 (4:3)",2× microSD,,Ingenic JZ4770,512 MB,Horizontal
+emulacion-model-anbernic-rg351m-dc2985e33436,Anbernic,RG351M,Anbernic,,2021,"3,5"" 480×320 (3:2)",microSD,,Rockchip RK3326,1 GB,Horizontal
+emulacion-model-anbernic-rg351v-d55a85b3363a,Anbernic,RG351V,Anbernic,,2021,"3,5"" 640×480 (4:3)",2× microSD,,Rockchip RK3326,1 GB,Vertical
+emulacion-model-anbernic-rg300x-c8b617781116,Anbernic,RG300X,Anbernic,,2021,"3,0"" 640×480 (4:3)",2× microSD,,Ingenic JZ4770,512 MB,Horizontal
+emulacion-model-powkiddy-q20-mini-41be8f1424ef,PowKiddy,Q20 Mini,PowKiddy,,2021,"2,4"" 320×240 (4:3)",microSD,,Allwinner F1C100S/F1C500S,32 MB,Horizontal
+emulacion-model-anbernic-rg351mp-9a407fb7964d,Anbernic,RG351MP,Anbernic,,2021,"3,5"" 640×480 (4:3)",2× microSD,,Rockchip RK3326,1 GB,Horizontal
+emulacion-model-powkiddy-rgb10-max-2-859e30371f71,PowKiddy,RGB10 Max 2,PowKiddy,,2021,"5,0"" 854×480 (16:9 aprox.)",microSD,,Rockchip RK3326,1 GB,Horizontal
+emulacion-model-miyoo-miyoo-mini-567f758ea78b,Miyoo,Miyoo Mini,Miyoo,,2021,"2,8"" 640×480 (4:3)",microSD,,SigmaStar SSD202D,128 MB,Vertical
+emulacion-model-anbernic-rg353p-190e5780e519,Anbernic,RG353P,Anbernic,,2022,"3,5"" 640×480 (4:3)",2× microSD,,Rockchip RK3566,2 GB,Horizontal
+emulacion-model-anbernic-rg353v-3a9c4f542d99,Anbernic,RG353V,Anbernic,,2022,"3,5"" 640×480 (4:3)",2× microSD,,Rockchip RK3566,2 GB,Vertical
+emulacion-model-anbernic-rg35xx-4a87dcd01d94,Anbernic,RG35XX,Anbernic,,2022,"3,5"" 640×480 (4:3)",2× microSD,,Actions ATM7039S,256 MB,Vertical
+emulacion-model-miyoo-miyoo-mini-plus-da58908f622f,Miyoo,Miyoo Mini Plus,Miyoo,,2023,"3,5"" 640×480 (4:3)",microSD,,SigmaStar SSD202D,128 MB,Vertical
+emulacion-model-anbernic-rg35xx-plus-8d1ac3f40c7a,Anbernic,RG35XX Plus,Anbernic,,2023,"3,5"" 640×480 (4:3)",2× microSD,,Allwinner H700,1 GB,Vertical
+emulacion-model-data-frog-sf2000-ab8334726742,Data Frog,SF2000,Data Frog,,2023,"3,0"" aprox. 320×240 (4:3)",microSD,,HCSEMI B210 / MIPS,128 MB,Horizontal
+emulacion-model-anbernic-rgnano-216b5e47d46f,Anbernic,RGNano,Anbernic,,2023,"1,54"" 240×240 (1:1)",microSD,,ARM Cortex-A7 / FunKey-class SoC,64 MB,Mini vertical
+emulacion-model-trimui-trimui-smart-pro-9fa433a110e7,TrimUI,TRIMUI Smart Pro,TrimUI,,2023,"4,96"" 1280×720 (16:9)",microSD,,Allwinner A133P,1 GB,Horizontal
+emulacion-model-trimui-trimui-smart-pro-s-0bcbab9bbab5,TrimUI,TRIMUI Smart Pro S,TrimUI,,2025,"4,96"" 1280×720 (16:9)",Interna 8 GB; microSD,,"Allwinner A523 (8x Cortex-A55, 2.0 GHz)",1 GB,Horizontal
+emulacion-model-trimui-model-s-bee831379474,TrimUI,Model S,TrimUI,,2022,"2,0"" 320×240 (4:3)",microSD,,Allwinner F1C200S (ARM9 628 MHz),64 MB,Horizontal
+emulacion-model-powkiddy-a30-7f155f9eb1d8,PowKiddy,A30,PowKiddy,,2021,"2,8"" 320×240 (4:3)",microSD,,Allwinner F1C200S (ARM9 mononúcleo),64 MB LPDDR2,Horizontal
+emulacion-model-anbernic-rg35xxh-7a70e0a80e79,Anbernic,RG35XXH,Anbernic,,2024,"3,5"" 640×480 (4:3)",2× microSD,,Allwinner H700,1 GB,Horizontal
+emulacion-model-anbernic-rgarc-s-d6c385f1bad0,Anbernic,RGARC-S,Anbernic,,2023,"4,0"" 640×480 (4:3)",2× microSD,,Rockchip RK3566,1 GB,Horizontal
+emulacion-model-miyoo-a30-fe0a4eb35dcd,Miyoo,A30,Miyoo,,2024,"2,8"" 640×480 (4:3)",microSD,,Allwinner A33,512 MB,Horizontal
+emulacion-model-anbernic-rg28xx-3b1018521157,Anbernic,RG28XX,Anbernic,,2024,"2,8"" 640×480 (4:3)",2× microSD,,Allwinner H700,1 GB,Horizontal
+emulacion-model-anbernic-rg35xxsp-555a20e3a1d2,Anbernic,RG35XXSP,Anbernic,,2024,"3,5"" 640×480 (4:3)",2× microSD,,Allwinner H700,1 GB,Clamshell horizontal
+emulacion-model-anbernic-rg34xx-91b2b24cbf29,Anbernic,RG34XX,Anbernic,,2024,"3,4"" 640×480 (4:3)",2× microSD,,Allwinner H700,1 GB,Vertical
+emulacion-model-anbernic-rg34xxsp-c1ab5d751af3,Anbernic,RG34XXSP,Anbernic,,2024,"3,4"" 640×480 (4:3)",2× microSD,,Allwinner H700,1 GB,Clamshell horizontal
+emulacion-model-anbernic-rg-sp-9898836ee384,Anbernic,RG SP,Anbernic,,2026,"3,4"" 720×480 (3:2)",2× microSD,,Allwinner H700 (4x Cortex-A53 1.5 GHz),1 GB,Clamshell horizontal
+emulacion-model-powkiddy-rs-07-2fc773fd214f,PowKiddy,RS-07,PowKiddy,,2020,"4,3"" 480×272 apro×. (16:9)",microSD interna,,Ingenic JZ4760B,128 MB,Arcade tabletop horizontal
+emulacion-model-powkiddy-rs-12-73f0c2d6e555,PowKiddy,RS-12,PowKiddy,,2020,"3,0"" 320×240 (4:3)",microSD,,SoC ARM genérico 32-bit single-core,32 MB,Arcade tabletop horizontal
+emulacion-model-powkiddy-v10-1ea3a59240fe,PowKiddy,V10,PowKiddy,,2024,"3,5"" 480×320 (3:2)",microSD,,Rockchip RK3326,1 GB,Vertical
+emulacion-model-anbernic-rg40xxv-4b5f50254422,Anbernic,RG40XXV,Anbernic,,2024,"4,0"" 640×480 (4:3)",2× microSD,,Allwinner H700,1 GB,Vertical
+emulacion-model-gkd-bubble-c97e87e9a0a1,GKD,Bubble,GKD,,2024,"3,5"" IPS laminada 640×480 (4:3)",2× microSD,,Rockchip RK3566,1 GB,Horizontal
+emulacion-model-anbernic-rg40xxh-5b2a9f7d12de,Anbernic,RG40XXH,Anbernic,,2024,"4,0"" 640×480 (4:3)",2× microSD,,Allwinner H700,1 GB,Horizontal
+emulacion-model-trimui-trimui-brick-352ec05b96db,TrimUI,TRIMUI Brick,TrimUI,,2024,"3,2"" 1024×768 (4:3)",microSD,,Allwinner A133 Plus,1 GB,Vertical
+emulacion-model-trimui-trimui-brick-pro-052f01a8abef,TrimUI,TRIMUI Brick Pro,TrimUI,,2026,"3,95"" 1024×768 (4:3)",Interna 8 GB; microSD,,Allwinner A133 Plus (4x Cortex-A53 1.8 GHz),1 GB,Vertical
+emulacion-model-powkiddy-v90s-a840223adc16,PowKiddy,V90S,PowKiddy,,2025,"3,5"" 640×480 (4:3)",microSD,,Allwinner A133 Plus,1 GB,Clamshell horizontal
+emulacion-model-miyoo-miyoo-mini-flip-903cb886a668,Miyoo,Miyoo Mini Flip,Miyoo,,2025,"2,8"" IPS 750×560 (4:3 aprox.)",microSD,,SigmaStar SSD202D / dual-core Cortex-A7 1.2 GHz,128 MB,Clamshell horizontal
+emulacion-model-miyoo-miyoo-flip-47af860c168c,Miyoo,Miyoo Flip,Miyoo,,2025,"3,5"" 640×480 (4:3)",2× microSD,,Rockchip RK3566,1 GB,Clamshell horizontal
+emulacion-model-anbernic-rg-ds-1d3c13023eed,Anbernic,RG DS,Anbernic,,2025,"2× 4,0"" 640×480 cada pantalla (4:3)",2× microSD,,Rockchip RK3568,3 GB,Dual-screen clamshell
+emulacion-model-anbernic-rg-ds-plus-f05dfd360c12,Anbernic,RG DS Plus,Anbernic,,2026,"2× 4,3"" 1024×768 cada pantalla (4:3)",2× microSD,,Rockchip RK3568 (4x Cortex-A55 2.0 GHz),1 GB,Dual-screen clamshell
+emulacion-model-gkd-pixel-ii-a40667b4cae2,GKD,Pixel II,GKD,,2025,"2,4"" 640×480 (4:3)",microSD,,Rockchip RK3326S (4x Cortex-A35 @ 1.5 GHz),1 GB DDR3,Vertical
+emulacion-model-aislpc-r36t-0968f5e7630d,AISLPC,R36T,AISLPC,,2025,"3,5"" 640×480 (4:3)",microSD,,Rockchip RK3326 (4x Cortex-A35 @ 1.5 GHz),1 GB,Horizontal
+emulacion-model-aislpc-r36t-max-647ec03b6b32,AISLPC,R36T Max,AISLPC,,2026,"4,0"" 720×720 (1:1)",Interna 8 GB; microSD,,Rockchip RK3326 (4x Cortex-A35 @ 1.5 GHz),1 GB,Horizontal
+emulacion-model-ayn-odin-2-portal-base-4c09cc08d11c,AYN,Odin 2 Portal (Base),AYN,,2024,"7,0"" AMOLED 1920×1080 (16:9)",Interna 128 GB; microSD,,Snapdragon 8 Gen 2,8 GB,Horizontal
+emulacion-model-powkiddy-x18-afdd7c2fe2ac,PowKiddy,X18,PowKiddy,,2018,"5,5"" 1280×720 (16:9)",Interna 16 GB; microSD,,MediaTek MT8163 (4x Cortex-A53 @ 1.3 GHz),2 GB,Clamshell horizontal
+emulacion-model-gpd-win-f12bbc6f7fe0,GPD,Win,GPD,,2016,"5,5"" 1280×720 (16:9)",Interna 64 GB; microSD,,Intel Atom x7-Z8750,4 GB,Clamshell horizontal
+emulacion-model-anbernic-rgvita-base-21b704db74b7,Anbernic,RGVita (Base),Anbernic,,2026,"5,46"" IPS INCELL táctil 1280×720 (16:9)",Interna 64 GB; microSD,,Unisoc Tiger T618,3 GB,Horizontal
+emulacion-model-gkd-350h-fae21631d57e,GKD,350H,GKD,,2019,"3,5"" 320×240 (4:3)",Interna 16 GB; microSD,,Ingenic X1830 (2x MIPS 1.5 GHz),128 MB,Horizontal
+emulacion-model-retroid-pocket-2-6a0a3eb2f898,Retroid,Pocket 2,Retroid,,2020,"3,5"" 640×480 (4:3)",Interna 8 GB; microSD,,MediaTek MT6580 (4x 1.3 GHz),1 GB,Horizontal
+emulacion-model-retroid-pocket-5-8fcd1e8695a8,Retroid,Pocket 5,Retroid,,2024,"5,5"" AMOLED 1920×1080 (16:9)",Interna 128 GB; microSD,,Qualcomm Snapdragon 865 (1x A77 2.8 GHz + 3x A77 2.4 GHz + 4x A55 1.8 GHz),8 GB,Horizontal
+emulacion-model-anbernic-rg-cubexx-2a5d7d6f8e80,Anbernic,RG CubeXX,Anbernic,,2024,"3,95"" IPS OCA 720×720 (1:1)",2× microSD,,Allwinner H700 (4x Cortex-A53 1.5 GHz),1 GB LPDDR4,Horizontal
+emulacion-model-anbernic-rg-slide-919f3e0f8f0a,Anbernic,RG Slide,Anbernic,,2025,"4,7"" 1280×960 (4:3)",Interna 128 GB; microSD,,Unisoc T820 Octa-Core (1x A76 @2.7GHz + 3x A76 @2.3GHz + 4x A55 @2.1GHz),8 GB LPDDR4X,Horizontal
+emulacion-model-anbernic-rg-rotate-c448342feadd,Anbernic,RG Rotate,Anbernic,,2026,"3,5"" 720×720 (1:1)",Interna 32 GB; microSD,,Unisoc Tiger T618 Octa-Core (2x A75 @2.0GHz + 6x A55 @2.0GHz),3 GB,Horizontal
+emulacion-model-magicx-zero-40-a1c036fb86f5,MagicX,Zero 40,MagicX,,2025,"4,0"" 480×800 (3:5)",2× microSD,,Allwinner A133 Plus (4x Cortex-A53 @ 1.8 GHz),2 GB DDR4,Vertical
+emulacion-model-magicx-mini-zero-28-68b1936e1dd1,MagicX,Mini Zero 28,MagicX,,2025,"2,8"" 640×480 (4:3)",2× microSD,,Allwinner A133 Plus (4x Cortex-A53 @ 1.8 GHz),2 GB DDR4,Horizontal

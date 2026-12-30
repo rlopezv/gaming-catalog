@@ -221,10 +221,11 @@ python3 tools/migrate_legacy_catalog.py --apply --output /tmp/catalog-v2
 
 ## Otras colecciones
 
-Fuera del catálogo de juegos hay cuatro catálogos con el mismo modelo, uno
-por carpeta: `retro/` (portátiles y consolas clásicas), `evercade/` (Evercade
-y Hyper Mega Tech), `myarcade/` (My Arcade, Super Impulse, Basic Fun) y
-`reediciones/` (NES mini, PlayStation Classic, The Spectrum, Neo Geo…). Su
+Fuera del catálogo de juegos hay cinco catálogos con el mismo modelo, uno
+por carpeta: `retro/` (portátiles clásicas), `evercade/` (Evercade y Hyper
+Mega Tech), `myarcade/` (My Arcade), `reediciones/` (NES mini, PlayStation
+Classic, The Spectrum, Neo Geo…) y `emulacion/` (portátiles de emulación,
+Raspberry Pi, tablets; solo el inventario, no la gestión de la emulación). Su
 esquema está en `colecciones.json` y lo valida `tools/validate_data.py`.
 
 | Tabla | Una fila por | Columnas clave |
@@ -243,6 +244,8 @@ esquema está en `colecciones.json` y lo valida `tools/validate_data.py`.
 - `region`: `EUR`, `JPN`, `USA`… o `RF` (region free) si la consola no tenía bloqueo regional.
 - Las fechas admiten `AAAA`, `AAAA-MM` o `AAAA-MM-DD`; `N/D` como siempre.
 - Un catálogo puede tener columnas propias (`extra_columns` en
-  `colecciones.json`): retro añade `refurbished` y `mods` a `consolas.csv`.
+  `colecciones.json`, con su cabecera en `labels`): retro añade `refurbished` y
+  `mods` a `consolas.csv`, y emulación `cpu`, `ram` y `form_factor` a `modelos.csv`.
+- En la página se omiten las columnas vacías en todo el catálogo.
 - IDs: `python3 tools/colecciones.py id <catálogo> <tabla> "<nombre>"`.
 - Cada catálogo genera su página en `docs/catalogo/` (sin notas).
