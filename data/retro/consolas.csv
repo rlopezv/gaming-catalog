@@ -1,37 +1,35 @@
 console_id,model_id,color,edition,region,condition,complete,refurbished,mods,owned,status,store,acquired_date,notes
-retro-unit-game-boy-5591bb56f56b,retro-model-game-boy-2e9a56d739e9,Gris,,,,,,,Yes,,,,
-retro-unit-game-boy-pocket-731647907733,retro-model-game-boy-pocket-8c0cedba2322,,,,,,,,Yes,,,,Con estuche transparente
-retro-unit-game-boy-color-e84a61d3c0f3,retro-model-game-boy-color-37fc4e8e6b5e,Gris,,,,,,,Yes,,,,Botones de colores: ¿carcasa personalizada?
-retro-unit-game-boy-advance-f1a6df8eb34a,retro-model-game-boy-advance-d8a7e2db8d23,Carcasa Super Famicom,,,,,,,Yes,,,,
-retro-unit-game-boy-advance-sp-32b5b0ab5dc5,retro-model-game-boy-advance-sp-18bee59e7d9d,,NES Classic Edition,,,,,,Yes,,,,
-retro-unit-game-boy-advance-sp-e588c6c73d72,retro-model-game-boy-advance-sp-18bee59e7d9d,Plateada,,,,,,,Yes,,,,Detrás en la foto: por confirmar
-retro-unit-game-boy-micro-d433097362bc,retro-model-game-boy-micro-965757fd6720,Azul,,,,,,,Yes,,,,
-retro-unit-nintendo-ds-d047b2dec39d,retro-model-nintendo-ds-42e6e4fa88a7,,,,,,,,Yes,,,,
-retro-unit-nintendo-ds-lite-ab42e7374f0d,retro-model-nintendo-ds-lite-77d9635d6c91,Negra,,,,,,,Yes,,,,
-retro-unit-nintendo-dsi-f0a33bae5324,retro-model-nintendo-dsi-760c2f298c37,Negra,,,,,,,Yes,,,,
-retro-unit-nintendo-dsi-xl-826e3066efca,retro-model-nintendo-dsi-xl-d2908e5fed71,Roja,Super Mario Bros. 25th Anniversary,,,,,,Yes,,,,
-retro-unit-nintendo-3ds-17f9dfc755f5,retro-model-nintendo-3ds-e83882db41bd,Negra,,,,,,,Yes,,,,
-retro-unit-nintendo-3ds-xl-65465fc010b2,retro-model-nintendo-3ds-xl-1c4c951090fc,Gris,,,,,,,Yes,,,,
-retro-unit-nintendo-2ds-f96843bb6b13,retro-model-nintendo-2ds-c86a59972b32,Gris y azul,,,,,,,Yes,,,,
-retro-unit-new-nintendo-2ds-xl-a7f0aafc080e,retro-model-new-nintendo-2ds-xl-6ecf231f9a80,Blanca,,,,,,,Yes,,,,
-retro-unit-psp-1000-046bcb8e974e,retro-model-psp-1000-9c3f2d0e2e97,Negra,,,,,,,Yes,,,,
-retro-unit-psp-2000-110fe258250b,retro-model-psp-2000-cc02360c5e7d,Negra,,,,,,,Yes,,,,
-retro-unit-psp-3000-c67eee68e192,retro-model-psp-3000-0288f4c75b7a,Negra,,,,,,,Yes,,,,
-retro-unit-psp-go-eb5da49fd3b6,retro-model-psp-go-4af82fe722bf,Negra,,,,,,,Yes,,,,
-retro-unit-psp-street-e1000-44d32343e9bd,retro-model-psp-street-e1000-ea64425bbb97,Negra,,,,,,,Yes,,,,
-retro-unit-ps-vita-pch-1000-c71494be9a1f,retro-model-ps-vita-pch-1000-5b95ca8ffe27,Negra,,,,,,,Yes,,,,
-retro-unit-ps-vita-pch-2000-c1208dcf55b9,retro-model-ps-vita-pch-2000-e8fd075c87eb,Negra,,,,,,,Yes,,,,
-retro-unit-neo-geo-pocket-color-53cfb979e031,retro-model-neo-geo-pocket-color-79629e3a651b,Carbono,,,,,,,Yes,,,,
-retro-unit-neo-geo-pocket-color-2fda355ad060,retro-model-neo-geo-pocket-color-79629e3a651b,Blanca platino,,,,,,,Yes,,,,
-retro-unit-wonderswan-8ea9cba29853,retro-model-wonderswan-80da54dc17c2,Azul translúcida,,,,,,,Yes,,,,
-retro-unit-wonderswan-color-63f99424d278,retro-model-wonderswan-color-b9224b0e24d2,Azul translúcida,,,,,,,Yes,,,,
-retro-unit-game-gear-01cb87ce1084,retro-model-game-gear-4e751c12ca8c,Negra,,,,,,,Yes,,,,
-retro-unit-game-boy-light-1ffb4ff2cd78,retro-model-game-boy-light-e7a52388df92,,,,,,,,No,,,,Solo Japón
+retro-unit-game-boy-5591bb56f56b,retro-model-game-boy-2e9a56d739e9,Gris,,EUR-ES,,,,,Yes,,,,
+retro-unit-game-boy-pocket-731647907733,retro-model-game-boy-pocket-8c0cedba2322,,,EUR-ES,,,,,Yes,,,,Con estuche transparente
+retro-unit-game-boy-color-e84a61d3c0f3,retro-model-game-boy-color-37fc4e8e6b5e,Gris,,EUR-ES,,,,,Yes,,,,Botones de colores: ¿carcasa personalizada?
+retro-unit-game-boy-advance-f1a6df8eb34a,retro-model-game-boy-advance-d8a7e2db8d23,Carcasa Super Famicom,,EUR-ES,,,,,Yes,,,,
+retro-unit-game-boy-advance-sp-32b5b0ab5dc5,retro-model-game-boy-advance-sp-18bee59e7d9d,,NES Classic Edition,EUR-ES,,,,,Yes,,,,
+retro-unit-game-boy-advance-sp-e588c6c73d72,retro-model-game-boy-advance-sp-18bee59e7d9d,Plateada,,EUR-ES,,,,,Yes,,,,Detrás en la foto: por confirmar
+retro-unit-game-boy-micro-d433097362bc,retro-model-game-boy-micro-965757fd6720,Azul,,EUR-ES,,,,,Yes,,,,
+retro-unit-nintendo-ds-d047b2dec39d,retro-model-nintendo-ds-42e6e4fa88a7,,,EUR-ES,,,,,Yes,,,,
+retro-unit-nintendo-ds-lite-ab42e7374f0d,retro-model-nintendo-ds-lite-77d9635d6c91,Negra,,EUR-ES,,,,,Yes,,,,
+retro-unit-nintendo-dsi-f0a33bae5324,retro-model-nintendo-dsi-760c2f298c37,Negra,,EUR-ES,,,,,Yes,,,,
+retro-unit-nintendo-dsi-xl-826e3066efca,retro-model-nintendo-dsi-xl-d2908e5fed71,Roja,Super Mario Bros. 25th Anniversary,EUR-ES,,,,,Yes,,,,
+retro-unit-nintendo-3ds-17f9dfc755f5,retro-model-nintendo-3ds-e83882db41bd,Negra,,EUR-ES,,,,,Yes,,,,
+retro-unit-nintendo-3ds-xl-65465fc010b2,retro-model-nintendo-3ds-xl-1c4c951090fc,Gris,,EUR-ES,,,,,Yes,,,,
+retro-unit-nintendo-2ds-f96843bb6b13,retro-model-nintendo-2ds-c86a59972b32,Gris y azul,,EUR-ES,,,,,Yes,,,,
+retro-unit-new-nintendo-2ds-xl-a7f0aafc080e,retro-model-new-nintendo-2ds-xl-6ecf231f9a80,Blanca,,EUR-ES,,,,,Yes,,,,
+retro-unit-psp-1000-046bcb8e974e,retro-model-psp-1000-9c3f2d0e2e97,Negra,,EUR-ES,,,,,Yes,,,,
+retro-unit-psp-2000-110fe258250b,retro-model-psp-2000-cc02360c5e7d,Negra,,EUR-ES,,,,,Yes,,,,
+retro-unit-psp-3000-c67eee68e192,retro-model-psp-3000-0288f4c75b7a,Negra,,EUR-ES,,,,,Yes,,,,
+retro-unit-psp-go-eb5da49fd3b6,retro-model-psp-go-4af82fe722bf,Negra,,EUR-ES,,,,,Yes,,,,
+retro-unit-psp-street-e1000-44d32343e9bd,retro-model-psp-street-e1000-ea64425bbb97,Negra,,EUR-ES,,,,,Yes,,,,
+retro-unit-ps-vita-pch-1000-c71494be9a1f,retro-model-ps-vita-pch-1000-5b95ca8ffe27,Negra,,EUR-ES,,,,,Yes,,,,
+retro-unit-ps-vita-pch-2000-c1208dcf55b9,retro-model-ps-vita-pch-2000-e8fd075c87eb,Negra,,EUR-ES,,,,,Yes,,,,
+retro-unit-neo-geo-pocket-color-53cfb979e031,retro-model-neo-geo-pocket-color-79629e3a651b,Carbono,,EUR-ES,,,,,Yes,,,,
+retro-unit-neo-geo-pocket-color-2fda355ad060,retro-model-neo-geo-pocket-6f4095cfdbc2,Blanca platino,,EUR-ES,,,,,Yes,,,,
+retro-unit-wonderswan-8ea9cba29853,retro-model-wonderswan-80da54dc17c2,Azul translúcida,,JPN,,,,,Yes,,,,
+retro-unit-wonderswan-color-63f99424d278,retro-model-wonderswan-color-b9224b0e24d2,Azul translúcida,,JPN,,,,,Yes,,,,
+retro-unit-game-gear-01cb87ce1084,retro-model-game-gear-4e751c12ca8c,Negra,,EUR-ES,,,,,Yes,,,,
+retro-unit-game-boy-light-1ffb4ff2cd78,retro-model-game-boy-light-e7a52388df92,,,JPN,,,,,Wish,,,,Solo Japón; también llamada Game Boy Pocket Light
 retro-unit-pokemon-mini-629239f45ee8,retro-model-pokemon-mini-f9dcb81726a3,,,,,,,,No,,,,
-retro-unit-new-nintendo-3ds-e5f046e986f2,retro-model-new-nintendo-3ds-fef442c87e9d,,,,,,,,No,,,,
-retro-unit-new-nintendo-3ds-xl-674c16a779bb,retro-model-new-nintendo-3ds-xl-a2710e67c898,,,,,,,,No,,,,
-retro-unit-pocketstation-4d51fbfaf6d8,retro-model-pocketstation-731c89c5f200,,,,,,,,No,,,,Solo Japón; también es tarjeta de memoria de PlayStation
-retro-unit-neo-geo-pocket-56c545dc2997,retro-model-neo-geo-pocket-6f4095cfdbc2,,,,,,,,Yes,,,,Solo Japón
+retro-unit-new-nintendo-3ds-e5f046e986f2,retro-model-new-nintendo-3ds-fef442c87e9d,,,EUR-ES,,,,,Yes,,,,
+retro-unit-new-nintendo-3ds-xl-674c16a779bb,retro-model-new-nintendo-3ds-xl-a2710e67c898,,,EUR-ES,,,,,Yes,,,,
 retro-unit-swancrystal-2e39d82434e7,retro-model-swancrystal-539fd164ece2,,,,,,,,No,,,,Solo Japón
 retro-unit-sega-nomad-d3ace7c7f41e,retro-model-sega-nomad-cca3c4e5d644,,,,,,,,No,,,,Solo Norteamérica
 retro-unit-atari-lynx-a76888c2e1de,retro-model-atari-lynx-2b097b35ba2f,,,,,,,,Wish,,,,
@@ -43,12 +41,7 @@ retro-unit-mega-duck-372b63f10cf8,retro-model-mega-duck-9d6d912ee875,,,,,,,,Wish
 retro-unit-gamate-6a61c6cd270b,retro-model-gamate-353bca489c1d,,,,,,,,No,,,,
 retro-unit-watara-supervision-4667bd86d08a,retro-model-watara-supervision-5c2c1610baba,,,,,,,,No,,,,
 retro-unit-game-master-bd869017fa87,retro-model-game-master-5590c21cd62e,,,,,,,,No,,,,
-retro-unit-game-com-6d0b710ee198,retro-model-game-com-e16ff193c00e,,,,,,,,No,,,,
-retro-unit-game-com-pocket-pro-47494e1f7a11,retro-model-game-com-pocket-pro-c1fc836cbbb4,,,,,,,,No,,,,
 retro-unit-microvision-ce970dad63d8,retro-model-microvision-47f3c8459769,,,,,,,,No,,,,Primera portátil de cartuchos
-retro-unit-game-pocket-computer-903675da222c,retro-model-game-pocket-computer-de971c7450a0,,,,,,,,No,,,,Solo Japón
 retro-unit-n-gage-6402b5fc6970,retro-model-n-gage-632121ee235a,,,,,,,,No,,,,Teléfono y consola
 retro-unit-n-gage-qd-595ee379eeab,retro-model-n-gage-qd-437fe9b89bad,,,,,,,,No,,,,Teléfono y consola
-retro-unit-gp32-05ca323ec976,retro-model-gp32-e8ac3097cf05,,,,,,,,No,,,,
-retro-unit-tapwave-zodiac-8ab002afbfb8,retro-model-tapwave-zodiac-c14d4d87441f,,,,,,,,No,,,,
-retro-unit-gizmondo-ac3eb612f274,retro-model-gizmondo-90bdb5b37950,,,,,,,,No,,,,
+retro-unit-new-nintendo-2ds-ll-1d3100a069fd,retro-model-new-nintendo-2ds-ll-54e28cf04943,,,JPN,,,,,Wish,,,,Versión japonesa de la New Nintendo 2DS XL

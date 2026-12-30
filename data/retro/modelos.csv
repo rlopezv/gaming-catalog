@@ -28,7 +28,6 @@ retro-model-game-boy-light-e7a52388df92,Game Boy,Game Boy Light,Nintendo,MGB-101
 retro-model-pokemon-mini-f9dcb81726a3,Pokémon mini,Pokémon mini,Nintendo,MIN-001,2001,LCD 96×64,Cartucho,0
 retro-model-new-nintendo-3ds-fef442c87e9d,Nintendo 3DS,New Nintendo 3DS,Nintendo,KTR-001,2014,"3,88"" 800×240 3D; 3,33"" 320×240 táctil",Tarjeta 3DS/DS; microSD,0
 retro-model-new-nintendo-3ds-xl-a2710e67c898,Nintendo 3DS,New Nintendo 3DS XL,Nintendo,RED-001,2014,"4,88"" 800×240 3D; 4,18"" 320×240 táctil",Tarjeta 3DS/DS; microSD,0
-retro-model-pocketstation-731c89c5f200,PocketStation,PocketStation,Sony,SCPH-4000,1999,LCD 32×32,Descarga desde PlayStation,0
 retro-model-neo-geo-pocket-6f4095cfdbc2,Neo Geo Pocket,Neo Geo Pocket,SNK,,1998,LCD 160×152 (monocromo),Cartucho,0
 retro-model-swancrystal-539fd164ece2,WonderSwan,SwanCrystal,Bandai,,2002,TFT 224×144,Cartucho,0
 retro-model-sega-nomad-cca3c4e5d644,Sega Nomad,Sega Nomad,Sega,,1995,"LCD 3,25"" 320×224",Cartucho Mega Drive,0
@@ -41,12 +40,7 @@ retro-model-mega-duck-9d6d912ee875,Mega Duck,Mega Duck,Welback Holdings,,1993,LC
 retro-model-gamate-353bca489c1d,Gamate,Gamate,Bit Corporation,,1990,LCD 160×152 (4 tonos),Cartucho,0
 retro-model-watara-supervision-5c2c1610baba,Watara Supervision,Watara Supervision,Watara,,1992,LCD 160×160 (4 tonos),Cartucho,0
 retro-model-game-master-5590c21cd62e,Game Master,Game Master,Hartung,,1990,LCD 64×64,Cartucho,0
-retro-model-game-com-e16ff193c00e,Game.com,Game.com,Tiger Electronics,,1997,LCD táctil 200×160,Cartucho,0
-retro-model-game-com-pocket-pro-c1fc836cbbb4,Game.com,Game.com Pocket Pro,Tiger Electronics,,1999,LCD táctil 200×160,Cartucho,0
 retro-model-microvision-47f3c8459769,Microvision,Microvision,Milton Bradley,,1979,LCD 16×16,Cartucho,0
-retro-model-game-pocket-computer-de971c7450a0,Game Pocket Computer,Game Pocket Computer,Epoch,,1984,LCD 75×64,Integrado; cartucho,
 retro-model-n-gage-632121ee235a,N-Gage,N-Gage,Nokia,,2003,"TFT 2,1"" 176×208",MMC,0
 retro-model-n-gage-qd-437fe9b89bad,N-Gage,N-Gage QD,Nokia,,2004,"TFT 2,1"" 176×208",MMC,0
-retro-model-gp32-e8ac3097cf05,GP32,GP32,Game Park,,2001,"TFT 3,5"" 320×240",SmartMedia,0
-retro-model-tapwave-zodiac-c14d4d87441f,Tapwave Zodiac,Tapwave Zodiac,Tapwave,,2003,"TFT 3,8"" 480×320 táctil",SD,0
-retro-model-gizmondo-90bdb5b37950,Gizmondo,Gizmondo,Tiger Telematics,,2005,"TFT 2,8"" 320×240",SD,0
+retro-model-new-nintendo-2ds-ll-54e28cf04943,Nintendo 3DS,New Nintendo 2DS LL,Nintendo,JAN-001,2017,"4,88"" 400×240; 4,18"" 320×240 táctil",Tarjeta 3DS/DS; microSD,0
