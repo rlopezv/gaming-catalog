@@ -1,63 +1,190 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
 # My Arcade
 
-7 consolas · 0 cartuchos · 0 juegos · 32 deseos
+7 consolas · 0 cartuchos · 130 juegos · 0 deseos
+
+## Gamestation
+
+| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Atari Gamestation Go | My Arcade | DGUNL-7065 | 2025 |  |  |  |  |  |  |  |
+| Atari Gamestation Mega | My Arcade | DGUNL-7038 | 2026 |  |  |  |  |  |  |  |
+| Gamestation Retro Go | My Arcade | DGUNL-7154 | 2026 |  |  |  |  |  |  |  |
+| Atari Gamestation Pro | My Arcade | DGUNL-7012 |  |  |  |  |  |  |  | 200 |
+| Gamestation Retro Mega Player | My Arcade | DGUNL-7156 |  |  |  |  |  |  |  |  |
+| Gamestation Retro Pro | My Arcade | DGUNL-7155 |  |  |  |  |  |  |  |  |
+| Gamestation Wireless HD Data East + Jaleco | My Arcade | DGUNL-4144 |  |  |  |  |  |  |  |  |
+
+## Joystick Player
+
+| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Joystick Player: Galaga | My Arcade | DGUNL-7000 | 2023 |  |  |  |  |  |  |  |
+| Joystick Player: Ms. Pac-Man | My Arcade | DGUNL-7074 | 2024 |  |  |  |  |  |  |  |
+| Joystick Player: Pac-Man | My Arcade | DGUNL-7073 | 2024 |  |  |  |  |  |  |  |
+| Joystick Player: Sonic the Hedgehog | My Arcade | DGUNL-7157 |  |  |  |  |  |  |  |  |
+| Joystick Player: Space Invaders | My Arcade | DGUNL-7007 |  |  |  |  |  |  |  |  |
+
+## Jukebox Player
+
+| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Jukebox Player: Namco Legendary Mega | My Arcade | DGUNL-7230 |  |  |  |  |  |  |  |  |
+| Jukebox Player: Pac-Man | My Arcade | DGUNL-7219 |  |  |  |  |  |  |  |  |
+
+## Mega Player
+
+| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Mega Player: Pac-Man 45th Anniversary | My Arcade | DGUNL-7241 |  |  |  |  |  |  |  |  |
 
 ## Micro Player
 
-| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Integrados |
-|---|---|---|---|---|---|---|---|---|---|
-| Micro Player: Galaxian | My Arcade |  |  |  |  |  |  |  |  |
-| Micro Player: Space Invaders | My Arcade |  |  |  |  |  |  |  |  |
-| Micro Player: Street Fighter II. Champion Edition | My Arcade |  |  |  |  |  |  |  |  |
+| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Micro Player: Dig Dug | My Arcade | DGUNL-3221 | 2018 |  |  |  |  |  |  | 1 |
+| Micro Player: Galaga | My Arcade | DGUNL-3222 | 2018 |  |  |  |  |  |  | 1 |
+| Micro Player: Galaxian | My Arcade | DGUNL-3223 | 2018 | LCD 2,75" |  |  |  |  |  | <details><summary>1</summary>Galaxian</details> |
+| Micro Player: Mappy | My Arcade | DGUNL-3224 | 2018 |  |  |  |  |  |  | 1 |
+| Micro Player: Pac-Man | My Arcade | DGUNL-3220 | 2018 |  |  |  |  |  |  | 1 |
+| Micro Player: Ms. Pac-Man | My Arcade | DGUNL-3230 | 2019 |  |  |  |  |  |  | 1 |
+| Micro Player: Rolling Thunder | My Arcade | DGUNL-3225 | 2019 |  |  |  |  |  |  | 1 |
+| Micro Player: Pac-Man 40th Anniversary | My Arcade | DGUNL-3290 | 2020 |  |  |  |  |  |  | 1 |
+| Micro Player: All-Star Arena | My Arcade | DGUNL-4125 |  |  |  |  |  |  |  | 7 |
+| Micro Player: All-Star Stadium | My Arcade | DGUNL-4126 |  |  |  |  |  |  |  | 7 |
+| Micro Player: Bad Dudes | My Arcade |  |  |  |  |  |  |  |  |  |
+| Micro Player: Bubble Bobble | My Arcade | DGUNL-3241 |  |  |  |  |  |  |  |  |
+| Micro Player: BurgerTime | My Arcade |  |  |  |  |  |  |  |  |  |
+| Micro Player: Caveman Ninja | My Arcade |  |  |  |  |  |  |  |  |  |
+| Micro Player: Data East Hits | My Arcade | DGUNL-4124 |  |  |  |  |  |  |  |  |
+| Micro Player: Elevator Action | My Arcade | DGUNL-3240 |  |  |  |  |  |  |  |  |
+| Micro Player: Heavy Barrel | My Arcade | DGUNL-3205 |  |  |  |  |  |  |  |  |
+| Micro Player: Karate Champ | My Arcade |  |  |  |  |  |  |  |  |  |
+| Micro Player: Space Invaders | My Arcade | DGUNL-3279 |  | LCD 2,75" (pantalla reflejada) |  |  |  |  |  | <details><summary>1</summary>Space Invaders</details> |
+| Micro Player: Street Fighter II. Champion Edition | My Arcade | DGUNL-3283 |  | LCD 2,75" |  |  |  |  |  | <details><summary>1</summary>Street Fighter II: Champion Edition</details> |
+
+## Micro Player Max
+
+| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Micro Player Max: Namco Legendary | My Arcade |  | 2026 |  |  |  |  |  |  |  |
 
 ## Micro Player Pro
 
-| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Integrados |
-|---|---|---|---|---|---|---|---|---|---|
-| Micro Player Pro: Atari | My Arcade |  |  |  |  |  |  |  |  |
-| Micro Player Pro: Mega Man | My Arcade |  |  |  |  |  |  |  |  |
-| Micro Player Pro: Pac-Man | My Arcade |  |  |  |  |  |  |  |  |
+| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Micro Player Pro: Atari | My Arcade | DGUNL-7013 | 2023 | LCD 2,75" |  |  |  |  |  | 100 |
+| Micro Player Pro: Galaga | My Arcade | DGUNL-4195 | 2023 |  |  |  |  |  |  | 2 |
+| Micro Player Pro: Mega Man | My Arcade | DGUNL-4189 | 2023 | LCD 2,75" |  |  |  |  |  | <details><summary>6</summary>Mega Man<br>Mega Man 2<br>Mega Man 3<br>Mega Man 4<br>Mega Man 5<br>Mega Man 6</details> |
+| Micro Player Pro: Ms. Pac-Man | My Arcade | DGUNL-7009 | 2023 |  |  |  |  |  |  |  |
+| Micro Player Pro: Pac-Man | My Arcade | DGUNL-4194 | 2023 | LCD 2,75" vertical |  |  |  |  |  | <details><summary>1</summary>Pac-Man</details> |
+| Micro Player Pro: Dig Dug | My Arcade | DGUNL-7235 |  |  |  |  |  |  |  |  |
+| Micro Player Pro: Space Invaders | My Arcade | DGUNL-7004 |  |  |  |  |  |  |  |  |
+| Micro Player Pro: Super Street Fighter II | My Arcade | DGUNL-4185 |  |  |  |  |  |  |  |  |
+| Micro Player Pro: Tetris | My Arcade | DGUNL-7025 |  |  |  |  |  |  |  |  |
+
+## Mighty Player
+
+| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Mighty Player: Pac-Man 45th Anniversary | My Arcade | DGUNL-7164 | 2025 |  |  |  |  |  |  |  |
+| Mighty Player: Sonic the Hedgehog | My Arcade | DGUNL-7158 |  |  |  |  |  |  |  |  |
 
 ## Mini Player
 
-| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Integrados |
-|---|---|---|---|---|---|---|---|---|---|
-| Mini Player: Namco Museum | My Arcade |  |  |  |  |  |  |  |  |
+| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Mini Player: Data East Classics | My Arcade |  | 2018 |  |  |  |  |  |  | 34 |
+| Mini Player: Namco Museum | My Arcade | DGUNL-3226 | 2019 | LCD 16:9 vertical |  |  |  |  |  | <details><summary>20</summary>Pac-Man<br>Pac-Mania<br>Pac-Panic<br>Pac-Man 2: The New Adventures<br>Galaxian<br>Galaga<br>Dig Dug<br>Xevious<br>Mappy<br>The Tower of Druaga<br>Dig Dug II<br>Sky Kid<br>Battle City<br>Rolling Thunder<br>Dragon Spirit<br>Splatterhouse<br>Phelios<br>Rolling Thunder 2<br>Splatterhouse 2<br>Rolling Thunder 3</details> |
+| Mini Player: Namco Legendary | My Arcade | DGUNL-7242 |  |  |  |  |  |  |  |  |
 
-## Deseos
+## Nano Player
 
-| Qué | Estado | Tienda |
-|---|---|---|
-| Micro Player Pro: Tetris | Deseado |  |
-| Micro Player Pro: Galaga | Deseado |  |
-| Micro Player Pro: Ms. Pac-Man | Deseado |  |
-| Micro Player Pro: Bubble Bobble | Deseado |  |
-| Micro Player Pro: Space Invaders | Deseado |  |
-| Micro Player Pro: Street Fighter II | Deseado |  |
-| Micro Player Pro: Data East Hits | Deseado |  |
-| Micro Player: BurgerTime | Deseado |  |
-| Micro Player: Dig Dug | Deseado |  |
-| Micro Player: Heavy Barrel | Deseado |  |
-| Micro Player: Caveman Ninja | Deseado |  |
-| Micro Player: Karate Champ | Deseado |  |
-| Micro Player: Elevator Action | Deseado |  |
-| Micro Player: Bad Dudes | Deseado |  |
-| Nano Player Pro: Tetris | Deseado |  |
-| Nano Player Pro: Atari | Deseado |  |
-| Nano Player Pro: Pac-Man | Deseado |  |
-| Nano Player Pro: Galaga | Deseado |  |
-| Nano Player Pro: Ms. Pac-Man | Deseado |  |
-| Nano Player Pro: Mega Man | Deseado |  |
-| Nano Player Pro: Space Invaders | Deseado |  |
-| Nano Player Pro: Street Fighter II | Deseado |  |
-| Arcade Classics: Tetris | Deseado |  |
-| Arcade Classics: Pac-Man | Deseado |  |
-| Arcade Classics: Ms. Pac-Man | Deseado |  |
-| Tiny Arcade: Dig Dug | Deseado |  |
-| Tiny Arcade: Galaxian | Deseado |  |
-| Tiny Arcade: Tetris | Deseado |  |
-| Tiny Arcade: Pac-Man | Deseado |  |
-| Tiny Arcade: Ms. Pac-Man | Deseado |  |
-| Tiny Arcade: TMNT | Deseado |  |
-| Tiny Arcade: Space Invaders | Deseado |  |
+| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Nano Player: All-Star Arena | My Arcade | DGUNL-4122 |  |  |  |  |  |  |  | 7 |
+| Nano Player: All-Star Stadium | My Arcade | DGUNL-4123 |  |  |  |  |  |  |  | 7 |
+| Nano Player: Data East Hits | My Arcade | DGUNL-4121 |  |  |  |  |  |  |  |  |
+
+## Nano Player Pro
+
+| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Nano Player Pro: Galaga | My Arcade | DGUNL-4197 | 2023 |  |  |  |  |  |  | 2 |
+| Nano Player Pro: Ms. Pac-Man | My Arcade | DGUNL-7023 | 2023 |  |  |  |  |  |  |  |
+| Nano Player Pro: Pac-Man | My Arcade | DGUNL-4196 | 2023 |  |  |  |  |  |  |  |
+| Nano Player Pro: Atari | My Arcade | DGUNL-7014 |  |  |  |  |  |  |  |  |
+| Nano Player Pro: Mega Man | My Arcade | DGUNL-4188 |  |  |  |  |  |  |  |  |
+| Nano Player Pro: Space Invaders | My Arcade | DGUNL-7005 |  |  |  |  |  |  |  |  |
+| Nano Player Pro: Super Street Fighter II | My Arcade | DGUNL-4184 |  |  |  |  |  |  |  |  |
+| Nano Player Pro: Tetris | My Arcade | DGUNL-7026 |  |  |  |  |  |  |  |  |
+
+## Pico Player
+
+| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Pico Player: All-Star Arena | My Arcade |  |  |  |  |  |  |  |  |  |
+| Pico Player: All-Star Stadium | My Arcade |  |  |  |  |  |  |  |  |  |
+| Pico Player: Data East Hits | My Arcade |  |  |  |  |  |  |  |  |  |
+
+## Pixel Pocket
+
+| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Pixel Pocket: Tetris | My Arcade | DGUNL-7083 |  |  |  |  |  |  |  |  |
+
+## Pixel Pocket Pro
+
+| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Pixel Pocket Pro: Galaga | My Arcade | DGUNL-7132 | 2025 |  |  |  |  |  |  |  |
+| Pixel Pocket Pro: Ms. Pac-Man | My Arcade | DGUNL-7131 | 2025 |  |  |  |  |  |  |  |
+| Pixel Pocket Pro: Pac-Man | My Arcade | DGUNL-7130 | 2025 |  |  |  |  |  |  |  |
+| Pixel Pocket Pro: Atari | My Arcade | DGUNL-7134 |  |  |  |  |  |  |  |  |
+| Pixel Pocket Pro: Data East | My Arcade | DGUNL-7138 |  |  |  |  |  |  |  |  |
+| Pixel Pocket Pro: Mega Man | My Arcade | DGUNL-7140 |  |  |  |  |  |  |  |  |
+| Pixel Pocket Pro: Space Invaders | My Arcade | DGUNL-7133 |  |  |  |  |  |  |  |  |
+| Pixel Pocket Pro: Tetris | My Arcade | DGUNL-7139 |  |  |  |  |  |  |  |  |
+
+## Pocket Player
+
+| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Pocket Player: Pac-Man | My Arcade | DGUNL-3227 | 2018 |  |  |  |  |  |  |  |
+| Pocket Player: Dig Dug | My Arcade | DGUNL-3243 | 2019 |  |  |  |  |  |  |  |
+| Pocket Player: Galaga | My Arcade | DGUNL-3244 | 2019 |  |  |  |  |  |  |  |
+| Pocket Player: Ms. Pac-Man | My Arcade | DGUNL-3242 | 2019 |  |  |  |  |  |  |  |
+| Pocket Player: All-Star Arena | My Arcade | DGUNL-4128 |  |  |  |  |  |  |  | 307 |
+| Pocket Player: All-Star Stadium | My Arcade | DGUNL-4129 |  |  |  |  |  |  |  | 307 |
+| Pocket Player: Bases Loaded | My Arcade |  |  |  |  |  |  |  |  |  |
+| Pocket Player: Bubble Bobble | My Arcade | DGUNL-3248 |  |  |  |  |  |  |  | 3 |
+| Pocket Player: Contra | My Arcade |  |  |  |  |  |  |  |  |  |
+| Pocket Player: Data East Hits | My Arcade | DGUNL-4127 |  |  |  |  |  |  |  |  |
+| Pocket Player: Don Doko Don | My Arcade |  |  |  |  |  |  |  |  |  |
+
+## Pocket Player Max
+
+| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Pocket Player Max: Pac-Man 45th Anniversary | My Arcade | DGUNL-7165 | 2025 |  |  |  |  |  |  |  |
+| Pocket Player Max: Pole Position | My Arcade | DGUNL-7035 | 2025 |  |  |  |  |  |  |  |
+
+## Pocket Player Pro
+
+| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Pocket Player Pro: Galaga | My Arcade | DGUNL-4199 | 2023 |  |  |  |  |  |  |  |
+| Pocket Player Pro: Ms. Pac-Man | My Arcade | DGUNL-7010 | 2023 |  |  |  |  |  |  |  |
+| Pocket Player Pro: Pac-Man | My Arcade | DGUNL-4198 | 2023 |  |  |  |  |  |  |  |
+| Pocket Player Pro: Atari | My Arcade | DGUNL-7015 |  |  |  |  |  |  |  |  |
+| Pocket Player Pro: Dig Dug | My Arcade | DGUNL-7236 |  |  |  |  |  |  |  |  |
+| Pocket Player Pro: Mega Man | My Arcade | DGUNL-4191 |  |  |  |  |  |  |  |  |
+| Pocket Player Pro: Space Invaders | My Arcade | DGUNL-7006 |  |  |  |  |  |  |  |  |
+| Pocket Player Pro: Super Street Fighter II | My Arcade | DGUNL-4187 |  |  |  |  |  |  |  |  |
+| Pocket Player Pro: Tetris | My Arcade | DGUNL-7028 |  |  |  |  |  |  |  |  |
+
+## Racing Player
+
+| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Racing Player: Pole Position | My Arcade | DGUNL-7022 | 2024 |  |  |  |  |  |  | 2 |

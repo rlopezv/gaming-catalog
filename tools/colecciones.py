@@ -12,8 +12,9 @@ Cada catálogo es una carpeta de ``data/`` (``retro``, ``evercade``,
 - ``contenido.csv``: los juegos que contiene un modelo (integrados) o un juego
   (recopilatorio, cartucho con varios juegos).
 
-``owned`` dice si se tiene (``Yes``) o es un deseo (``No``); un deseo puede
-estar reservado o comprado (``status``) con su ``store``, como la wishlist.
+``owned`` dice si se tiene (``Yes``), si es un deseo (``Wish``) o si ni se
+tiene ni se busca (``No``: sirve para tener la serie completa). Solo un deseo
+puede estar reservado o comprado (``status``) con su ``store``, como la wishlist.
 
 Este módulo valida los catálogos, genera su página Markdown y crea IDs:
 
@@ -107,8 +108,8 @@ def validate(data_dir: Path = DATA):
                     v = text(row.get(field))
                     if v and v != ND and not v.isdigit():
                         errors.append(f"{where}: {field} «{v}» no es un número")
-                if "owned" in row and text(row["owned"]) == "Yes" and text(row.get("status")):
-                    errors.append(f"{where}: lo que ya se tiene no lleva status")
+                if "owned" in row and text(row["owned"]) != "Wish" and text(row.get("status")):
+                    errors.append(f"{where}: lo que no es un deseo no lleva status")
             keys[name] = {text(r[table["key"]]) for r in tables[name]} if not isinstance(table["key"], list) else set()
         for line, row in enumerate(tables["consolas"], start=2):
             if text(row["model_id"]) not in keys["modelos"]:
@@ -156,6 +157,14 @@ def details(titles) -> str:
     return f"<details><summary>{len(titles)}</summary>{'<br>'.join(md(t) for t in titles)}</details>"
 
 
+def wished(item: dict) -> str:
+    """Columna «Deseado»: Sí, Reservado o Comprado (y la tienda) si es un deseo; si no, vacía."""
+    if item["owned"] != "Wish":
+        return ""
+    state = STATUS.get(item["status"], "Sí")
+    return f"{state} ({item['store']})" if item["store"] else state
+
+
 def render(catalog: str, header: str, data_dir: Path = DATA) -> tuple[str, dict]:
     """Página Markdown de un catálogo y sus cifras (sin notas)."""
     spec = schema(data_dir)
@@ -166,7 +175,7 @@ def render(catalog: str, header: str, data_dir: Path = DATA) -> tuple[str, dict]
         content.setdefault(c["parent_id"], []).append(c["title"])
     units = [u for u in tables["consolas"] if u["owned"] == "Yes"]
     games = [g for g in tables["juegos"] if g["owned"] == "Yes"]
-    wishes = [u for u in tables["consolas"] if u["owned"] == "No"] + [g for g in tables["juegos"] if g["owned"] == "No"]
+    wishes = [r for r in tables["consolas"] + tables["juegos"] if r["owned"] == "Wish"]
     def number(value) -> int:
         return int(value) if text(value).isdigit() else 0
 
@@ -177,40 +186,37 @@ def render(catalog: str, header: str, data_dir: Path = DATA) -> tuple[str, dict]
 
     lines = [header, f"# {spec['catalogs'][catalog]}", "",
              f"{len(units)} consolas · {len(games)} cartuchos · {titles} juegos · {len(wishes)} deseos", ""]
-    families = sorted({models[u["model_id"]]["family"] for u in units if u["model_id"] in models} |
-                      {g["family"] for g in games}, key=str.casefold)
+    all_units, all_games = tables["consolas"], tables["juegos"]
+    families = sorted({models[u["model_id"]]["family"] for u in all_units if u["model_id"] in models} |
+                      {g["family"] for g in all_games}, key=str.casefold)
     for family in families:
         lines += [f"## {md(family)}", ""]
-        fam_units = sorted((u for u in units if models.get(u["model_id"], {}).get("family") == family),
+        fam_units = sorted((u for u in all_units if models.get(u["model_id"], {}).get("family") == family),
                            key=lambda u: (models[u["model_id"]]["release_year"] or "9999", models[u["model_id"]]["model"].casefold()))
         if fam_units:
-            lines += ["| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Integrados |",
-                      "|---|---|---|---|---|---|---|---|---|---|"]
+            lines += ["| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |",
+                      "|---|---|---|---|---|---|---|---|---|---|---|"]
             for u in fam_units:
                 m = models[u["model_id"]]
                 builtin = details(content.get(m["model_id"], [])) or text(m["builtin_games_count"])
                 lines.append(row(m["model"], m["manufacturer"], m["model_number"], m["release_year"], m["resolution"],
-                                 u["color"], u["edition"], u["region"], COMPLETE.get(u["complete"], u["complete"]), builtin))
+                                 u["color"], u["edition"], u["region"], COMPLETE.get(u["complete"], u["complete"]), wished(u),
+                                 builtin))
             lines.append("")
-        fam_games = [g for g in games if g["family"] == family]
+        fam_games = [g for g in all_games if g["family"] == family]
         for line_name in sorted({g["line"] for g in fam_games}, key=str.casefold):
             subset = sorted((g for g in fam_games if g["line"] == line_name),
                             key=lambda g: (int(g["number"]) if g["number"].isdigit() else 9999, g["title"].casefold()))
             if line_name:
                 lines += [f"### {md(line_name)}", ""]
-            lines += ["| Nº | Título | Edición | Región | Salida | Juegos | Estado |", "|--:|---|---|---|---|---|---|"]
+            lines += ["| Nº | Título | Edición | Región | Salida | Juegos | Estado | Deseado |",
+                      "|--:|---|---|---|---|---|---|---|"]
             for g in subset:
                 inside = details(content.get(g["game_id"], [])) or text(g["games_count"])
                 title = g["title"] + (" (Legacy)" if g["legacy"] == "Yes" else "")
                 lines.append(row(g["number"], title, g["edition"], g["region"], g["release_date"], inside,
-                                 COMPLETE.get(g["complete"], g["complete"])))
+                                 COMPLETE.get(g["complete"], g["complete"]), wished(g)))
             lines.append("")
-    if wishes:
-        lines += ["## Deseos", "", "| Qué | Estado | Tienda |", "|---|---|---|"]
-        for w in wishes:
-            name = models[w["model_id"]]["model"] if "model_id" in w and w["model_id"] in models else w.get("title", "")
-            lines.append(row(name, STATUS.get(w["status"], "Deseado"), w["store"]))
-        lines.append("")
     return "\n".join(lines), counts
 
 

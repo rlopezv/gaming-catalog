@@ -1,40 +1,97 @@
 model_id,family,model,manufacturer,model_number,release_year,resolution,media,builtin_games_count
-myarcade-model-micro-player-pro-tetris-332efc2b271f,Micro Player Pro,Micro Player Pro: Tetris,My Arcade,,,,,
-myarcade-model-micro-player-pro-atari-e21c612404e0,Micro Player Pro,Micro Player Pro: Atari,My Arcade,,,,,
-myarcade-model-micro-player-pro-pac-man-ccee84193cf7,Micro Player Pro,Micro Player Pro: Pac-Man,My Arcade,,,,,
-myarcade-model-micro-player-pro-galaga-92e5c76a231a,Micro Player Pro,Micro Player Pro: Galaga,My Arcade,,,,,
-myarcade-model-micro-player-pro-ms-pac-man-a175712249f6,Micro Player Pro,Micro Player Pro: Ms. Pac-Man,My Arcade,,,,,
-myarcade-model-micro-player-pro-mega-man-67264389db73,Micro Player Pro,Micro Player Pro: Mega Man,My Arcade,,,,,
-myarcade-model-micro-player-pro-bubble-bobble-ada1226ce905,Micro Player Pro,Micro Player Pro: Bubble Bobble,My Arcade,,,,,
-myarcade-model-micro-player-pro-space-invaders-b1de1cbafe07,Micro Player Pro,Micro Player Pro: Space Invaders,My Arcade,,,,,
-myarcade-model-micro-player-pro-street-fighter-ii-f6ce0b03bf5b,Micro Player Pro,Micro Player Pro: Street Fighter II,My Arcade,,,,,
-myarcade-model-micro-player-pro-data-east-hits-c2c77c723356,Micro Player Pro,Micro Player Pro: Data East Hits,My Arcade,,,,,
-myarcade-model-micro-player-burgertime-274b89815b65,Micro Player,Micro Player: BurgerTime,My Arcade,,,,,
-myarcade-model-micro-player-space-invaders-d8c9c47195c4,Micro Player,Micro Player: Space Invaders,My Arcade,,,,,
-myarcade-model-micro-player-street-fighter-ii-champ-152fd1b09b36,Micro Player,Micro Player: Street Fighter II. Champion Edition,My Arcade,,,,,
-myarcade-model-micro-player-dig-dug-1cb16b938cdb,Micro Player,Micro Player: Dig Dug,My Arcade,,,,,
-myarcade-model-micro-player-heavy-barrel-a70d8b9a56c5,Micro Player,Micro Player: Heavy Barrel,My Arcade,,,,,
-myarcade-model-micro-player-galaxian-7a4cd39a4953,Micro Player,Micro Player: Galaxian,My Arcade,,,,,
-myarcade-model-micro-player-caveman-ninja-0b5064cd6bb7,Micro Player,Micro Player: Caveman Ninja,My Arcade,,,,,
-myarcade-model-micro-player-karate-champ-2dc95a1851b1,Micro Player,Micro Player: Karate Champ,My Arcade,,,,,
-myarcade-model-micro-player-elevator-action-afb6b5df6463,Micro Player,Micro Player: Elevator Action,My Arcade,,,,,
-myarcade-model-micro-player-bad-dudes-086f60751293,Micro Player,Micro Player: Bad Dudes,My Arcade,,,,,
-myarcade-model-nano-player-pro-tetris-d414bd6215bd,Nano Player Pro,Nano Player Pro: Tetris,My Arcade,,,,,
-myarcade-model-nano-player-pro-atari-445f11947a5d,Nano Player Pro,Nano Player Pro: Atari,My Arcade,,,,,
-myarcade-model-nano-player-pro-pac-man-d7e34323edc8,Nano Player Pro,Nano Player Pro: Pac-Man,My Arcade,,,,,
-myarcade-model-nano-player-pro-galaga-06b158214ef2,Nano Player Pro,Nano Player Pro: Galaga,My Arcade,,,,,
-myarcade-model-nano-player-pro-ms-pac-man-7f6b90a23d1a,Nano Player Pro,Nano Player Pro: Ms. Pac-Man,My Arcade,,,,,
-myarcade-model-nano-player-pro-mega-man-9515a9f132b4,Nano Player Pro,Nano Player Pro: Mega Man,My Arcade,,,,,
-myarcade-model-nano-player-pro-space-invaders-0d4b35ff235f,Nano Player Pro,Nano Player Pro: Space Invaders,My Arcade,,,,,
-myarcade-model-nano-player-pro-street-fighter-ii-4275cd6728dc,Nano Player Pro,Nano Player Pro: Street Fighter II,My Arcade,,,,,
-myarcade-model-mini-player-namco-museum-f75436c19a79,Mini Player,Mini Player: Namco Museum,My Arcade,,,,,
-myarcade-model-arcade-classics-tetris-e1340014fdd3,Arcade Classics,Arcade Classics: Tetris,Basic Fun,,,,,
-myarcade-model-arcade-classics-pac-man-44fa761cea8d,Arcade Classics,Arcade Classics: Pac-Man,Basic Fun,,,,,
-myarcade-model-arcade-classics-ms-pac-man-d5035c2bda3d,Arcade Classics,Arcade Classics: Ms. Pac-Man,Basic Fun,,,,,
-myarcade-model-tiny-arcade-dig-dug-8e49dea06469,Tiny Arcade,Tiny Arcade: Dig Dug,Super Impulse,,,,,
-myarcade-model-tiny-arcade-galaxian-ed8228f5cbc3,Tiny Arcade,Tiny Arcade: Galaxian,Super Impulse,,,,,
-myarcade-model-tiny-arcade-tetris-f21fcd48343a,Tiny Arcade,Tiny Arcade: Tetris,Super Impulse,,,,,
-myarcade-model-tiny-arcade-pac-man-fa4d41ec47da,Tiny Arcade,Tiny Arcade: Pac-Man,Super Impulse,,,,,
-myarcade-model-tiny-arcade-ms-pac-man-f63ec3a6fd0b,Tiny Arcade,Tiny Arcade: Ms. Pac-Man,Super Impulse,,,,,
-myarcade-model-tiny-arcade-tmnt-6304a115e993,Tiny Arcade,Tiny Arcade: TMNT,Super Impulse,,,,,
-myarcade-model-tiny-arcade-space-invaders-a61c9d9fe21c,Tiny Arcade,Tiny Arcade: Space Invaders,Super Impulse,,,,,
+myarcade-model-atari-gamestation-go-3114e112a1e8,Gamestation,Atari Gamestation Go,My Arcade,DGUNL-7065,2025,,Integrado,
+myarcade-model-atari-gamestation-mega-da497acd67d8,Gamestation,Atari Gamestation Mega,My Arcade,DGUNL-7038,2026,,Integrado,
+myarcade-model-atari-gamestation-pro-54f9b840e41c,Gamestation,Atari Gamestation Pro,My Arcade,DGUNL-7012,,,Integrado,200
+myarcade-model-gamestation-retro-go-6a5c58ceb8d8,Gamestation,Gamestation Retro Go,My Arcade,DGUNL-7154,2026,,Integrado,
+myarcade-model-gamestation-retro-mega-player-3ded9582dd2a,Gamestation,Gamestation Retro Mega Player,My Arcade,DGUNL-7156,,,Integrado,
+myarcade-model-gamestation-retro-pro-017b3f40ce3a,Gamestation,Gamestation Retro Pro,My Arcade,DGUNL-7155,,,Integrado,
+myarcade-model-gamestation-wireless-hd-data-east-ja-93c72512deb7,Gamestation,Gamestation Wireless HD Data East + Jaleco,My Arcade,DGUNL-4144,,,Integrado,
+myarcade-model-joystick-player-galaga-1467144f6a1c,Joystick Player,Joystick Player: Galaga,My Arcade,DGUNL-7000,2023,,Integrado,
+myarcade-model-joystick-player-ms-pac-man-ddd635464769,Joystick Player,Joystick Player: Ms. Pac-Man,My Arcade,DGUNL-7074,2024,,Integrado,
+myarcade-model-joystick-player-pac-man-f2f5615f1ead,Joystick Player,Joystick Player: Pac-Man,My Arcade,DGUNL-7073,2024,,Integrado,
+myarcade-model-joystick-player-sonic-the-hedgehog-aea2ef1ebe56,Joystick Player,Joystick Player: Sonic the Hedgehog,My Arcade,DGUNL-7157,,,Integrado,
+myarcade-model-joystick-player-space-invaders-39c1869ab8db,Joystick Player,Joystick Player: Space Invaders,My Arcade,DGUNL-7007,,,Integrado,
+myarcade-model-jukebox-player-namco-legendary-mega-913ef9aee278,Jukebox Player,Jukebox Player: Namco Legendary Mega,My Arcade,DGUNL-7230,,,Integrado,
+myarcade-model-jukebox-player-pac-man-e95b2d12f411,Jukebox Player,Jukebox Player: Pac-Man,My Arcade,DGUNL-7219,,,Integrado,
+myarcade-model-mega-player-pac-man-45th-anniversary-982449c4214a,Mega Player,Mega Player: Pac-Man 45th Anniversary,My Arcade,DGUNL-7241,,,Integrado,
+myarcade-model-micro-player-all-star-arena-70299f156983,Micro Player,Micro Player: All-Star Arena,My Arcade,DGUNL-4125,,,Integrado,7
+myarcade-model-micro-player-all-star-stadium-71d2b644e4f8,Micro Player,Micro Player: All-Star Stadium,My Arcade,DGUNL-4126,,,Integrado,7
+myarcade-model-micro-player-bad-dudes-086f60751293,Micro Player,Micro Player: Bad Dudes,My Arcade,,,,Integrado,
+myarcade-model-micro-player-pro-bubble-bobble-ada1226ce905,Micro Player,Micro Player: Bubble Bobble,My Arcade,DGUNL-3241,,,Integrado,
+myarcade-model-micro-player-burgertime-274b89815b65,Micro Player,Micro Player: BurgerTime,My Arcade,,,,Integrado,
+myarcade-model-micro-player-caveman-ninja-0b5064cd6bb7,Micro Player,Micro Player: Caveman Ninja,My Arcade,,,,Integrado,
+myarcade-model-micro-player-pro-data-east-hits-c2c77c723356,Micro Player,Micro Player: Data East Hits,My Arcade,DGUNL-4124,,,Integrado,
+myarcade-model-micro-player-dig-dug-1cb16b938cdb,Micro Player,Micro Player: Dig Dug,My Arcade,DGUNL-3221,2018,,Integrado,1
+myarcade-model-micro-player-elevator-action-afb6b5df6463,Micro Player,Micro Player: Elevator Action,My Arcade,DGUNL-3240,,,Integrado,
+myarcade-model-micro-player-galaga-626eeb36799f,Micro Player,Micro Player: Galaga,My Arcade,DGUNL-3222,2018,,Integrado,1
+myarcade-model-micro-player-galaxian-7a4cd39a4953,Micro Player,Micro Player: Galaxian,My Arcade,DGUNL-3223,2018,"LCD 2,75""",Integrado,1
+myarcade-model-micro-player-heavy-barrel-a70d8b9a56c5,Micro Player,Micro Player: Heavy Barrel,My Arcade,DGUNL-3205,,,Integrado,
+myarcade-model-micro-player-karate-champ-2dc95a1851b1,Micro Player,Micro Player: Karate Champ,My Arcade,,,,Integrado,
+myarcade-model-micro-player-mappy-b2561dd429a0,Micro Player,Micro Player: Mappy,My Arcade,DGUNL-3224,2018,,Integrado,1
+myarcade-model-micro-player-ms-pac-man-410d58f56b9b,Micro Player,Micro Player: Ms. Pac-Man,My Arcade,DGUNL-3230,2019,,Integrado,1
+myarcade-model-micro-player-pac-man-5266a7029b03,Micro Player,Micro Player: Pac-Man,My Arcade,DGUNL-3220,2018,,Integrado,1
+myarcade-model-micro-player-pac-man-40th-anniversar-cca3b33e1c56,Micro Player,Micro Player: Pac-Man 40th Anniversary,My Arcade,DGUNL-3290,2020,,Integrado,1
+myarcade-model-micro-player-rolling-thunder-7144b513f5fa,Micro Player,Micro Player: Rolling Thunder,My Arcade,DGUNL-3225,2019,,Integrado,1
+myarcade-model-micro-player-space-invaders-d8c9c47195c4,Micro Player,Micro Player: Space Invaders,My Arcade,DGUNL-3279,,"LCD 2,75"" (pantalla reflejada)",Integrado,1
+myarcade-model-micro-player-street-fighter-ii-champ-152fd1b09b36,Micro Player,Micro Player: Street Fighter II. Champion Edition,My Arcade,DGUNL-3283,,"LCD 2,75""",Integrado,1
+myarcade-model-micro-player-max-namco-legendary-1fcf1ebdbf2e,Micro Player Max,Micro Player Max: Namco Legendary,My Arcade,,2026,,Integrado,
+myarcade-model-micro-player-pro-atari-e21c612404e0,Micro Player Pro,Micro Player Pro: Atari,My Arcade,DGUNL-7013,2023,"LCD 2,75""",Integrado,100
+myarcade-model-micro-player-pro-dig-dug-4d947b554e1f,Micro Player Pro,Micro Player Pro: Dig Dug,My Arcade,DGUNL-7235,,,Integrado,
+myarcade-model-micro-player-pro-galaga-92e5c76a231a,Micro Player Pro,Micro Player Pro: Galaga,My Arcade,DGUNL-4195,2023,,Integrado,2
+myarcade-model-micro-player-pro-mega-man-67264389db73,Micro Player Pro,Micro Player Pro: Mega Man,My Arcade,DGUNL-4189,2023,"LCD 2,75""",Integrado,6
+myarcade-model-micro-player-pro-ms-pac-man-a175712249f6,Micro Player Pro,Micro Player Pro: Ms. Pac-Man,My Arcade,DGUNL-7009,2023,,Integrado,
+myarcade-model-micro-player-pro-pac-man-ccee84193cf7,Micro Player Pro,Micro Player Pro: Pac-Man,My Arcade,DGUNL-4194,2023,"LCD 2,75"" vertical",Integrado,1
+myarcade-model-micro-player-pro-space-invaders-b1de1cbafe07,Micro Player Pro,Micro Player Pro: Space Invaders,My Arcade,DGUNL-7004,,,Integrado,
+myarcade-model-micro-player-pro-street-fighter-ii-f6ce0b03bf5b,Micro Player Pro,Micro Player Pro: Super Street Fighter II,My Arcade,DGUNL-4185,,,Integrado,
+myarcade-model-micro-player-pro-tetris-332efc2b271f,Micro Player Pro,Micro Player Pro: Tetris,My Arcade,DGUNL-7025,,,Integrado,
+myarcade-model-mighty-player-pac-man-45th-anniversa-0dd01b75bd16,Mighty Player,Mighty Player: Pac-Man 45th Anniversary,My Arcade,DGUNL-7164,2025,,Integrado,
+myarcade-model-mighty-player-sonic-the-hedgehog-843ed0968baa,Mighty Player,Mighty Player: Sonic the Hedgehog,My Arcade,DGUNL-7158,,,Integrado,
+myarcade-model-mini-player-data-east-classics-c328b6ade3df,Mini Player,Mini Player: Data East Classics,My Arcade,,2018,,Integrado,34
+myarcade-model-mini-player-namco-legendary-01ad458daa08,Mini Player,Mini Player: Namco Legendary,My Arcade,DGUNL-7242,,,Integrado,
+myarcade-model-mini-player-namco-museum-f75436c19a79,Mini Player,Mini Player: Namco Museum,My Arcade,DGUNL-3226,2019,LCD 16:9 vertical,Integrado,20
+myarcade-model-nano-player-all-star-arena-20dd1985cc75,Nano Player,Nano Player: All-Star Arena,My Arcade,DGUNL-4122,,,Integrado,7
+myarcade-model-nano-player-all-star-stadium-5912e454ebb6,Nano Player,Nano Player: All-Star Stadium,My Arcade,DGUNL-4123,,,Integrado,7
+myarcade-model-nano-player-data-east-hits-38d26e0e2dc9,Nano Player,Nano Player: Data East Hits,My Arcade,DGUNL-4121,,,Integrado,
+myarcade-model-nano-player-pro-atari-445f11947a5d,Nano Player Pro,Nano Player Pro: Atari,My Arcade,DGUNL-7014,,,Integrado,
+myarcade-model-nano-player-pro-galaga-06b158214ef2,Nano Player Pro,Nano Player Pro: Galaga,My Arcade,DGUNL-4197,2023,,Integrado,2
+myarcade-model-nano-player-pro-mega-man-9515a9f132b4,Nano Player Pro,Nano Player Pro: Mega Man,My Arcade,DGUNL-4188,,,Integrado,
+myarcade-model-nano-player-pro-ms-pac-man-7f6b90a23d1a,Nano Player Pro,Nano Player Pro: Ms. Pac-Man,My Arcade,DGUNL-7023,2023,,Integrado,
+myarcade-model-nano-player-pro-pac-man-d7e34323edc8,Nano Player Pro,Nano Player Pro: Pac-Man,My Arcade,DGUNL-4196,2023,,Integrado,
+myarcade-model-nano-player-pro-space-invaders-0d4b35ff235f,Nano Player Pro,Nano Player Pro: Space Invaders,My Arcade,DGUNL-7005,,,Integrado,
+myarcade-model-nano-player-pro-street-fighter-ii-4275cd6728dc,Nano Player Pro,Nano Player Pro: Super Street Fighter II,My Arcade,DGUNL-4184,,,Integrado,
+myarcade-model-nano-player-pro-tetris-d414bd6215bd,Nano Player Pro,Nano Player Pro: Tetris,My Arcade,DGUNL-7026,,,Integrado,
+myarcade-model-pico-player-all-star-arena-d628d251b655,Pico Player,Pico Player: All-Star Arena,My Arcade,,,,Integrado,
+myarcade-model-pico-player-all-star-stadium-433208b8fa5e,Pico Player,Pico Player: All-Star Stadium,My Arcade,,,,Integrado,
+myarcade-model-pico-player-data-east-hits-8e007641d5c5,Pico Player,Pico Player: Data East Hits,My Arcade,,,,Integrado,
+myarcade-model-pixel-pocket-tetris-b2016fcc31d4,Pixel Pocket,Pixel Pocket: Tetris,My Arcade,DGUNL-7083,,,Integrado,
+myarcade-model-pixel-pocket-pro-atari-eb0ff5686709,Pixel Pocket Pro,Pixel Pocket Pro: Atari,My Arcade,DGUNL-7134,,,Integrado,
+myarcade-model-pixel-pocket-pro-data-east-1b2b31686f92,Pixel Pocket Pro,Pixel Pocket Pro: Data East,My Arcade,DGUNL-7138,,,Integrado,
+myarcade-model-pixel-pocket-pro-galaga-31ea0dfb4279,Pixel Pocket Pro,Pixel Pocket Pro: Galaga,My Arcade,DGUNL-7132,2025,,Integrado,
+myarcade-model-pixel-pocket-pro-mega-man-954dfde40291,Pixel Pocket Pro,Pixel Pocket Pro: Mega Man,My Arcade,DGUNL-7140,,,Integrado,
+myarcade-model-pixel-pocket-pro-ms-pac-man-b6372ce7d3bb,Pixel Pocket Pro,Pixel Pocket Pro: Ms. Pac-Man,My Arcade,DGUNL-7131,2025,,Integrado,
+myarcade-model-pixel-pocket-pro-pac-man-885eb3d56a51,Pixel Pocket Pro,Pixel Pocket Pro: Pac-Man,My Arcade,DGUNL-7130,2025,,Integrado,
+myarcade-model-pixel-pocket-pro-space-invaders-7f1416be8a90,Pixel Pocket Pro,Pixel Pocket Pro: Space Invaders,My Arcade,DGUNL-7133,,,Integrado,
+myarcade-model-pixel-pocket-pro-tetris-5dda84a5050f,Pixel Pocket Pro,Pixel Pocket Pro: Tetris,My Arcade,DGUNL-7139,,,Integrado,
+myarcade-model-pocket-player-all-star-arena-6608679856ef,Pocket Player,Pocket Player: All-Star Arena,My Arcade,DGUNL-4128,,,Integrado,307
+myarcade-model-pocket-player-all-star-stadium-eb0c52f2b449,Pocket Player,Pocket Player: All-Star Stadium,My Arcade,DGUNL-4129,,,Integrado,307
+myarcade-model-pocket-player-bases-loaded-503c35a82e02,Pocket Player,Pocket Player: Bases Loaded,My Arcade,,,,Integrado,
+myarcade-model-pocket-player-bubble-bobble-187091597005,Pocket Player,Pocket Player: Bubble Bobble,My Arcade,DGUNL-3248,,,Integrado,3
+myarcade-model-pocket-player-contra-a77bd58d92a8,Pocket Player,Pocket Player: Contra,My Arcade,,,,Integrado,
+myarcade-model-pocket-player-data-east-hits-f9f8266a0a0f,Pocket Player,Pocket Player: Data East Hits,My Arcade,DGUNL-4127,,,Integrado,
+myarcade-model-pocket-player-dig-dug-cd26ea1bcfef,Pocket Player,Pocket Player: Dig Dug,My Arcade,DGUNL-3243,2019,,Integrado,
+myarcade-model-pocket-player-don-doko-don-df17fd3b5550,Pocket Player,Pocket Player: Don Doko Don,My Arcade,,,,Integrado,
+myarcade-model-pocket-player-galaga-f640a24bc212,Pocket Player,Pocket Player: Galaga,My Arcade,DGUNL-3244,2019,,Integrado,
+myarcade-model-pocket-player-ms-pac-man-235a53f7fa0c,Pocket Player,Pocket Player: Ms. Pac-Man,My Arcade,DGUNL-3242,2019,,Integrado,
+myarcade-model-pocket-player-pac-man-c3f73ad0df2b,Pocket Player,Pocket Player: Pac-Man,My Arcade,DGUNL-3227,2018,,Integrado,
+myarcade-model-pocket-player-max-pac-man-45th-anniv-58900c7d5717,Pocket Player Max,Pocket Player Max: Pac-Man 45th Anniversary,My Arcade,DGUNL-7165,2025,,Integrado,
+myarcade-model-pocket-player-max-pole-position-43cf2187bc97,Pocket Player Max,Pocket Player Max: Pole Position,My Arcade,DGUNL-7035,2025,,Integrado,
+myarcade-model-pocket-player-pro-atari-139480c1c489,Pocket Player Pro,Pocket Player Pro: Atari,My Arcade,DGUNL-7015,,,Integrado,
+myarcade-model-pocket-player-pro-dig-dug-330d036a5841,Pocket Player Pro,Pocket Player Pro: Dig Dug,My Arcade,DGUNL-7236,,,Integrado,
+myarcade-model-pocket-player-pro-galaga-0e511b574af2,Pocket Player Pro,Pocket Player Pro: Galaga,My Arcade,DGUNL-4199,2023,,Integrado,
+myarcade-model-pocket-player-pro-mega-man-84ddea29d7d1,Pocket Player Pro,Pocket Player Pro: Mega Man,My Arcade,DGUNL-4191,,,Integrado,
+myarcade-model-pocket-player-pro-ms-pac-man-b55079e5296a,Pocket Player Pro,Pocket Player Pro: Ms. Pac-Man,My Arcade,DGUNL-7010,2023,,Integrado,
+myarcade-model-pocket-player-pro-pac-man-8805c991261b,Pocket Player Pro,Pocket Player Pro: Pac-Man,My Arcade,DGUNL-4198,2023,,Integrado,
+myarcade-model-pocket-player-pro-space-invaders-fa26161dafd4,Pocket Player Pro,Pocket Player Pro: Space Invaders,My Arcade,DGUNL-7006,,,Integrado,
+myarcade-model-pocket-player-pro-super-street-fight-f16b423b15fd,Pocket Player Pro,Pocket Player Pro: Super Street Fighter II,My Arcade,DGUNL-4187,,,Integrado,
+myarcade-model-pocket-player-pro-tetris-afe0fe0193fa,Pocket Player Pro,Pocket Player Pro: Tetris,My Arcade,DGUNL-7028,,,Integrado,
+myarcade-model-racing-player-pole-position-6309fd3d122e,Racing Player,Racing Player: Pole Position,My Arcade,DGUNL-7022,2024,,Integrado,2

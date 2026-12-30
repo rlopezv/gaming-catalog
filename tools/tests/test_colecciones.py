@@ -36,7 +36,7 @@ class ColeccionesTest(unittest.TestCase):
         self.write("retro", {
             "modelos": [dict(model_id="m1", family="Game Boy", model="Game Boy Pocket", manufacturer="Nintendo", release_year="1996")],
             "consolas": [dict(console_id="u1", model_id="m1", owned="Yes", color="Plata")],
-            "juegos": [dict(game_id="g1", family="Game Boy", title="Tetris", owned="No", status="Purchased",
+            "juegos": [dict(game_id="g1", family="Game Boy", title="Tetris", owned="Wish", status="Purchased",
                             store="Amazon", release_date="1989-06")],
             "contenido": [dict(parent_id="g1", title="Tetris"), dict(parent_id="m1", title="Tetris"),
                           dict(parent_id="m1", title="Dr. Mario")],
@@ -46,6 +46,7 @@ class ColeccionesTest(unittest.TestCase):
         page, counts = colecciones.render("retro", "<!-- x -->", self.data)
         self.assertEqual(counts, {"consolas": 1, "cartuchos": 0, "juegos": 2, "deseos": 1})
         self.assertIn("| Game Boy Pocket | Nintendo |  | 1996 |", page)
+        self.assertIn("| Comprado (Amazon) |", page)
 
     def test_errors(self):
         self.write("evercade", {

@@ -34,7 +34,7 @@
   },
   "enums": {
     "region": ["", "ASIA", "EUR", "EUR-DE", "EUR-ES", "EUR-FR", "EUR-IT", "EUR-UK", "JPN", "USA", "N/D"],
-    "owned": ["Yes", "No"],
+    "owned": ["Yes", "Wish", "No"],
     "status": ["", "Reserved", "Purchased"],
     "complete": ["", "Complete", "Boxed", "Loose", "N/D"],
     "legacy": ["", "Yes"]

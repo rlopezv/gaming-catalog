@@ -116,7 +116,9 @@ Se rellenan desde fotos del usuario, no desde su hoja de cálculo. Modelo en
    juegos integrados y su lista en `contenido.csv`) se investigan con la skill
    `investigacion-juegos`.
 3. Una fila en `consolas.csv` por unidad (`owned` = `Yes`) o en `juegos.csv`
-   por cartucho; un deseo lleva `owned` = `No`.
+   por cartucho; un deseo lleva `owned` = `Wish` (con `status` y `store` si
+   está reservado o comprado) y lo que no se tiene ni se busca, `owned` = `No`
+   (se guarda para tener la serie completa).
 4. Enseña las filas al usuario antes de escribirlas. IDs con
    `python3 tools/colecciones.py id <catálogo> <tabla> "<nombre>"`.
 

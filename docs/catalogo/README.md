@@ -17,6 +17,6 @@ Las tablas se generan desde `data/` con cada push.
 | Colección | Consolas | Cartuchos | Juegos | Deseos |
 |---|--:|--:|--:|--:|
 | [Consolas retro](retro.md) | 27 | 0 | 0 | 0 |
-| [Evercade y Hyper Mega Tech](evercade.md) | 12 | 48 | 571 | 45 |
-| [My Arcade](myarcade.md) | 7 | 0 | 0 | 32 |
-| [Reediciones](reediciones.md) | 25 | 0 | 873 | 0 |
+| [Evercade y Hyper Mega Tech](evercade.md) | 12 | 48 | 590 | 6 |
+| [My Arcade](myarcade.md) | 7 | 0 | 130 | 0 |
+| [Reediciones](reediciones.md) | 26 | 0 | 885 | 2 |
