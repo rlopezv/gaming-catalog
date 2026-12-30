@@ -230,15 +230,18 @@ esquema está en `colecciones.json` y lo valida `tools/validate_data.py`.
 | Tabla | Una fila por | Columnas clave |
 |---|---|---|
 | `modelos.csv` | modelo de hardware | `family` (Nintendo DS), `model` (DSi XL), `manufacturer`, `model_number`, `release_year`, `resolution`, `media`, `builtin_games_count` |
-| `consolas.csv` | unidad | `model_id`, `color`, `edition`, `region`, `condition`, `complete` (`Complete`, `Boxed`, `Loose`) |
+| `consolas.csv` | unidad | `model_id`, `color`, `edition`, `region`, `condition`, `complete` (`Complete`, `Boxed`, `Loose`); solo en retro, `refurbished` (`Yes` si es reacondicionada) y `mods` (modificaciones, p. ej. «Pantalla IPS») |
 | `juegos.csv` | cartucho, UMD o tarjeta | `family`, `line` y `number` (Evercade), `title`, `games_count`, `release_date`, `legacy` |
 | `contenido.csv` | juego contenido | `parent_id` (un modelo: juegos integrados; o un juego: recopilatorio) y `title` |
 
 - Los datos técnicos (año, resolución, número de modelo) van en el modelo, no
   en cada unidad; el juego va con la familia, no con el modelo.
-- `owned`: `Yes` si se tiene, `No` si es un deseo. Un deseo puede estar
+- `owned`: `Yes` si se tiene, `Wish` si es un deseo y `No` si ni se tiene ni
+  se busca (se guarda para tener la serie completa). Un deseo puede estar
   `Reserved` o `Purchased` (`status`) en una tienda (`store`); al llegar se
-  cambia `owned` a `Yes` y se vacía `status`.
+  cambia `owned` a `Yes` y se vacían `status` y `store`.
 - Las fechas admiten `AAAA`, `AAAA-MM` o `AAAA-MM-DD`; `N/D` como siempre.
+- Un catálogo puede tener columnas propias (`extra_columns` en
+  `colecciones.json`): retro añade `refurbished` y `mods` a `consolas.csv`.
 - IDs: `python3 tools/colecciones.py id <catálogo> <tabla> "<nombre>"`.
 - Cada catálogo genera su página en `docs/catalogo/` (sin notas).

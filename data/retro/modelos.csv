@@ -1,26 +1,52 @@
 model_id,family,model,manufacturer,model_number,release_year,resolution,media,builtin_games_count
-retro-model-game-boy-2e9a56d739e9,Game Boy,Game Boy,Nintendo,,,,,
-retro-model-game-boy-pocket-8c0cedba2322,Game Boy,Game Boy Pocket,Nintendo,,,,,
-retro-model-game-boy-color-37fc4e8e6b5e,Game Boy,Game Boy Color,Nintendo,,,,,
-retro-model-game-boy-advance-d8a7e2db8d23,Game Boy Advance,Game Boy Advance,Nintendo,,,,,
-retro-model-game-boy-advance-sp-18bee59e7d9d,Game Boy Advance,Game Boy Advance SP,Nintendo,,,,,
-retro-model-game-boy-micro-965757fd6720,Game Boy Advance,Game Boy Micro,Nintendo,,,,,
-retro-model-nintendo-ds-42e6e4fa88a7,Nintendo DS,Nintendo DS,Nintendo,,,,,
-retro-model-nintendo-ds-lite-77d9635d6c91,Nintendo DS,Nintendo DS Lite,Nintendo,,,,,
-retro-model-nintendo-dsi-760c2f298c37,Nintendo DS,Nintendo DSi,Nintendo,,,,,
-retro-model-nintendo-dsi-xl-d2908e5fed71,Nintendo DS,Nintendo DSi XL,Nintendo,,,,,
-retro-model-nintendo-3ds-e83882db41bd,Nintendo 3DS,Nintendo 3DS,Nintendo,,,,,
-retro-model-nintendo-3ds-xl-1c4c951090fc,Nintendo 3DS,Nintendo 3DS XL,Nintendo,,,,,
-retro-model-nintendo-2ds-c86a59972b32,Nintendo 3DS,Nintendo 2DS,Nintendo,,,,,
-retro-model-new-nintendo-2ds-xl-6ecf231f9a80,Nintendo 3DS,New Nintendo 2DS XL,Nintendo,,,,,
-retro-model-psp-1000-9c3f2d0e2e97,PSP,PSP-1000,Sony,,,,,
-retro-model-psp-2000-cc02360c5e7d,PSP,PSP-2000,Sony,,,,,
-retro-model-psp-3000-0288f4c75b7a,PSP,PSP-3000,Sony,,,,,
-retro-model-psp-go-4af82fe722bf,PSP,PSP Go,Sony,,,,,
-retro-model-psp-street-e1000-ea64425bbb97,PSP,PSP Street E1000,Sony,,,,,
-retro-model-ps-vita-pch-1000-5b95ca8ffe27,PS Vita,PS Vita PCH-1000,Sony,,,,,
-retro-model-ps-vita-pch-2000-e8fd075c87eb,PS Vita,PS Vita PCH-2000,Sony,,,,,
-retro-model-neo-geo-pocket-color-79629e3a651b,Neo Geo Pocket,Neo Geo Pocket Color,SNK,,,,,
-retro-model-wonderswan-80da54dc17c2,WonderSwan,WonderSwan,Bandai,,,,,
-retro-model-wonderswan-color-b9224b0e24d2,WonderSwan,WonderSwan Color,Bandai,,,,,
-retro-model-game-gear-4e751c12ca8c,Game Gear,Game Gear,Sega,,,,,
+retro-model-game-boy-2e9a56d739e9,Game Boy,Game Boy,Nintendo,DMG-01,1989,"LCD 2,6"" 160×144 (4 tonos)",Cartucho,0
+retro-model-game-boy-pocket-8c0cedba2322,Game Boy,Game Boy Pocket,Nintendo,MGB-001,1996,LCD 160×144 (4 tonos),Cartucho,0
+retro-model-game-boy-color-37fc4e8e6b5e,Game Boy,Game Boy Color,Nintendo,CGB-001,1998,TFT 160×144,Cartucho,0
+retro-model-game-boy-advance-d8a7e2db8d23,Game Boy Advance,Game Boy Advance,Nintendo,AGB-001,2001,"TFT 2,9"" 240×160",Cartucho,0
+retro-model-game-boy-advance-sp-18bee59e7d9d,Game Boy Advance,Game Boy Advance SP,Nintendo,AGS-001,2003,"TFT 240×160 con luz frontal (AGS-101 de 2005, retroiluminada)",Cartucho,0
+retro-model-game-boy-micro-965757fd6720,Game Boy Advance,Game Boy Micro,Nintendo,OXY-001,2005,"TFT 2"" 240×160 retroiluminada",Cartucho,0
+retro-model-nintendo-ds-42e6e4fa88a7,Nintendo DS,Nintendo DS,Nintendo,NTR-001,2004,"2× TFT 3"" 256×192 (inferior táctil)",Tarjeta DS; cartucho GBA,0
+retro-model-nintendo-ds-lite-77d9635d6c91,Nintendo DS,Nintendo DS Lite,Nintendo,USG-001,2006,"2× TFT 3,12"" 256×192 (inferior táctil)",Tarjeta DS; cartucho GBA,0
+retro-model-nintendo-dsi-760c2f298c37,Nintendo DS,Nintendo DSi,Nintendo,TWL-001,2008,"2× TFT 3,25"" 256×192 (inferior táctil)",Tarjeta DS; SD,0
+retro-model-nintendo-dsi-xl-d2908e5fed71,Nintendo DS,Nintendo DSi XL,Nintendo,UTL-001,2009,"2× TFT 4,2"" 256×192 (inferior táctil)",Tarjeta DS; SD,0
+retro-model-nintendo-3ds-e83882db41bd,Nintendo 3DS,Nintendo 3DS,Nintendo,CTR-001,2011,"3,53"" 800×240 3D; 3,02"" 320×240 táctil",Tarjeta 3DS/DS; SD,0
+retro-model-nintendo-3ds-xl-1c4c951090fc,Nintendo 3DS,Nintendo 3DS XL,Nintendo,SPR-001,2012,"4,88"" 800×240 3D; 4,18"" 320×240 táctil",Tarjeta 3DS/DS; SD,0
+retro-model-nintendo-2ds-c86a59972b32,Nintendo 3DS,Nintendo 2DS,Nintendo,FTR-001,2013,"3,53"" 400×240; 3,02"" 320×240 táctil",Tarjeta 3DS/DS; SD,0
+retro-model-new-nintendo-2ds-xl-6ecf231f9a80,Nintendo 3DS,New Nintendo 2DS XL,Nintendo,JAN-001,2017,"4,88"" 400×240; 4,18"" 320×240 táctil",Tarjeta 3DS/DS; microSD,0
+retro-model-psp-1000-9c3f2d0e2e97,PSP,PSP-1000,Sony,PSP-1000,2004,"TFT 4,3"" 480×272",UMD; Memory Stick Duo,0
+retro-model-psp-2000-cc02360c5e7d,PSP,PSP-2000,Sony,PSP-2000,2007,"TFT 4,3"" 480×272",UMD; Memory Stick Duo,0
+retro-model-psp-3000-0288f4c75b7a,PSP,PSP-3000,Sony,PSP-3000,2008,"TFT 4,3"" 480×272",UMD; Memory Stick Duo,0
+retro-model-psp-go-4af82fe722bf,PSP,PSP Go,Sony,PSP-N1000,2009,"TFT 3,8"" 480×272",Memory Stick Micro; descarga,0
+retro-model-psp-street-e1000-ea64425bbb97,PSP,PSP Street E1000,Sony,PSP-E1000,2011,"TFT 4,3"" 480×272",UMD; Memory Stick Duo,0
+retro-model-ps-vita-pch-1000-5b95ca8ffe27,PS Vita,PS Vita PCH-1000,Sony,PCH-1000,2011,"OLED 5"" 960×544 táctil",Tarjeta PS Vita; tarjeta de memoria,0
+retro-model-ps-vita-pch-2000-e8fd075c87eb,PS Vita,PS Vita PCH-2000,Sony,PCH-2000,2013,"LCD 5"" 960×544 táctil",Tarjeta PS Vita; tarjeta de memoria,0
+retro-model-neo-geo-pocket-color-79629e3a651b,Neo Geo Pocket,Neo Geo Pocket Color,SNK,,1999,TFT 160×152,Cartucho,0
+retro-model-wonderswan-80da54dc17c2,WonderSwan,WonderSwan,Bandai,,1999,FSTN 224×144 (monocromo),Cartucho,0
+retro-model-wonderswan-color-b9224b0e24d2,WonderSwan,WonderSwan Color,Bandai,,2000,FSTN 224×144,Cartucho,0
+retro-model-game-gear-4e751c12ca8c,Game Gear,Game Gear,Sega,,1990,"LCD 3,2"" 160×144",Cartucho,0
+retro-model-game-boy-light-e7a52388df92,Game Boy,Game Boy Light,Nintendo,MGB-101,1998,LCD 160×144 retroiluminada,Cartucho,0
+retro-model-pokemon-mini-f9dcb81726a3,Pokémon mini,Pokémon mini,Nintendo,MIN-001,2001,LCD 96×64,Cartucho,0
+retro-model-new-nintendo-3ds-fef442c87e9d,Nintendo 3DS,New Nintendo 3DS,Nintendo,KTR-001,2014,"3,88"" 800×240 3D; 3,33"" 320×240 táctil",Tarjeta 3DS/DS; microSD,0
+retro-model-new-nintendo-3ds-xl-a2710e67c898,Nintendo 3DS,New Nintendo 3DS XL,Nintendo,RED-001,2014,"4,88"" 800×240 3D; 4,18"" 320×240 táctil",Tarjeta 3DS/DS; microSD,0
+retro-model-pocketstation-731c89c5f200,PocketStation,PocketStation,Sony,SCPH-4000,1999,LCD 32×32,Descarga desde PlayStation,0
+retro-model-neo-geo-pocket-6f4095cfdbc2,Neo Geo Pocket,Neo Geo Pocket,SNK,,1998,LCD 160×152 (monocromo),Cartucho,0
+retro-model-swancrystal-539fd164ece2,WonderSwan,SwanCrystal,Bandai,,2002,TFT 224×144,Cartucho,0
+retro-model-sega-nomad-cca3c4e5d644,Sega Nomad,Sega Nomad,Sega,,1995,"LCD 3,25"" 320×224",Cartucho Mega Drive,0
+retro-model-atari-lynx-2b097b35ba2f,Atari Lynx,Atari Lynx,Atari,,1989,"LCD 3,5"" 160×102",Cartucho,0
+retro-model-atari-lynx-ii-bbc6e42c986a,Atari Lynx,Atari Lynx II,Atari,,1991,"LCD 3,5"" 160×102",Cartucho,0
+retro-model-turboexpress-da766bb6b5b6,PC Engine,TurboExpress,NEC,,1990,"LCD 2,6""",HuCard,0
+retro-model-pc-engine-gt-c7c81f3fcebe,PC Engine,PC Engine GT,NEC,,1990,"LCD 2,6""",HuCard,0
+retro-model-pc-engine-lt-65453666ec89,PC Engine,PC Engine LT,NEC,,1991,"LCD 4""",HuCard,0
+retro-model-mega-duck-9d6d912ee875,Mega Duck,Mega Duck,Welback Holdings,,1993,LCD 160×144 (4 tonos),Cartucho,0
+retro-model-gamate-353bca489c1d,Gamate,Gamate,Bit Corporation,,1990,LCD 160×152 (4 tonos),Cartucho,0
+retro-model-watara-supervision-5c2c1610baba,Watara Supervision,Watara Supervision,Watara,,1992,LCD 160×160 (4 tonos),Cartucho,0
+retro-model-game-master-5590c21cd62e,Game Master,Game Master,Hartung,,1990,LCD 64×64,Cartucho,0
+retro-model-game-com-e16ff193c00e,Game.com,Game.com,Tiger Electronics,,1997,LCD táctil 200×160,Cartucho,0
+retro-model-game-com-pocket-pro-c1fc836cbbb4,Game.com,Game.com Pocket Pro,Tiger Electronics,,1999,LCD táctil 200×160,Cartucho,0
+retro-model-microvision-47f3c8459769,Microvision,Microvision,Milton Bradley,,1979,LCD 16×16,Cartucho,0
+retro-model-game-pocket-computer-de971c7450a0,Game Pocket Computer,Game Pocket Computer,Epoch,,1984,LCD 75×64,Integrado; cartucho,
+retro-model-n-gage-632121ee235a,N-Gage,N-Gage,Nokia,,2003,"TFT 2,1"" 176×208",MMC,0
+retro-model-n-gage-qd-437fe9b89bad,N-Gage,N-Gage QD,Nokia,,2004,"TFT 2,1"" 176×208",MMC,0
+retro-model-gp32-e8ac3097cf05,GP32,GP32,Game Park,,2001,"TFT 3,5"" 320×240",SmartMedia,0
+retro-model-tapwave-zodiac-c14d4d87441f,Tapwave Zodiac,Tapwave Zodiac,Tapwave,,2003,"TFT 3,8"" 480×320 táctil",SD,0
+retro-model-gizmondo-90bdb5b37950,Gizmondo,Gizmondo,Tiger Telematics,,2005,"TFT 2,8"" 320×240",SD,0

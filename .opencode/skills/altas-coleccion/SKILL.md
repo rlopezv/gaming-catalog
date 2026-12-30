@@ -118,7 +118,9 @@ Se rellenan desde fotos del usuario, no desde su hoja de cálculo. Modelo en
 3. Una fila en `consolas.csv` por unidad (`owned` = `Yes`) o en `juegos.csv`
    por cartucho; un deseo lleva `owned` = `Wish` (con `status` y `store` si
    está reservado o comprado) y lo que no se tiene ni se busca, `owned` = `No`
-   (se guarda para tener la serie completa).
+   (se guarda para tener la serie completa). En retro, si la unidad es reacondicionada,
+   `refurbished` = `Yes`; sus modificaciones (pantalla IPS, batería, carcasa…)
+   van en `mods`.
 4. Enseña las filas al usuario antes de escribirlas. IDs con
    `python3 tools/colecciones.py id <catálogo> <tabla> "<nombre>"`.
 

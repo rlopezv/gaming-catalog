@@ -28,14 +28,16 @@ class ColeccionesTest(unittest.TestCase):
         folder.mkdir(exist_ok=True)
         for name, table in self.spec["tables"].items():
             with (folder / table["file"]).open("w", encoding="utf-8", newline="") as stream:
-                writer = csv.DictWriter(stream, fieldnames=table["columns"], lineterminator="\n", restval="")
+                writer = csv.DictWriter(stream, fieldnames=colecciones.columns(self.spec, catalog, name),
+                                        lineterminator="\n", restval="")
                 writer.writeheader()
                 writer.writerows(tables.get(name, []))
 
     def test_valid_catalog(self):
         self.write("retro", {
             "modelos": [dict(model_id="m1", family="Game Boy", model="Game Boy Pocket", manufacturer="Nintendo", release_year="1996")],
-            "consolas": [dict(console_id="u1", model_id="m1", owned="Yes", color="Plata")],
+            "consolas": [dict(console_id="u1", model_id="m1", owned="Yes", color="Plata", refurbished="Yes",
+                              mods="Pantalla IPS")],
             "juegos": [dict(game_id="g1", family="Game Boy", title="Tetris", owned="Wish", status="Purchased",
                             store="Amazon", release_date="1989-06")],
             "contenido": [dict(parent_id="g1", title="Tetris"), dict(parent_id="m1", title="Tetris"),
@@ -47,6 +49,17 @@ class ColeccionesTest(unittest.TestCase):
         self.assertEqual(counts, {"consolas": 1, "cartuchos": 0, "juegos": 2, "deseos": 1})
         self.assertIn("| Game Boy Pocket | Sí | Nintendo |  | 1996 |", page)
         self.assertIn("| Tetris | Comprado (Amazon) |", page)
+        self.assertIn("| Plata |  |  |  | Sí | Pantalla IPS | <details>", page)
+
+    def test_retro_only_columns(self):
+        self.assertIn("refurbished", colecciones.columns(self.spec, "retro", "consolas"))
+        self.assertNotIn("refurbished", colecciones.columns(self.spec, "evercade", "consolas"))
+        self.write("evercade", {
+            "modelos": [dict(model_id="m1", family="Evercade", model="VS", manufacturer="Blaze")],
+            "consolas": [dict(console_id="u1", model_id="m1", owned="Yes")],
+        })
+        page, _ = colecciones.render("evercade", "<!-- x -->", self.data)
+        self.assertNotIn("Reacondicionada", page)
 
     def test_errors(self):
         self.write("evercade", {

@@ -44,6 +44,15 @@ def schema(data_dir: Path = DATA) -> dict:
     return json.loads((data_dir / SCHEMA_FILE).read_text(encoding="utf-8"))
 
 
+def columns(spec: dict, catalog: str, name: str) -> list[str]:
+    """Columnas de una tabla en un catálogo: las comunes más las propias del catálogo
+    (``extra_columns``, como ``refurbished`` y ``mods`` en retro), delante de ``owned``."""
+    base = list(spec["tables"][name]["columns"])
+    extra = spec.get("extra_columns", {}).get(catalog, {}).get(name, [])
+    at = base.index("owned") if "owned" in base else len(base)
+    return base[:at] + extra + base[at:]
+
+
 def text(value) -> str:
     return (value or "").strip()
 
@@ -61,8 +70,9 @@ def load(catalog: str, data_dir: Path = DATA, spec: dict | None = None):
             continue
         with path.open(encoding="utf-8-sig", newline="") as stream:
             reader = csv.DictReader(stream)
-            if reader.fieldnames != table["columns"]:
-                errors.append(f"{rel}: cabecera distinta\n  esperada: {table['columns']}\n  actual:   {reader.fieldnames}")
+            expected = columns(spec, catalog, name)
+            if reader.fieldnames != expected:
+                errors.append(f"{rel}: cabecera distinta\n  esperada: {expected}\n  actual:   {reader.fieldnames}")
                 tables[name] = []
                 continue
             tables[name] = list(reader)
@@ -190,6 +200,7 @@ def render(catalog: str, header: str, data_dir: Path = DATA) -> tuple[str, dict]
     lines = [header, f"# {spec['catalogs'][catalog]}", "",
              f"{len(units)} consolas · {len(games)} cartuchos · {titles} juegos · {len(wishes)} deseos", ""]
     all_units, all_games = tables["consolas"], tables["juegos"]
+    refurb = "refurbished" in columns(spec, catalog, "consolas")
     families = sorted({models[u["model_id"]]["family"] for u in all_units if u["model_id"] in models} |
                       {g["family"] for g in all_games}, key=str.casefold)
     for family in families:
@@ -197,14 +208,16 @@ def render(catalog: str, header: str, data_dir: Path = DATA) -> tuple[str, dict]
         fam_units = sorted((u for u in all_units if models.get(u["model_id"], {}).get("family") == family),
                            key=lambda u: (models[u["model_id"]]["release_year"] or "9999", models[u["model_id"]]["model"].casefold()))
         if fam_units:
-            lines += ["| Modelo | Colección | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Integrados |",
-                      "|---|---|---|---|---|---|---|---|---|---|---|"]
+            head = ["Modelo", "Colección", "Fabricante", "Nº modelo", "Año", "Resolución", "Color", "Edición",
+                    "Región", "Estado"] + (["Reacondicionada", "Modificaciones"] if refurb else []) + ["Integrados"]
+            lines += ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
             for u in fam_units:
                 m = models[u["model_id"]]
                 builtin = details(content.get(m["model_id"], [])) or text(m["builtin_games_count"])
+                extra = ["Sí" if u["refurbished"] == "Yes" else "", u["mods"]] if refurb else []
                 lines.append(row(m["model"], situation(u), m["manufacturer"], m["model_number"], m["release_year"],
                                  m["resolution"], u["color"], u["edition"], u["region"],
-                                 COMPLETE.get(u["complete"], u["complete"]), builtin))
+                                 COMPLETE.get(u["complete"], u["complete"]), *extra, builtin))
             lines.append("")
         fam_games = [g for g in all_games if g["family"] == family]
         for line_name in sorted({g["line"] for g in fam_games}, key=str.casefold):
