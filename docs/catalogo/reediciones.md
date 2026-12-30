@@ -1,7 +1,14 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
 # Reediciones
 
-26 consolas · 0 cartuchos · 885 juegos · 2 deseos
+27 consolas · 0 cartuchos · 895 juegos · 2 deseos
+
+## Arcade1Up
+
+| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Atari Couchcade | Arcade1Up |  | 2022 | HDMI |  |  | EUR |  |  | <details><summary>10</summary>Asteroids<br>Asteroids Deluxe<br>Centipede<br>Millipede<br>Missile Command<br>Tempest<br>Major Havoc<br>Lunar Lander<br>Crystal Castles<br>Gravitar</details> |
+| Pac-Man Couchcade | Arcade1Up |  | 2022 | HDMI |  |  |  |  |  | <details><summary>10</summary>Pac-Man<br>Pac-Mania<br>New Rally-X<br>Galaxian<br>Galaga<br>Galaga '88<br>Dig Dug<br>Dig Dug II<br>Rolling Thunder<br>Mappy</details> |
 
 ## Astro City Mini
 
