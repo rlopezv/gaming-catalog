@@ -1,7 +1,7 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
 # Reediciones
 
-25 consolas · 0 juegos · 0 deseos
+25 consolas · 0 cartuchos · 873 juegos · 0 deseos
 
 ## Astro City Mini
 

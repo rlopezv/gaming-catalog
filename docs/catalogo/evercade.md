@@ -1,7 +1,7 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
 # Evercade y Hyper Mega Tech
 
-14 consolas · 90 juegos · 0 deseos
+12 consolas · 48 cartuchos · 571 juegos · 45 deseos
 
 ## Evercade
 
@@ -45,60 +45,20 @@
 
 | Nº | Título | Edición | Región | Salida | Juegos | Estado |
 |--:|---|---|---|---|---|---|
-| 1 | Atari Collection 1 (Legacy) |  |  | 2020-05-20 | 20 |  |
-| 2 | Namco Museum Collection 1 (Legacy) |  |  | 2020-05-20 | 11 |  |
-| 3 | Data East Collection 1 |  |  | 2020-05-20 | 10 |  |
-| 4 | Interplay Collection 1 |  |  | 2020-05-20 | 6 |  |
-| 5 | Atari Collection 2 (Legacy) |  |  | 2020-05-20 | 20 |  |
-| 6 | Namco Museum Collection 2 (Legacy) |  |  | 2020-05-20 | 11 |  |
-| 7 | Interplay Collection 2 |  |  | 2020-05-20 | 6 |  |
-| 8 | Mega Cat Studios Collection 1 |  |  | 2020-05-20 | 10 |  |
-| 9 | Piko Interactive Collection 1 (Legacy) |  |  | 2020-05-20 | 20 |  |
-| 10 | Technōs Collection 1 (Legacy) |  |  | 2020-05-20 | 8 |  |
 | 11 | Xeno Crisis & Tanglewood |  |  | 2020-10-23 | 2 |  |
-| 12 | The Oliver Twins Collection (Legacy) |  |  | 2020-10-23 | 11 |  |
-| 13 | Atari Lynx Collection 1 (Legacy) |  |  | 2020-11-27 | 17 |  |
-| 14 | Atari Lynx Collection 2 (Legacy) |  |  | 2020-11-27 | 8 |  |
-| 15 | Jaleco Collection 1 |  |  | 2021-05-22 | 10 |  |
-| 16 | Piko Interactive Collection 2 (Legacy) |  |  | 2021-05-22 | 13 |  |
-| 17 | Indie Heroes Collection 1 (Legacy) |  |  | 2021-07-30 | 14 |  |
-| 18 | Worms Collection 1 |  |  | 2021-07-30 | 3 |  |
-| 19 | Codemasters Collection 1 (Legacy) |  |  | 2021-08-27 | 17 |  |
-| 20 | Mega Cat Studios Collection 2 |  |  | 2021-09-29 | 8 |  |
-| 21 | Intellivision Collection 1 (Legacy) |  |  | 2021-12-08 | 12 |  |
 | 22 | The Bitmap Brothers Collection 1 |  |  | 2021-12-08 | 5 |  |
-| 23 | Renovation Collection 1 |  |  | 2022-03-31 | 12 |  |
-| 24 | Gremlin Collection 1 |  |  | 2022-03-31 | 6 |  |
-| 25 | Morphcat Games Collection 1 |  |  | 2022-06-29 | 5 |  |
-| 26 | Intellivision Collection 2 (Legacy) |  |  | 2022-06-29 | 12 |  |
 | 27 | Alwa's Awakening & Cathedral |  |  | 2022-11-04 | 2 |  |
-| 28 | Indie Heroes Collection 2 |  |  | 2023-01-31 | 12 |  |
-| 29 | Piko Interactive Collection 3 |  |  | 2023-05-31 | 10 |  |
-| 30 | The Sydney Hunter Collection |  |  | 2023-08-11 | 4 |  |
 | 31 | Sunsoft Collection 1 |  |  | 2023-09-28 | 6 |  |
-| 32 | Full Void |  |  | 2023-11-14 | 1 |  |
-| 33 | Duke Nukem Collection 1 |  |  | 2023-11-28 | 3 |  |
-| 34 | Duke Nukem Collection 2 |  |  | 2023-11-28 | 3 |  |
 | 35 | Goodboy Galaxy & Witch n' Wiz |  |  | 2023-11-28 | 2 |  |
 | 36 | Demons of Asteborg & Astebros |  |  | 2023-11-28 | 2 |  |
-| 37 | Indie Heroes Collection 3 |  |  |  | 12 |  |
 | 38 | Sunsoft Collection 2 |  |  |  | 7 |  |
-| 39 | Piko Interactive Collection 3 |  |  |  | 10 |  |
-| 40 | Tomb Raider Collection 1 |  |  | 2024-08-30 | 3 |  |
-| 41 | Legacy of Kain Collection |  |  | 2024-09-30 | 2 |  |
 | 42 | Metal Dragon/Life On Mars |  |  | 2024-12-31 | 2 |  |
-| 43 | Indie Heroes Collection 4 |  |  | 2025-02-01 | 11 |  |
 | 44 | Broken Sword Collection |  |  | 2025-02-01 | 2 |  |
-| 45 | Tomb Raider Collection 2 |  |  | 2025-04 | 2 |  |
-| 46 | Gremlin Collection 2 |  |  | 2025-04 | 4 |  |
 | 47 | Activision Collection 1 |  |  | 2025-11 | 15 |  |
 | 48 | Rare Collection 1 |  |  | 2025-11 | 12 |  |
 | 49 | The Turrican Collection |  |  | 2026-02 | 8 |  |
-| 50 | Mega Cat Studios Collection 3 |  |  | 2026-04 | 10 |  |
 | 51 | Activision Collection 2 |  |  | 2026-04 | 15 |  |
-| 52 | Activision Collection 3 |  |  | 2026-06 | 13 |  |
 | 53 | Banjo-Kazooie Double Pack |  |  | 2026-10-30 | 2 |  |
-| 54 | James Pond Collection |  |  | 2026-12-04 | 4 |  |
 
 ### Home Computer
 
@@ -114,8 +74,6 @@
 | 8 | The Bitmap Brothers Collection 2 |  |  | 2024-09-30 | 6 |  |
 | 9 | Roguecraft DX |  |  | 2025-08-29 | 1 |  |
 | 10 | The Llamasoft Collection |  |  | 2025-11 | 27 |  |
-| 11 | The Doom Collection |  |  | 2026-10-30 |  |  |
-| 12 | The Last Ninja e IK Collection |  |  | 2026-12-04 | 14 |  |
 
 ## Super Pocket
 
@@ -123,11 +81,59 @@
 |---|---|---|---|---|---|---|---|---|---|
 | Super Pocket Data East Edition | Hyper Mega Tech |  | 2025 |  |  |  |  |  | 18 |
 | Super Pocket Neogeo Edition | Hyper Mega Tech |  | 2025 |  |  |  |  |  | 14 |
-| Super Pocket Activision Edition | Hyper Mega Tech |  |  |  |  |  |  |  | 34 |
 | Super Pocket Atari Edition | Hyper Mega Tech |  |  |  |  |  |  |  | 50 |
 | Super Pocket Atari Woodgrain Special Edition | Hyper Mega Tech |  |  |  |  |  |  |  | 50 |
 | Super Pocket Capcom Edition | Hyper Mega Tech |  |  |  |  |  |  |  | 12 |
-| Super Pocket Neogeo Limited Edition | Hyper Mega Tech |  |  |  |  |  |  |  | 14 |
 | Super Pocket Rare Edition | Hyper Mega Tech |  |  |  |  |  |  |  | 14 |
 | Super Pocket Taito Edition | Hyper Mega Tech |  |  |  |  |  |  |  | 18 |
 | Super Pocket Technos Edition | Hyper Mega Tech |  |  |  |  |  |  |  | 15 |
+
+## Deseos
+
+| Qué | Estado | Tienda |
+|---|---|---|
+| Super Pocket Activision Edition | Deseado |  |
+| Super Pocket Neogeo Limited Edition | Deseado |  |
+| Evercade Nexus | Deseado |  |
+| Atari Collection 1 | Deseado |  |
+| Namco Museum Collection 1 | Deseado |  |
+| Data East Collection 1 | Deseado |  |
+| Interplay Collection 1 | Deseado |  |
+| Atari Collection 2 | Deseado |  |
+| Namco Museum Collection 2 | Deseado |  |
+| Interplay Collection 2 | Deseado |  |
+| Mega Cat Studios Collection 1 | Deseado |  |
+| Piko Interactive Collection 1 | Deseado |  |
+| Technōs Collection 1 | Deseado |  |
+| The Oliver Twins Collection | Deseado |  |
+| Atari Lynx Collection 1 | Deseado |  |
+| Atari Lynx Collection 2 | Deseado |  |
+| Jaleco Collection 1 | Deseado |  |
+| Piko Interactive Collection 2 | Deseado |  |
+| Indie Heroes Collection 1 | Deseado |  |
+| Worms Collection 1 | Deseado |  |
+| Codemasters Collection 1 | Deseado |  |
+| Mega Cat Studios Collection 2 | Deseado |  |
+| Intellivision Collection 1 | Deseado |  |
+| Renovation Collection 1 | Deseado |  |
+| Gremlin Collection 1 | Deseado |  |
+| Morphcat Games Collection 1 | Deseado |  |
+| Intellivision Collection 2 | Deseado |  |
+| Indie Heroes Collection 2 | Deseado |  |
+| Piko Interactive Collection 3 | Deseado |  |
+| The Sydney Hunter Collection | Deseado |  |
+| Full Void | Deseado |  |
+| Duke Nukem Collection 1 | Deseado |  |
+| Duke Nukem Collection 2 | Deseado |  |
+| Indie Heroes Collection 3 | Deseado |  |
+| Piko Interactive Collection 3 | Deseado |  |
+| Tomb Raider Collection 1 | Deseado |  |
+| Legacy of Kain Collection | Deseado |  |
+| Indie Heroes Collection 4 | Deseado |  |
+| Tomb Raider Collection 2 | Deseado |  |
+| Gremlin Collection 2 | Deseado |  |
+| Mega Cat Studios Collection 3 | Deseado |  |
+| Activision Collection 3 | Deseado |  |
+| James Pond Collection | Deseado |  |
+| The Doom Collection | Deseado |  |
+| The Last Ninja e IK Collection | Deseado |  |

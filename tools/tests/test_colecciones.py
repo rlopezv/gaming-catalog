@@ -38,12 +38,13 @@ class ColeccionesTest(unittest.TestCase):
             "consolas": [dict(console_id="u1", model_id="m1", owned="Yes", color="Plata")],
             "juegos": [dict(game_id="g1", family="Game Boy", title="Tetris", owned="No", status="Purchased",
                             store="Amazon", release_date="1989-06")],
-            "contenido": [dict(parent_id="g1", title="Tetris")],
+            "contenido": [dict(parent_id="g1", title="Tetris"), dict(parent_id="m1", title="Tetris"),
+                          dict(parent_id="m1", title="Dr. Mario")],
         })
         errors, warnings = colecciones.validate(self.data)
         self.assertEqual((errors, warnings), ([], []))
         page, counts = colecciones.render("retro", "<!-- x -->", self.data)
-        self.assertEqual(counts, {"consolas": 1, "juegos": 0, "deseos": 1})
+        self.assertEqual(counts, {"consolas": 1, "cartuchos": 0, "juegos": 2, "deseos": 1})
         self.assertIn("| Game Boy Pocket | Nintendo |  | 1996 |", page)
 
     def test_errors(self):

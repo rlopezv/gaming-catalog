@@ -193,9 +193,9 @@ def make_index(data, groups):
 
 
 def make_collections_index(collections):
-    lines = ["", "## Otras colecciones", "", "| Colección | Consolas | Juegos | Deseos |", "|---|--:|--:|--:|"]
+    lines = ["", "## Otras colecciones", "", "| Colección | Consolas | Cartuchos | Juegos | Deseos |", "|---|--:|--:|--:|--:|"]
     for catalog, title, counts in collections:
-        lines.append(f"| {link(title, catalog + '.md')} | {counts['consolas']} | {counts['juegos']} | {counts['deseos']} |")
+        lines.append(f"| {link(title, catalog + '.md')} | {counts['consolas']} | {counts['cartuchos']} | {counts['juegos']} | {counts['deseos']} |")
     return "\n".join(lines) + "\n"
 
 

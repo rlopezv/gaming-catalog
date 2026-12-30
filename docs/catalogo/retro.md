@@ -1,7 +1,7 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
 # Consolas retro
 
-27 consolas · 0 juegos · 0 deseos
+27 consolas · 0 cartuchos · 0 juegos · 0 deseos
 
 ## Game Boy
 

@@ -167,10 +167,16 @@ def render(catalog: str, header: str, data_dir: Path = DATA) -> tuple[str, dict]
     units = [u for u in tables["consolas"] if u["owned"] == "Yes"]
     games = [g for g in tables["juegos"] if g["owned"] == "Yes"]
     wishes = [u for u in tables["consolas"] if u["owned"] == "No"] + [g for g in tables["juegos"] if g["owned"] == "No"]
-    counts = {"consolas": len(units), "juegos": len(games), "deseos": len(wishes)}
+    def number(value) -> int:
+        return int(value) if text(value).isdigit() else 0
+
+    titles = (sum(len(content.get(u["model_id"], [])) or number(models.get(u["model_id"], {}).get("builtin_games_count"))
+                  for u in units)
+              + sum(len(content.get(g["game_id"], [])) or number(g["games_count"]) for g in games))
+    counts = {"consolas": len(units), "cartuchos": len(games), "juegos": titles, "deseos": len(wishes)}
 
     lines = [header, f"# {spec['catalogs'][catalog]}", "",
-             f"{len(units)} consolas · {len(games)} juegos · {len(wishes)} deseos", ""]
+             f"{len(units)} consolas · {len(games)} cartuchos · {titles} juegos · {len(wishes)} deseos", ""]
     families = sorted({models[u["model_id"]]["family"] for u in units if u["model_id"] in models} |
                       {g["family"] for g in games}, key=str.casefold)
     for family in families:
