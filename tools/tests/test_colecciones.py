@@ -45,8 +45,8 @@ class ColeccionesTest(unittest.TestCase):
         self.assertEqual((errors, warnings), ([], []))
         page, counts = colecciones.render("retro", "<!-- x -->", self.data)
         self.assertEqual(counts, {"consolas": 1, "cartuchos": 0, "juegos": 2, "deseos": 1})
-        self.assertIn("| Game Boy Pocket | Sí |  | Nintendo |  | 1996 |", page)
-        self.assertIn("| Tetris | No | Comprado (Amazon) |", page)
+        self.assertIn("| Game Boy Pocket | Sí | Nintendo |  | 1996 |", page)
+        self.assertIn("| Tetris | Comprado (Amazon) |", page)
 
     def test_errors(self):
         self.write("evercade", {
