@@ -1,7 +1,7 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
 # Evercade y Hyper Mega Tech
 
-12 consolas · 48 cartuchos · 590 juegos · 6 deseos
+12 consolas · 48 cartuchos · 590 juegos · 8 deseos
 
 ## Evercade
 
@@ -117,8 +117,8 @@
 | 8 | The Bitmap Brothers Collection 2 | Sí | Standard | EUR-ES | 2024-09-30 | <details><summary>6</summary>Cadaver<br>Cadaver: The Payoff<br>The Chaos Engine 2<br>Gods<br>Magic Pockets<br>Z</details> |  |
 | 9 | Roguecraft DX | Sí | Standard | EUR-ES | 2025-08-29 | <details><summary>1</summary>Roguecraft DX</details> |  |
 | 10 | The Llamasoft Collection | Sí | Standard | EUR-ES | 2025-08-29 | <details><summary>27</summary>Abductor<br>Andes Attack<br>Deflex V<br>Gridrunner (VIC-20)<br>Hellgate (VIC-20)<br>Laser Zone (VIC-20)<br>Matrix: Gridrunner 2 (VIC-20)<br>Metagalactic Llamas: Battle at the Edge of Time (VIC-20)<br>Ratman!<br>Anciptial<br>Attack of the Mutant Camels<br>Batalyx<br>Gridrunner (C64)<br>Hellgate (C64)<br>Hover Bovver<br>Laser Zone (C64)<br>Matrix: Gridrunner 2 (C64)<br>Metagalactic Llamas: Battle at the Edge of Time (C64)<br>Revenge of the Mutant Camels (C64)<br>Revenge of the Mutant Camels II<br>Sheep in Space<br>Voidrunner<br>City Bomb<br>Superdeflex<br>Llamatron 2112<br>Revenge of the Mutant Camels (Atari ST)<br>Super Gridrunner</details> |  |
-| 11 | The Doom Collection |  | Standard | EUR-ES | 2026-10-30 | <details><summary>2</summary>Doom<br>Doom II: Hell on Earth</details> |  |
-| 12 | The Last Ninja and IK Collection |  | Standard | EUR-ES | 2026-12-04 | <details><summary>14</summary>International Karate (C64)<br>International Karate + (C64)<br>The Last Ninja<br>Last Ninja 2: Back with a Vengeance (C64)<br>Last Ninja 3 (C64)<br>Ninja Remix<br>International Karate (ZX Spectrum)<br>International Karate + (ZX Spectrum)<br>Last Ninja 2: Back with a Vengeance (ZX Spectrum)<br>International Karate (Atari ST)<br>International Karate + (Atari ST)<br>Last Ninja 2: Back with a Vengeance (Atari ST)<br>Last Ninja 3 (Atari ST)<br>Last Ninja Remix</details> |  |
+| 11 | The Doom Collection | Deseado | Standard | EUR-ES | 2026-10-30 | <details><summary>2</summary>Doom<br>Doom II: Hell on Earth</details> |  |
+| 12 | The Last Ninja and IK Collection | Deseado | Standard | EUR-ES | 2026-12-04 | <details><summary>14</summary>International Karate (C64)<br>International Karate + (C64)<br>The Last Ninja<br>Last Ninja 2: Back with a Vengeance (C64)<br>Last Ninja 3 (C64)<br>Ninja Remix<br>International Karate (ZX Spectrum)<br>International Karate + (ZX Spectrum)<br>Last Ninja 2: Back with a Vengeance (ZX Spectrum)<br>International Karate (Atari ST)<br>International Karate + (Atari ST)<br>Last Ninja 2: Back with a Vengeance (Atari ST)<br>Last Ninja 3 (Atari ST)<br>Last Ninja Remix</details> |  |
 
 ## Super Pocket
 
