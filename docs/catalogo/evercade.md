@@ -7,11 +7,11 @@
 
 | Modelo | Colección | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Integrados |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Evercade EXP | Sí | Blaze Entertainment |  |  |  |  | Standard | EUR-ES |  | <details><summary>18</summary>1942<br>1943<br>1944: The Loop Master<br>Bionic Commando<br>Captain Commando<br>Commando<br>Final Fight<br>Forgotten Worlds<br>Ghouls 'n Ghosts<br>Legendary Wings<br>MERCS<br>Street Fighter II' Hyper Fighting<br>Strider<br>Vulgus<br>Mega Man<br>Mega Man 2<br>Mega Man X<br>Breath of Fire</details> |
-| Evercade EXP-R | Sí | Blaze Entertainment |  |  |  |  | Standard | EUR-ES |  | 0 |
-| Evercade Nexus | Deseado | Blaze Entertainment |  |  |  |  | Standard | EUR-ES |  |  |
-| Evercade VS | Sí | Blaze Entertainment |  |  |  |  | Standard | EUR-ES |  | 0 |
-| Evercade VS-R | Sí | Blaze Entertainment |  |  |  |  | Standard | EUR-ES |  | 0 |
+| Evercade VS | Sí | Blaze Entertainment |  | 2021 |  |  | Standard | EUR-ES |  | 0 |
+| Evercade EXP | Sí | Blaze Entertainment |  | 2022 |  |  | Standard | EUR-ES |  | <details><summary>18</summary>1942<br>1943<br>1944: The Loop Master<br>Bionic Commando<br>Captain Commando<br>Commando<br>Final Fight<br>Forgotten Worlds<br>Ghouls 'n Ghosts<br>Legendary Wings<br>MERCS<br>Street Fighter II' Hyper Fighting<br>Strider<br>Vulgus<br>Mega Man<br>Mega Man 2<br>Mega Man X<br>Breath of Fire</details> |
+| Evercade EXP-R | Sí | Blaze Entertainment |  | 2024 |  |  | Standard | EUR-ES |  | 0 |
+| Evercade VS-R | Sí | Blaze Entertainment |  | 2024 |  |  | Standard | EUR-ES |  | 0 |
+| Evercade Nexus | Deseado | Blaze Entertainment |  | 2026 |  |  | Standard | EUR-ES |  |  |
 
 ### Arcade
 
