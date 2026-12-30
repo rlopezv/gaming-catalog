@@ -5,72 +5,72 @@
 
 ## Game Boy
 
-| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Game Boy | Nintendo |  |  |  | Gris |  |  |  |  |  |
-| Game Boy Color | Nintendo |  |  |  | Gris |  |  |  |  |  |
-| Game Boy Pocket | Nintendo |  |  |  |  |  |  |  |  |  |
+| Modelo | Tengo | Deseado | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Game Boy | Sí |  | Nintendo |  |  |  | Gris |  |  |  |  |
+| Game Boy Color | Sí |  | Nintendo |  |  |  | Gris |  |  |  |  |
+| Game Boy Pocket | Sí |  | Nintendo |  |  |  |  |  |  |  |  |
 
 ## Game Boy Advance
 
-| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Game Boy Advance | Nintendo |  |  |  | Carcasa Super Famicom |  |  |  |  |  |
-| Game Boy Advance SP | Nintendo |  |  |  |  | NES Classic Edition |  |  |  |  |
-| Game Boy Advance SP | Nintendo |  |  |  | Plateada |  |  |  |  |  |
-| Game Boy Micro | Nintendo |  |  |  | Azul |  |  |  |  |  |
+| Modelo | Tengo | Deseado | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Game Boy Advance | Sí |  | Nintendo |  |  |  | Carcasa Super Famicom |  |  |  |  |
+| Game Boy Advance SP | Sí |  | Nintendo |  |  |  |  | NES Classic Edition |  |  |  |
+| Game Boy Advance SP | Sí |  | Nintendo |  |  |  | Plateada |  |  |  |  |
+| Game Boy Micro | Sí |  | Nintendo |  |  |  | Azul |  |  |  |  |
 
 ## Game Gear
 
-| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Game Gear | Sega |  |  |  | Negra |  |  |  |  |  |
+| Modelo | Tengo | Deseado | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Game Gear | Sí |  | Sega |  |  |  | Negra |  |  |  |  |
 
 ## Neo Geo Pocket
 
-| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Neo Geo Pocket Color | SNK |  |  |  | Carbono |  |  |  |  |  |
-| Neo Geo Pocket Color | SNK |  |  |  | Blanca platino |  |  |  |  |  |
+| Modelo | Tengo | Deseado | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Neo Geo Pocket Color | Sí |  | SNK |  |  |  | Carbono |  |  |  |  |
+| Neo Geo Pocket Color | Sí |  | SNK |  |  |  | Blanca platino |  |  |  |  |
 
 ## Nintendo 3DS
 
-| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
-|---|---|---|---|---|---|---|---|---|---|---|
-| New Nintendo 2DS XL | Nintendo |  |  |  | Blanca |  |  |  |  |  |
-| Nintendo 2DS | Nintendo |  |  |  | Gris y azul |  |  |  |  |  |
-| Nintendo 3DS | Nintendo |  |  |  | Negra |  |  |  |  |  |
-| Nintendo 3DS XL | Nintendo |  |  |  | Gris |  |  |  |  |  |
+| Modelo | Tengo | Deseado | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| New Nintendo 2DS XL | Sí |  | Nintendo |  |  |  | Blanca |  |  |  |  |
+| Nintendo 2DS | Sí |  | Nintendo |  |  |  | Gris y azul |  |  |  |  |
+| Nintendo 3DS | Sí |  | Nintendo |  |  |  | Negra |  |  |  |  |
+| Nintendo 3DS XL | Sí |  | Nintendo |  |  |  | Gris |  |  |  |  |
 
 ## Nintendo DS
 
-| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Nintendo DS | Nintendo |  |  |  |  |  |  |  |  |  |
-| Nintendo DS Lite | Nintendo |  |  |  | Negra |  |  |  |  |  |
-| Nintendo DSi | Nintendo |  |  |  | Negra |  |  |  |  |  |
-| Nintendo DSi XL | Nintendo |  |  |  | Roja | Super Mario Bros. 25th Anniversary |  |  |  |  |
+| Modelo | Tengo | Deseado | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Nintendo DS | Sí |  | Nintendo |  |  |  |  |  |  |  |  |
+| Nintendo DS Lite | Sí |  | Nintendo |  |  |  | Negra |  |  |  |  |
+| Nintendo DSi | Sí |  | Nintendo |  |  |  | Negra |  |  |  |  |
+| Nintendo DSi XL | Sí |  | Nintendo |  |  |  | Roja | Super Mario Bros. 25th Anniversary |  |  |  |
 
 ## PS Vita
 
-| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
-|---|---|---|---|---|---|---|---|---|---|---|
-| PS Vita PCH-1000 | Sony |  |  |  | Negra |  |  |  |  |  |
-| PS Vita PCH-2000 | Sony |  |  |  | Negra |  |  |  |  |  |
+| Modelo | Tengo | Deseado | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| PS Vita PCH-1000 | Sí |  | Sony |  |  |  | Negra |  |  |  |  |
+| PS Vita PCH-2000 | Sí |  | Sony |  |  |  | Negra |  |  |  |  |
 
 ## PSP
 
-| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
-|---|---|---|---|---|---|---|---|---|---|---|
-| PSP Go | Sony |  |  |  | Negra |  |  |  |  |  |
-| PSP Street E1000 | Sony |  |  |  | Negra |  |  |  |  |  |
-| PSP-1000 | Sony |  |  |  | Negra |  |  |  |  |  |
-| PSP-2000 | Sony |  |  |  | Negra |  |  |  |  |  |
-| PSP-3000 | Sony |  |  |  | Negra |  |  |  |  |  |
+| Modelo | Tengo | Deseado | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| PSP Go | Sí |  | Sony |  |  |  | Negra |  |  |  |  |
+| PSP Street E1000 | Sí |  | Sony |  |  |  | Negra |  |  |  |  |
+| PSP-1000 | Sí |  | Sony |  |  |  | Negra |  |  |  |  |
+| PSP-2000 | Sí |  | Sony |  |  |  | Negra |  |  |  |  |
+| PSP-3000 | Sí |  | Sony |  |  |  | Negra |  |  |  |  |
 
 ## WonderSwan
 
-| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |
-|---|---|---|---|---|---|---|---|---|---|---|
-| WonderSwan | Bandai |  |  |  | Azul translúcida |  |  |  |  |  |
-| WonderSwan Color | Bandai |  |  |  | Azul translúcida |  |  |  |  |  |
+| Modelo | Tengo | Deseado | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Integrados |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| WonderSwan | Sí |  | Bandai |  |  |  | Azul translúcida |  |  |  |  |
+| WonderSwan Color | Sí |  | Bandai |  |  |  | Azul translúcida |  |  |  |  |

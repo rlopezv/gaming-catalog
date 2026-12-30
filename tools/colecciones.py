@@ -157,6 +157,11 @@ def details(titles) -> str:
     return f"<details><summary>{len(titles)}</summary>{'<br>'.join(md(t) for t in titles)}</details>"
 
 
+def has(item: dict) -> str:
+    """Columna «Tengo»: Sí si se posee; si no, No."""
+    return "Sí" if item["owned"] == "Yes" else "No"
+
+
 def wished(item: dict) -> str:
     """Columna «Deseado»: Sí, Reservado o Comprado (y la tienda) si es un deseo; si no, vacía."""
     if item["owned"] != "Wish":
@@ -194,14 +199,14 @@ def render(catalog: str, header: str, data_dir: Path = DATA) -> tuple[str, dict]
         fam_units = sorted((u for u in all_units if models.get(u["model_id"], {}).get("family") == family),
                            key=lambda u: (models[u["model_id"]]["release_year"] or "9999", models[u["model_id"]]["model"].casefold()))
         if fam_units:
-            lines += ["| Modelo | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Deseado | Integrados |",
-                      "|---|---|---|---|---|---|---|---|---|---|---|"]
+            lines += ["| Modelo | Tengo | Deseado | Fabricante | Nº modelo | Año | Resolución | Color | Edición | Región | Estado | Integrados |",
+                      "|---|---|---|---|---|---|---|---|---|---|---|---|"]
             for u in fam_units:
                 m = models[u["model_id"]]
                 builtin = details(content.get(m["model_id"], [])) or text(m["builtin_games_count"])
-                lines.append(row(m["model"], m["manufacturer"], m["model_number"], m["release_year"], m["resolution"],
-                                 u["color"], u["edition"], u["region"], COMPLETE.get(u["complete"], u["complete"]), wished(u),
-                                 builtin))
+                lines.append(row(m["model"], has(u), wished(u), m["manufacturer"], m["model_number"], m["release_year"],
+                                 m["resolution"], u["color"], u["edition"], u["region"],
+                                 COMPLETE.get(u["complete"], u["complete"]), builtin))
             lines.append("")
         fam_games = [g for g in all_games if g["family"] == family]
         for line_name in sorted({g["line"] for g in fam_games}, key=str.casefold):
@@ -209,13 +214,13 @@ def render(catalog: str, header: str, data_dir: Path = DATA) -> tuple[str, dict]
                             key=lambda g: (int(g["number"]) if g["number"].isdigit() else 9999, g["title"].casefold()))
             if line_name:
                 lines += [f"### {md(line_name)}", ""]
-            lines += ["| Nº | Título | Edición | Región | Salida | Juegos | Estado | Deseado |",
-                      "|--:|---|---|---|---|---|---|---|"]
+            lines += ["| Nº | Título | Tengo | Deseado | Edición | Región | Salida | Juegos | Estado |",
+                      "|--:|---|---|---|---|---|---|---|---|"]
             for g in subset:
                 inside = details(content.get(g["game_id"], [])) or text(g["games_count"])
                 title = g["title"] + (" (Legacy)" if g["legacy"] == "Yes" else "")
-                lines.append(row(g["number"], title, g["edition"], g["region"], g["release_date"], inside,
-                                 COMPLETE.get(g["complete"], g["complete"]), wished(g)))
+                lines.append(row(g["number"], title, has(g), wished(g), g["edition"], g["region"], g["release_date"], inside,
+                                 COMPLETE.get(g["complete"], g["complete"])))
             lines.append("")
     return "\n".join(lines), counts
 
