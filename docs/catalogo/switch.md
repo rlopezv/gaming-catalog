@@ -14,7 +14,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
-| A Hat in Time |  | EUR-ES | 2019-10-18 | Gears for Breakfast | Humble Games | N/D | 9 | 76 | 78 |
+| A Hat in Time |  | EUR | 2019-10-18 | Gears for Breakfast | Humble Games | N/D | 9 | 76 | 78 |
 | A Little Golf Journey |  | RF | 2022-08-03 | Okidokico | Limited Run Games | Limited Run Games | 10 | 80 | 78 |
 | A Little to the Left | Extra Tidy Edition | EUR-ES | 2024-10-18 | Max Inferno | Secret Mode | Flashpoint | 3 | 76 | 77 |
 | A Space for the Unbound |  | EUR-ES | 2024-05-10 | Mojiken Studio | Tesura Games | Tesura Games | 10 | 85 | 85 |
@@ -28,17 +28,17 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Aeterna Noctis |  | EUR-ES | 2022-11-04 | Aeternum Game Studios | Selecta Play | Selecta Play | 32 | 67 | 72 |
 | Afterimage | Deluxe Edition | EUR-ES | 2023-04-25 | Aurogon Shanghai | Maximum Games | Tesura Games | 25 | 64 | 67 |
 | Aggelos |  | EUR-ES | 2019-09-20 | Storybird Games | PQube | Meridiem Games | 9 | 79 | 74 |
-| Aggelos 2 |  | EUR-ES | 2026-08-27 | Wonderboy Bobi | PQube | PQube [*] |  | 75 | 75 |
+| Aggelos 2 |  | EUR-ES | 2026-08-27 | Wonderboy Bobi | PQube | Meridiem Games |  | 75 | 75 |
 | AK-Xolotl |  | EUR-ES | 2024-03-31 | 2Awesome Studio | Playstack | Tesura Games | 7 | 75 | 69 |
 | Alex Kidd in Miracle World DX |  | EUR-ES | 2021-06-22 | Jankenteam | Merge Games | Tesura Games | 3 | 65 | 64 |
-| **Alwa's Collection** |  | EUR-ES | 2021-12-17 |  | Clear River Games | N/D |  |  |  |
+| **Alwa's Collection** |  | EUR | 2021-12-17 |  | Clear River Games | Game Outlet Europe |  |  |  |
 | ↳ Alwa's Awakening |  |  |  | Elden Pixels |  |  | 10 | 75 | 72 |
 | ↳ Alwa's Legacy |  |  |  | Elden Pixels |  |  | 14 | 80 | 78 |
 | American Arcadia |  | EUR-ES | 2026-10-09 | Out of the Blue Games | Tesura Games | Tesura Games |  |  |  |
 | Animal Crossing: New Horizons |  | EUR-ES | 2020-03-20 | Nintendo EPD | Nintendo | Nintendo Ibérica | 100 | 90 | 90 |
 | Animal Well |  | RF | N/D | Shared Memory | Limited Run Games | Limited Run Games | 7 | 90 | 89 |
 | Another Code: Recollection |  | EUR-ES | 2024-01-19 | Arc System Works | Nintendo | Nintendo Ibérica | 17 | 73 | 74 |
-| Antonblast |  | EUR-ES | 2025-11-07 | Summitsphere | Fangamer | N/D | 20 | 87 | 84 |
+| Antonblast |  | EUR | 2025-11-07 | Summitsphere | Fangamer | Fangamer | 20 | 87 | 84 |
 | **Apollo Justice: Ace Attorney Trilogy** |  | USA | 2024-01-25 |  | Capcom | Capcom |  |  |  |
 | ↳ Apollo Justice: Ace Attorney |  |  |  | Capcom |  |  |  |  |  |
 | ↳ Phoenix Wright: Ace Attorney - Dual Destinies |  |  |  | Capcom |  |  |  |  |  |
@@ -49,7 +49,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Arms |  | EUR-ES | 2017-06-16 | Nintendo EPD | Nintendo | Nintendo Ibérica | 20 | 77 | 78 |
 | art of rally | Deluxe Edition | EUR-ES | 2023-09-29 | Funselektor Labs | Meridiem Games | Meridiem Games | 71 | 74 | 81 |
 | Assault Suit Leynos 2 Saturn Tribute |  | JPN | 2024-04-25 | City Connection | City Connection | City Connection | 3 | 81 | 80 |
-| Assault Suit Leynos 2 Saturn Tribute |  | EUR-ES | 2025-05-22 | City Connection | Clear River Games | N/D | 3 | 81 | 80 |
+| Assault Suit Leynos 2 Saturn Tribute |  | EUR | 2025-05-22 | City Connection | Clear River Games | Game Outlet Europe | 3 | 81 | 80 |
 | Assault Suits Valken Declassified |  | JPN | 2025-03-27 | M2 | SUPERDELUXE GAMES | SUPERDELUXE GAMES | 3 | 76 | 76 |
 | Astalon: Tears of the Earth | #138 | RF | N/D | LABS Works | Limited Run Games | Limited Run Games | 12 | 82 | 84 |
 | **Asterix Maxi Collection** |  | EUR-ES | 2025-04-03 |  | Microids | Meridiem Games |  |  |  |
@@ -62,8 +62,8 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Astral Chain |  | EUR-IT | 2019-08-30 | PlatinumGames | Nintendo | Nintendo Italia | 21 | 87 | 87 |
 | Astroneer |  | EUR-ES | 2022-02-18 | System Era Softworks | Gearbox Publishing | N/D | 24 | 76 | 75 |
 | Astronite |  | EUR-ES | 2022-12-02 | Dume Games Studio | JanduSoft | Selecta Vision | 7 | 73 | 71 |
-| Atari 50: The Anniversary Celebration | Steelbook Edition | EUR-ES | N/D | Digital Eclipse | Atari | N/D | 9 | 89 | 86 |
-| Atari 50: The Anniversary Celebration | Steelbook Expandida | EUR-ES | 2024-11-08 | Digital Eclipse | Atari | N/D | 9 | 89 | 86 |
+| Atari 50: The Anniversary Celebration | Steelbook Edition | EUR | 2022-11-11 | Digital Eclipse | Atari | N/D | 9 | 89 | 86 |
+| Atari 50: The Anniversary Celebration | Steelbook Expandida | EUR-ES | 2024-11-08 | Digital Eclipse | Atari | Meridiem Games | 9 | 89 | 86 |
 | Axiom Verge | Multiverse Edition | EUR-FR | 2018-01-26 | Thomas Happ Games | BadLand Games | N/D | 11 | 87 | 85 |
 | Axiom Verge 2 | #123 | RF | N/D | Thomas Happ Games | Limited Run Games | Limited Run Games | 9 | 76 | 78 |
 | **Azure Striker Gunvolt Trilogy Enhanced** |  | JPN | 2025-07-24 |  | Inti Creates | Inti Creates |  |  |  |
@@ -76,11 +76,11 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
 | Baba Is You |  | USA | 2022-06-17 | Hempuli Oy | Fangamer | Fangamer | 30 | 84 | 84 |
-| Backbeat |  | EUR-ES | 2024-06-24 | Ichigoichie | Clear River Games | Game Outlet [*] |  |  |  |
+| Backbeat |  | EUR | 2024-06-24 | Ichigoichie | Clear River Games | Game Outlet Europe |  |  |  |
 | Balatro | Special Edition | EUR-ES | 2024-09-17 | LocalThunk | Playstack | bumble3ee | 8 | 90 | 92 |
-| Baldo: The Guardian Owls | First Edition | EUR-ES | 2022-09-23 | NAPS Team | Pix'n Love Games | N/D | 41 | 59 | 57 |
+| Baldo: The Guardian Owls | First Edition | EUR | 2022-09-23 | NAPS Team | Pix'n Love Games | Pix'n Love Games | 41 | 59 | 57 |
 | Baldur's Gate: Enhanced Edition |  | EUR-ES | 2019-09-27 | Beamdog | Skybound Games | Meridiem Games | 55 | 72 |  |
-| BALL x PIT |  | EUR-ES | 2026-05-29 | Kenny Sun | Devolver Digital | Meridiem Games [*] | 20 | 80 | 86 |
+| BALL x PIT |  | EUR-ES | 2026-05-29 | Kenny Sun | Devolver Digital<br>Meridiem Games | Meridiem Games | 20 | 80 | 86 |
 | Baten Kaitos I & II HD Remaster |  | EUR-ES | 2023-09-15 | Monolith Soft | Bandai Namco Entertainment | Bandai Namco Entertainment Ibérica | 120 | 77 | 75 |
 | Battle Axe |  | EUR-UK | 2021-04-30 | Bitmap Bureau | Numskull Games | Reef Entertainment | 12 | 72 | 69 |
 | Bayonetta |  | JPN | 2022-09-30 | PlatinumGames | Nintendo | Nintendo | 16 | 84 | 85 |
@@ -89,8 +89,8 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | ↳ Bayonetta 2 |  |  |  | PlatinumGames |  |  | 13 | 92 | 91 |
 | Bayonetta 3 |  | EUR-ES | 2022-10-28 | PlatinumGames | Nintendo | Nintendo Ibérica | 19 | 86 | 85 |
 | Bayonetta Origins: Cereza and the Lost Demon |  | EUR-ES | 2023-03-17 | PlatinumGames | Nintendo | Nintendo Ibérica | 18 | 80 | 81 |
-| Bear & Breakfast |  | EUR-ES | 2023-09-05 | Gummy Cat | iam8bit | N/D | 26 | 72 | 75 |
-| Berserk Boy |  | EUR-ES | 2025-05-09 | BerserkBoy Games | Red Art Games | N/D | 10 | 81 | 82 |
+| Bear & Breakfast |  | EUR | 2023-09-05 | Gummy Cat | iam8bit<br>Skybound Games | Skybound Games | 26 | 72 | 75 |
+| Berserk Boy |  | EUR-ES | 2025-05-09 | BerserkBoy Games | Red Art Games | Meridiem Games | 10 | 81 | 82 |
 | Beyond Good & Evil 20th Anniversary Edition | #247 | RF | N/D | Ubisoft Montpellier | Limited Run Games | Limited Run Games | 12 | 79 | 80 |
 | Big Brain Academy: Batalla de ingenio |  | EUR-ES | 2021-12-03 | Nintendo EPD<br>indieszero | Nintendo | Nintendo Ibérica | 6 | 73 | 73 |
 | Black Future '88 |  | EUR-UK | 2020-02-14 | SuperScarySnakes | Good Shepherd Entertainment | N/D | 8 | 74 | 75 |
@@ -102,13 +102,13 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | ↳ Blaster Master Zero 3 |  |  |  | Inti Creates |  |  |  |  |  |
 | Blazing Chrome | First Edition | RF | 2022-03-18 | JoyMasher | Pix'n Love Games | Pix'n Love Games | 5 | 79 | 80 |
 | Bloodstained: Curse of the Moon 2 | #98 | RF | 2021-09-01 | Inti Creates | Limited Run Games | Limited Run Games | 10 | 82 | 81 |
-| Bloodstained: Ritual of the Night |  | EUR-ES | 2019-06-27 | ArtPlay | 505 Games | N/D | 21 | 74 | 83 |
-| Blue Fire |  | EUR-ES | 2021-06-25 | Robi Studios | Graffiti Games | U&I Entertainment [*] | 13 | 71 | 71 |
+| Bloodstained: Ritual of the Night |  | EUR | 2019-06-27 | ArtPlay | 505 Games | N/D | 21 | 74 | 83 |
+| Blue Fire |  | EUR | 2021-06-25 | Robi Studios | Graffiti Games | U&I Entertainment | 13 | 71 | 71 |
 | Bō: Path of the Teal Lotus |  | JPN | 2024-07-18 | Squid Shock Studios | Marvelous | Marvelous | 14 | 74 | 80 |
 | Bomb Rush Cyberfunk |  | EUR-UK | 2023-12-05 | Team Reptile | iam8bit | Skybound Games | 14 | 78 | 78 |
 | Boulder Dash: Ultimate Collection |  | EUR-UK | 2022-01-28 | BBG Entertainment | ININ Games | N/D |  | 64 | 65 |
 | Brain Training del Dr. Kawashima para Nintendo Switch |  | EUR-ES | 2020-01-03 | Nintendo EPD<br>indieszero | Nintendo | Nintendo Ibérica | 53 | 64 | 67 |
-| Broforce |  | EUR-ES | 2024-02-23 | Free Lives | Devolver Digital | U&I Entertainment [*] | 10 | 74 | 79 |
+| Broforce |  | EUR | 2024-02-23 | Free Lives | Devolver Digital | U&I Entertainment | 10 | 74 | 79 |
 | Bubble Ghost Remake |  | EUR-ES | 2025-03-27 | Nakama Game Studio | Selecta Play | Selecta Play | 15 | 74 |  |
 | BurgerTime Party! |  | USA | 2019-10-08 | G-Mode | XSEED Games | XSEED Games | 4 | 70 | 65 |
 
@@ -120,7 +120,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Captain Toad: Treasure Tracker |  | EUR-ES | 2018-07-13 | Nintendo EPD<br>Nintendo Software Technology | Nintendo | Nintendo Ibérica | 12 | 82 | 82 |
 | Captain Tsubasa 2: World Fighters |  | EUR-ES | 2026-08-28 | Tamsoft Corporation | Bandai Namco Entertainment | Bandai Namco Entertainment Ibérica |  |  |  |
 | Captain Tsubasa: Rise of New Champions |  | EUR-ES | 2020-08-28 | Tamsoft Corporation | Bandai Namco Entertainment | Bandai Namco Entertainment Ibérica | 24 | 71 | 72 |
-| Carrion |  | EUR-ES | 2021-10-29 | Phobia Game Studio | Devolver Digital | U&I Entertainment [*] | 6 | 76 | 76 |
+| Carrion |  | EUR | 2021-10-29 | Phobia Game Studio | Devolver Digital | U&I Entertainment | 6 | 76 | 76 |
 | Carto |  | USA | N/D | Sunhead Games | iam8bit | iam8bit | 6 | 79 | 77 |
 | **Castlevania Advance Collection** |  | JPN | 2025-07-31 |  | Konami | SUPERDELUXE GAMES |  |  |  |
 | ↳ Castlevania: Aria of Sorrow |  |  |  | M2 |  |  |  |  |  |
@@ -165,14 +165,14 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | ↳ Crash Bandicoot 2: Cortex Strikes Back |  |  |  | Vicarious Visions |  |  |  |  |  |
 | ↳ Crash Bandicoot 3: Warped |  |  |  | Vicarious Visions |  |  |  |  |  |
 | Creature in the Well |  | EUR-ES | 2024-03-15 | Flight School Studio | Tesura Games | Tesura Games | 6 | 76 | 76 |
-| Crime O'Clock |  | EUR-ES | 2023-06-30 | Bad Seed | Just For Games | N/D | 19 | 69 | 73 |
+| Crime O'Clock |  | EUR-ES | 2023-06-30 | Bad Seed | Just For Games | Meridiem Games | 19 | 69 | 73 |
 | Crisis Core: Final Fantasy VII – Reunion |  | EUR-ES | 2022-12-13 | Square Enix<br>TOSE | Square Enix | PLAION | 21 | 77 | 80 |
-| CrossCode |  | EUR-ES | 2020-09-15 | Radical Fish Games | ININ Games | N/D | 55 | 82 | 84 |
+| CrossCode |  | EUR | 2020-09-15 | Radical Fish Games | ININ Games | ININ Games | 55 | 82 | 84 |
 | Crown Trick | Special Edition | EUR-ES | 2021-12-10 | NEXT Studios | Team17<br>Selecta Play | Selecta Vision | 27 | 80 | 81 |
 | Cruis'n Blast |  | EUR-UK | 2021-09-14 | Raw Thrills | GameMill Entertainment<br>Maximum Games | N/D | 5 | 70 | 72 |
 | Crypt Custodian |  | EUR-ES | 2025-08-29 | Kyle Thompson | Curveball Games<br>Top Hat Studios | Meridiem Games | 12 | 83 | 83 |
-| Crypt of the NecroDancer |  | EUR-ES | 2021-04-09 | Brace Yourself Games | Brace Yourself Games | N/D | 23 |  | 87 |
-| Cult of the Lamb |  | EUR-ES | 2023-04-14 | Massive Monster | Devolver Digital | N/D | 20 | 79 | 84 |
+| Crypt of the NecroDancer |  | EUR | 2021-04-09 | Brace Yourself Games | Brace Yourself Games | N/D | 23 |  | 87 |
+| Cult of the Lamb |  | EUR-ES | 2023-04-14 | Massive Monster | Devolver Digital | Meridiem Games | 20 | 79 | 84 |
 | Cuphead |  | EUR-ES | 2022-12-06 | Studio MDHR | Studio MDHR<br>Skybound Games | Meridiem Games | 16 | 87 | 88 |
 | Curse of the Sea Rats |  | EUR-ES | 2023-04-06 | Petoons Studio | PQube | Meridiem Games | 20 | 61 | 66 |
 
@@ -181,20 +181,20 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
 | DAEMON X MACHINA |  | EUR-ES | 2019-09-13 | Marvelous First Studio | Nintendo | Nintendo Ibérica | 22 | 69 | 70 |
-| Dave the Diver | Anniversary Edition | EUR-ES | 2024-06-28 | MINTROCKET | Arc System Works | N/D | 34 | 88 | 90 |
-| de Blob |  | EUR-ES | 2018-06-26 | Blue Tongue Entertainment<br>BlitWorks | THQ Nordic | N/D | 12 | 72 | 72 |
-| de Blob 2 |  | EUR-ES | 2018-08-28 | Blue Tongue Entertainment<br>BlitWorks | THQ Nordic | N/D | 18 | 75 | 71 |
+| Dave the Diver | Anniversary Edition | EUR-ES | 2024-06-28 | MINTROCKET | Arc System Works | Tesura Games | 34 | 88 | 90 |
+| de Blob |  | EUR | 2018-06-26 | Blue Tongue Entertainment<br>BlitWorks | THQ Nordic | THQ Nordic | 12 | 72 | 72 |
+| de Blob 2 |  | EUR | 2018-08-28 | Blue Tongue Entertainment<br>BlitWorks | THQ Nordic | THQ Nordic | 18 | 75 | 71 |
 | Dead Cells |  | EUR-UK | 2018-08-17 | Motion Twin | Merge Games | Merge Games | 32 | 89 | 89 |
 | Dead or School |  | JPN | 2019-08-29 | Studio Nanafushi | Studio Nanafushi | Studio Nanafushi | 25 | 65 | 65 |
-| Death's Door |  | EUR-ES | 2022-10-07 | Acid Nerve | Devolver Digital | N/D | 12 | 89 | 88 |
+| Death's Door |  | EUR | 2022-10-07 | Acid Nerve | Devolver Digital | U&I Entertainment | 12 | 89 | 88 |
 | Death's Gambit: Afterlife | Special Edition | EUR-ES | 2022-03-15 | White Rabbit | Serenity Forge<br>Meridiem Games | Meridiem Games | 20 | 78 | 79 |
-| Demon Throttle |  | EUR-ES | 2022-09-30 | Doinksoft | Devolver Digital | N/D |  |  |  |
+| Demon Throttle |  | EUR | 2022-09-30 | Doinksoft | Devolver Digital | U&I Entertainment |  |  |  |
 | Dex |  | EUR-ES | 2021-02-05 | Dreadlocks Ltd. | QubicGames<br>Red Art Games | Meridiem Games | 14 | 72 | 74 |
 | Disc Room |  | USA | N/D | Terri Vellmann<br>Doseone<br>Kitty Calis<br>Jan Willem Nijman | Devolver Digital<br>Special Reserve Games | Special Reserve Games | 5 | 81 | 82 |
-| Disco Elysium: The Final Cut |  | EUR-ES | 2022-03-15 | ZA/UM | iam8bit<br>Skybound Games | N/D | 35 | 86 | 89 |
-| Discounty |  | EUR-ES | 2025-08-28 | Crinkle Cut Games | PQube | N/D | 20 | 74 | 76 |
+| Disco Elysium: The Final Cut |  | EUR | 2022-03-15 | ZA/UM | iam8bit<br>Skybound Games | Skybound Games | 35 | 86 | 89 |
+| Discounty |  | EUR-ES | 2025-08-21 | Crinkle Cut Games | PQube | Meridiem Games | 20 | 74 | 76 |
 | Disney Illusion Island |  | EUR-ES | 2023-07-28 | Dlala Studios | Disney Electronic Content | Nintendo Ibérica | 10 | 73 | 74 |
-| Dodgeball Academia |  | EUR-ES | 2022-03-25 | Pocket Trap | Humble Games | N/D | 12 | 81 | 78 |
+| Dodgeball Academia |  | EUR | 2022-03-25 | Pocket Trap | Humble Games | Humble Games | 12 | 81 | 78 |
 | Doki Doki Literature Club Plus! |  | EUR-ES | 2021-11-12 | Team Salvato | Serenity Forge | Meridiem Games | 8 | 85 | 87 |
 | Donkey Kong Country Returns HD |  | EUR-ES | 2025-01-16 | Forever Entertainment<br>Retro Studios | Nintendo | Nintendo Ibérica | 20 | 77 | 77 |
 | Donkey Kong Country: Tropical Freeze |  | EUR-ES | 2018-05-04 | Retro Studios | Nintendo | Nintendo Ibérica | 20 | 86 | 84 |
@@ -213,15 +213,15 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Elderand |  | EUR-ES | 2023-09-08 | Mantra<br>Sinergia Games | Graffiti Games | Meridiem Games | 10 | 70 | 70 |
 | Elementallis |  | EUR-ES | 2026-10-30 | AnKae Games | Top Hat Studios<br>Tesura Games | Tesura Games |  | 85 | 86 |
 | Elsie | Magitek Edition | EUR-ES | 2025-07-10 | Knight Shift Games | Meridiem Games | Meridiem Games | 3 | 78 | 77 |
-| Elypse | First Edition | EUR-ES | 2025-09-10 | Hot Chili Games | Pix'n Love Games | N/D | 7 |  |  |
+| Elypse | First Edition | EUR | 2025-09-10 | Hot Chili Games | Pix'n Love Games | Pix'n Love Games | 7 |  |  |
 | Emio – The Smiling Man: Famicom Detective Club |  | EUR-UK | 2024-08-29 | Nintendo EPD<br>MAGES. | Nintendo | Nintendo UK | 15 | 74 | 76 |
 | Ender Lilies: Quietus of the Knights |  | USA | N/D | Adglobe<br>Live Wire | Limited Run Games | Limited Run Games | 20 | 84 | 85 |
-| Ender Magnolia: Bloom in the Mist |  | EUR-ES | 2025-07-25 | Adglobe<br>Live Wire | Clear River Games | N/D | 20 | 85 | 85 |
+| Ender Magnolia: Bloom in the Mist |  | EUR | 2025-07-25 | Adglobe<br>Live Wire | Clear River Games | Game Outlet Europe | 20 | 85 | 85 |
 | Endling: Extinction is Forever |  | EUR-ES | 2022-07-19 | Herobeat Studios | HandyGames | THQ Nordic | 5 | 82 | 79 |
-| Enter/Exit the Gungeon |  | EUR-ES | 2023-04-21 | Dodge Roll<br>Singlecore Games | Devolver Digital | N/D |  |  |  |
+| Enter/Exit the Gungeon |  | EUR | 2023-04-21 | Dodge Roll<br>Singlecore Games | Devolver Digital | U&I Entertainment |  |  |  |
 | Eternum EX |  | EUR-ES | 2020-07-31 | Flynn's Arcade | Red Art Games | Red Art Games | 2 | 67 | 67 |
 | Etherborn |  | USA | 2021-12-10 | Altered Matter | iam8bit | iam8bit | 3 | 62 | 71 |
-| Ever Forward |  | EUR-ES | 2022-03-25 | Pathea Games | PM Studios<br>Numskull Games | N/D | 4 | 65 | 69 |
+| Ever Forward |  | EUR-ES | 2022-03-25 | Pathea Games | PM Studios<br>Numskull Games | Meridiem Games | 4 | 65 | 69 |
 | Evergate |  | EUR-ES | 2021-07-02 | Stone Lantern Games | PQube | Meridiem Games | 9 | 70 | 65 |
 
 ## F
@@ -245,7 +245,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | ↳ Final Fantasy X-2 HD Remaster (descarga) |  |  |  | Square Enix<br>Virtuos |  |  |  |  |  |
 | ↳ Final Fantasy X HD Remaster |  |  |  | Square Enix<br>Virtuos |  |  | 80 | 85 | 83 |
 | Final Vendetta | Collector's Edition | EUR-ES | 2022-06-23 | Bitmap Bureau | Numskull Games | Meridiem Games | 5 | 75 | 69 |
-| Flashback | 25th Anniversary | EUR-ES | N/D | Paul Cuisset<br>Microids | Microids | N/D | 10 | 77 |  |
+| Flashback | 25th Anniversary | EUR-ES | 2018-06-19 | Paul Cuisset<br>Microids | Microids | Meridiem Games | 10 | 77 |  |
 | Front Mission 1st: Remake | Limited Edition | EUR-ES | 2023-03-30 | MegaPixel Studio | Forever Entertainment<br>Microids | Meridiem Games | 50 | 69 | 69 |
 | Fury Unleashed | Bang!! Edition | EUR-ES | 2022-09-29 | Awesome Games Studio | Awesome Games Studio<br>Meridiem Games | Meridiem Games | 25 | 76 | 76 |
 
@@ -260,16 +260,16 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | **Ghost 1.0 + Unepic Collection** |  | RF | 2019-10-09 |  | Eastasiasoft | Play-Asia |  |  |  |
 | ↳ Ghost 1.0 |  |  |  | Francisco Téllez de Meneses |  |  | 20 | 80 | 78 |
 | ↳ Unepic |  |  |  | Francisco Téllez de Meneses |  |  | 40 | 75 | 70 |
-| Ghost Song |  | EUR-ES | 2023-07-28 | Old Moon | Humble Games | N/D | 20 | 72 | 78 |
+| Ghost Song |  | EUR | 2023-07-28 | Old Moon | Humble Games | Humble Games | 20 | 72 | 78 |
 | Ghost Trick: Phantom Detective |  | JPN | 2023-06-30 | Capcom | Capcom | Capcom | 15 | 83 | 82 |
 | Ghostbusters: The Video Game Remastered |  | USA | 2019-10-04 | Saber Interactive | Mad Dog Games | N/D | 15 | 73 | 69 |
-| Golden Force |  | EUR-ES | 2021-03-26 | Storybird Games | PixelHeart | N/D | 10 | 65 | 63 |
+| Golden Force |  | EUR | 2021-03-26 | Storybird Games | PixelHeart<br>Just For Games | Just For Games | 10 | 65 | 63 |
 | Gorogoa |  | USA | N/D | Buried Signal | Annapurna Interactive<br>iam8bit | iam8bit | 5 | 83 | 85 |
 | Gravity Circuit |  | EUR-ES | 2023-12-01 | Domesticated Ant Games | Pix'n Love Games<br>PID Games | Tesura Games | 15 | 89 | 86 |
-| Greak: Memories of Azur |  | EUR-ES | 2021-08-17 | Navegante Entertainment | Team17<br>Sold Out | N/D | 10 | 70 | 72 |
+| Greak: Memories of Azur |  | EUR-ES | 2021-08-17 | Navegante Entertainment | Team17<br>Sold Out | Meridiem Games | 10 | 70 | 72 |
 | Grindstone |  | USA | 2021-06-26 | Capybara Games | iam8bit | iam8bit | 50 | 87 | 86 |
-| Gris |  | EUR-ES | 2025-04-18 | Nomada Studio | Devolver Digital | Meridiem Games [*] | 10 | 83 | 86 |
-| Gunborg: Dark Matters |  | EUR-ES | 2022-03-04 | RICPAU STUDIOS | Red Art Games | N/D | 5 | 76 | 78 |
+| Gris | Devolver Deluxe | EUR-ES | 2025-04-18 | Nomada Studio | Devolver Digital | Meridiem Games [*] | 10 | 83 | 86 |
+| Gunborg: Dark Matters |  | EUR | 2022-03-04 | RICPAU STUDIOS | Red Art Games | Red Art Games | 5 | 76 | 78 |
 | Gunbrick: Reloaded |  | USA | 2022-12-05 | Nitrome | Limited Run Games | Limited Run Games |  | 74 | 70 |
 
 ## H
@@ -277,20 +277,20 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
 | Hades |  | USA | 2021-03-19 | Supergiant Games | Supergiant Games | Supergiant Games | 100 | 93 | 94 |
-| Hardcore Mecha |  | EUR-ES | N/D | RocketPunch Games | Red Art Games | Red Art Games | 15 | 77 |  |
+| Hardcore Mecha |  | EUR | N/D | RocketPunch Games | Red Art Games | Red Art Games | 15 | 77 |  |
 | Have a Nice Death |  | EUR-ES | 2023-12-07 | Magic Design Studios | Pix'n Love Games | Meridiem Games | 70 | 78 | 80 |
 | Heaven's Vault | Limited Edition | RF | 2022-12-21 | inkle | Strictly Limited Games | Strictly Limited Games | 40 | 77 | 76 |
-| Helvetii |  | EUR-ES | N/D | Team KwaKwa | Red Art Games | Selecta Play [*] | 20 | 77 | 70 |
+| Helvetii |  | EUR | N/D | Team KwaKwa | Red Art Games | Red Art Games | 20 | 77 | 70 |
 | Hidden Through Time: Definitive Edition |  | EUR-ES | 2022-11-10 | Rogueside | ININ Games | Tesura Games | 10 | 79 | 77 |
-| Hoa |  | EUR-ES | 2022-03-11 | Skrollcat Studio | PM Studios<br>Numskull Games | N/D | 3 | 68 | 72 |
-| Hollow Knight |  | EUR-ES | 2019-06-28 | Team Cherry | Fangamer | N/D | 80 | 90 | 90 |
+| Hoa |  | EUR-ES | 2022-03-11 | Skrollcat Studio | PM Studios<br>Numskull Games | Meridiem Games | 3 | 68 | 72 |
+| Hollow Knight |  | EUR | 2019-06-28 | Team Cherry | Fangamer | Fangamer | 80 | 90 | 90 |
 | Horizon Chase Turbo |  | USA | 2019-07-30 | Aquiris Game Studio | PM Studios<br>acttil | PM Studios | 40 | 82 | 79 |
 | Hot Wheels Unleashed |  | EUR-ES | 2021-09-30 | Milestone | Milestone | Koch Media | 40 | 73 | 74 |
 | Hot Wheels Unleashed 2: Turbocharged |  | EUR-ES | 2023-10-19 | Milestone | Milestone | PLAION | 30 | 75 | 77 |
-| Hotline Miami Collection |  | EUR-ES | 2021-07-16 | Dennaton Games | Devolver Digital | N/D | 15 | 82 | 84 |
+| Hotline Miami Collection |  | EUR | 2021-07-16 | Dennaton Games | Devolver Digital | Just For Games | 15 | 82 | 84 |
 | Hotshot Racing |  | EUR-FR | 2021-03-26 | Lucky Mountain Games<br>Sumo Nottingham | Curve Digital<br>Merge Games | N/D | 25 | 74 | 75 |
 | Hundred Days: Wine Making Simulator |  | EUR-ES | 2025-09-12 | Broken Arms Games | Broken Arms Games<br>Meridiem Games | Meridiem Games | 20 | 74 |  |
-| Huntdown |  | EUR-ES | 2021-10-29 | Easy Trigger Games | Clear River Games<br>Coffee Stain Publishing | N/D | 25 | 86 | 85 |
+| Huntdown |  | EUR | 2021-10-29 | Easy Trigger Games | Clear River Games<br>Coffee Stain Publishing | Game Outlet Europe | 25 | 86 | 85 |
 | Hyrule Warriors: Age of Calamity |  | EUR-ES | 2020-11-20 | Omega Force | Nintendo | Nintendo Ibérica | 80 | 78 | 79 |
 | Hyrule Warriors: Definitive Edition |  | EUR-ES | 2018-05-18 | Omega Force<br>Team Ninja | Nintendo | Nintendo Ibérica | 80 | 78 | 79 |
 
@@ -299,9 +299,9 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
 | Immortals Fenyx Rising |  | EUR-ES | 2020-12-03 | Ubisoft Quebec | Ubisoft | Ubisoft Spain | 60 | 78 | 79 |
-| Indivisible |  | EUR-ES | 2020-06-25 | Lab Zero Games | 505 Games | N/D | 30 | 79 | 79 |
+| Indivisible |  | EUR | 2020-06-25 | Lab Zero Games | 505 Games | 505 Games | 30 | 79 | 79 |
 | Infernax |  | EUR-ES | 2022-02-18 | Berzerk Studio | The Arcade Crew<br>Merge Games | Tesura Games | 20 | 84 | 82 |
-| Inked: A Tale of Love |  | EUR-ES | N/D | Somnium Games | Red Art Games<br>Selecta Play | Selecta Vision | 5 | 75 |  |
+| Inked: A Tale of Love |  | EUR-ES | 2023-05-05 | Somnium Games | Red Art Games<br>Selecta Play | Selecta Vision | 5 | 75 |  |
 | Into the Breach |  | EUR-ES | 2022-10-21 | Subset Games | Fangamer<br>Meridiem Games | Meridiem Games | 60 | 89 | 88 |
 
 ## J
@@ -310,7 +310,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 |---|---|---|---|---|---|---|--:|--:|--:|
 | Jack Jeanne |  | USA | 2023-06-15 | BROCCOLI | Aksys Games | Aksys Games | 80 | 90 | 88 |
 | Jump King |  | JPN | 2020-12-17 | Nexile | Pikii | Pikii | 80 | 74 | 73 |
-| Just Shapes & Beats |  | EUR-ES | 2026-07-31 | Berzerk Studio | Fangamer | N/D |  | 83 | 83 |
+| Just Shapes & Beats |  | EUR | 2026-07-31 | Berzerk Studio | Fangamer | U&I Entertainment |  | 83 | 83 |
 
 ## K
 
@@ -318,7 +318,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 |---|---|---|---|---|---|---|--:|--:|--:|
 | Kaze and the Wild Masks |  | EUR-ES | 2021-03-26 | PixelHive | SOEDESCO | Tesura Games | 12 | 79 | 81 |
 | Kemono Heroes |  | EUR-ES | 2025-03-28 | Mad Gear Games | JanduSoft<br>Tesura Games | Tesura Games | 10 |  | 80 |
-| Killer Frequency |  | EUR-ES | 2023-06-01 | Team17 | Team17 | bumble3ee [*] | 10 | 78 | 79 |
+| Killer Frequency |  | EUR-ES | 2023-06-01 | Team17 | Team17 | bumble3ee | 10 | 78 | 79 |
 | Kirby's Return to Dream Land Deluxe |  | EUR-ES | 2023-02-24 | HAL Laboratory | Nintendo | Nintendo Ibérica | 25 | 79 | 81 |
 | Kirby Star Allies |  | EUR-ES | 2018-03-16 | HAL Laboratory | Nintendo | Nintendo Ibérica | 15 | 73 | 74 |
 | Kirby y la Tierra Olvidada |  | EUR-ES | 2022-03-25 | HAL Laboratory | Nintendo | Nintendo Ibérica | 25 | 85 | 85 |
@@ -336,17 +336,17 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Lacuna |  | EUR-ES | 2023-12-15 | DigiTales Interactive | Assemble Entertainment<br>Red Art Games | Selecta Play | 15 | 86 |  |
 | Last Time I Saw You |  | EUR-ES | 2024-10-10 | Maboroshi Artworks | Chorus Worldwide Games<br>Selecta Play | Selecta Vision | 10 | 80 | 73 |
 | Layton's Mystery Journey: Katrielle and the Millionaires' Conspiracy – Deluxe Edition |  | EUR-DE | 2019-11-08 | LEVEL-5 | Nintendo | Nintendo Deutschland | 40 | 73 | 72 |
-| Linn: Path of Orchards |  | EUR-ES | N/D | Fanoos Games | CarbonFire Studio<br>Red Art Games | Red Art Games | 1 | 60 |  |
+| Linn: Path of Orchards |  | EUR | N/D | Fanoos Games | CarbonFire Studio<br>Red Art Games | Red Art Games | 1 | 60 |  |
 | Live A Live |  | EUR-ES | 2022-07-22 | Square Enix<br>Historia | Nintendo | Nintendo Ibérica | 32 | 81 | 82 |
-| Llamasoft: The Jeff Minter Story |  | EUR-ES | 2025-04-04 | Digital Eclipse | Clear River Games | Meridiem Games [*] | 4 | 83 | 81 |
-| Loop Hero |  | EUR-ES | 2023-08-25 | Four Quarters | Devolver Digital | N/D | 50 | 83 | 84 |
+| Llamasoft: The Jeff Minter Story |  | EUR | 2025-04-04 | Digital Eclipse | Clear River Games | Game Outlet Europe | 4 | 83 | 81 |
+| Loop Hero |  | EUR | 2023-08-25 | Four Quarters | Devolver Digital | U&I Entertainment | 50 | 83 | 84 |
 | Lost Ruins |  | EUR-ES | 2025-04-25 | Altari Games | DANGEN Entertainment<br>Red Art Games | Meridiem Games | 20 | 76 | 62 |
-| Luck Be a Landlord |  | EUR-ES | 2025-09-05 | TrampolineTales | Fangamer | N/D | 30 | 80 | 72 |
+| Luck Be a Landlord |  | EUR | 2025-09-05 | TrampolineTales | Fangamer | Fangamer | 30 | 80 | 72 |
 | Luigi's Mansion 2 HD |  | EUR-ES | 2024-06-27 | Tantalus Media | Nintendo | Nintendo Ibérica | 30 | 77 | 78 |
 | Luigi's Mansion 3 |  | EUR-ES | 2019-10-31 | Next Level Games | Nintendo | Nintendo Ibérica | 25 | 86 | 85 |
 | Lumines Remastered | #27 | RF | 2019-08-27 | Resonair | Enhance Games<br>Limited Run Games | Limited Run Games | 25 | 83 | 83 |
-| Lumo |  | EUR-ES | 2017-11-24 | Triple Eh? | Rising Star Games | N/D | 10 | 77 | 75 |
-| Lumo 2 |  | EUR-ES | 2025-10-17 | Triple Eh? | Numskull Games | N/D | 10 | 67 | 73 |
+| Lumo |  | EUR | 2017-11-24 | Triple Eh? | Rising Star Games | Rising Star Games | 10 | 77 | 75 |
+| Lumo 2 |  | EUR-ES | 2025-10-17 | Triple Eh? | Numskull Games | Selecta Vision | 10 | 67 | 73 |
 | Lumote: The Mastermote Chronicles |  | EUR-UK | 2022-04-21 | Luminawesome Games | Wired Productions | N/D | 7 | 81 | 72 |
 | Lunar Lander Beyond |  | EUR-ES | 2024-04-26 | Dreams Uncorporated | Atari | Meridiem Games | 6 | 64 | 74 |
 
@@ -354,7 +354,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
-| Mandragora: Whispers of the Witch Tree |  | EUR-ES | 2025-12-05 | Primal Game Studio | MY.GAMES | N/D | 30 | 77 | 76 |
+| Mandragora: Whispers of the Witch Tree |  | EUR | 2025-12-05 | Primal Game Studio | MY.GAMES | N/D | 30 | 77 | 76 |
 | Manifold Garden |  | USA | N/D | William Chyr Studio | iam8bit | iam8bit | 10 | 75 | 82 |
 | Marble It Up!: Ultra |  | USA | 2024-07-09 | Marble It Up! | PM Studios | PM Studios | 10 | 76 | 78 |
 | Mario Golf: Super Rush |  | EUR-ES | 2021-06-25 | Camelot Software Planning | Nintendo | Nintendo Ibérica | 50 | 71 | 70 |
@@ -366,7 +366,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Marsupilami: Hoobadventure |  | USA | 2021-11-16 | Ocellus Studio | Microids | N/D | 10 | 68 | 74 |
 | Marvel Cosmic Invasion |  | EUR-ES | 2026-04-17 | Tribute Games | Dotemu | Meridiem Games |  |  |  |
 | Master Detective Archives: RAIN CODE |  | EUR-ES | 2023-06-30 | Too Kyo Games<br>Spike Chunsoft | Spike Chunsoft | Nintendo Ibérica | 45 | 77 | 78 |
-| Max: The Curse of Brotherhood |  | EUR-ES | N/D | Flashbulb Games<br>Stage Clear Studios | Wired Productions | N/D | 10 | 73 | 79 |
+| Max: The Curse of Brotherhood |  | EUR | 2018-05-18 | Flashbulb Games<br>Stage Clear Studios | Wired Productions | N/D | 10 | 73 | 79 |
 | Mega Man 11 |  | USA | 2018-10-02 | Capcom | Capcom | Capcom | 10 | 80 | 81 |
 | **Mega Man: Legacy Collection 1 + 2** |  | USA | 2018-05-22 |  | Capcom | Capcom |  |  |  |
 | ↳ Mega Man |  |  |  | Digital Eclipse |  |  |  |  |  |
@@ -399,14 +399,14 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Metroid Dread |  | EUR-ES | 2021-10-08 | MercurySteam<br>Nintendo EPD | Nintendo | Nintendo Ibérica | 15 | 88 | 87 |
 | Metroid Prime Remastered |  | EUR-ES | 2023-03-03 | Retro Studios | Nintendo | Nintendo Ibérica | 20 | 94 | 94 |
 | Mighty Goose |  | USA | N/D | Blastmode<br>MP2 Games | PLAYISM<br>Limited Run Games | Limited Run Games | 6 | 74 | 73 |
-| Ministry of Broadcast |  | EUR-ES | 2020-09-04 | Ministry of Broadcast Studios | Numskull Games | N/D | 10 | 74 | 71 |
+| Ministry of Broadcast |  | EUR-ES | 2020-09-04 | Ministry of Broadcast Studios | Numskull Games | Meridiem Games | 10 | 74 | 71 |
 | Minit |  | USA | 2019-08-31 | Dominik Johann<br>Jan Willem Nijman<br>Jukio Kallio<br>Kitty Calis | Devolver Digital<br>Special Reserve Games | Special Reserve Games | 5 | 80 | 80 |
 | Monster Hunter Rise |  | EUR-DE | 2021-03-26 | Capcom | Capcom | Capcom | 100 | 88 | 87 |
-| Monument Valley: The Trilogy |  | EUR-ES | 2025-10-30 | ustwo games | iam8bit | N/D | 10 | 82 |  |
-| Moomintroll: La calidez del invierno |  | EUR-ES | 2026-09-18 | Hyper Games<br>Kakehashi Games | iam8bit | N/D |  |  |  |
+| Monument Valley: The Trilogy |  | EUR | 2025-10-30 | ustwo games | iam8bit | N/D | 10 | 82 |  |
+| Moomintroll: La calidez del invierno |  | EUR | 2026-09-18 | Hyper Games<br>Kakehashi Games | iam8bit | N/D |  |  |  |
 | Moonlighter |  | EUR-UK | 2018-11-09 | Digital Sun | 11 bit studios<br>Merge Games | Merge Games | 25 | 83 | 82 |
-| Moonscars |  | EUR-ES | 2023-06-30 | Black Mermaid | Humble Games | N/D | 15 | 65 | 73 |
-| Morbid: The Seven Acolytes |  | EUR-ES | 2020-12-04 | Still Running | Merge Games | N/D | 12 | 71 | 72 |
+| Moonscars |  | EUR-ES | 2023-06-30 | Black Mermaid | Humble Games | Meridiem Games | 15 | 65 | 73 |
+| Morbid: The Seven Acolytes |  | EUR | 2020-12-04 | Still Running | Merge Games | Merge Games | 12 | 71 | 72 |
 | Moving Out |  | EUR-UK | 2020-04-28 | SMG Studio<br>Devm Games | Team17<br>Sold Out | Sold Out | 15 | 77 | 77 |
 | **Mr. Run & Jump + Kombinera: Adrenaline Pack** |  | EUR-ES | 2024-02-23 |  | Atari<br>Numskull Games | Meridiem Games |  |  |  |
 | ↳ Kombinera |  |  |  | Graphite Lab<br>Heavy Horse Games |  |  | 36 | 77 | 81 |
@@ -423,14 +423,14 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Neon White |  | EUR-ES | 2023-09-12 | Angel Matrix<br>Ben Esposito | Annapurna Interactive<br>iam8bit<br>Skybound Games | Meridiem Games | 25 | 89 | 88 |
 | Neva |  | EUR-ES | 2025-03-14 | Nomada Studio | Devolver Digital<br>Meridiem Games | Meridiem Games | 6 | 89 | 87 |
 | Neversong |  | EUR-ES | 2021-11-29 | Atmos Games<br>Serenity Forge | Serenity Forge<br>Tesura Games | Tesura Games | 6 | 78 | 79 |
-| New Joe & Mac: Caveman Ninja | T-Rex Edition | EUR-ES | 2022-12-01 | Mr. Nutz Studio | Microids | N/D |  |  |  |
-| New Super Lucky's Tale |  | EUR-ES | 2019-11-08 | Playful Studios | PQube | N/D | 12 | 76 | 79 |
+| New Joe & Mac: Caveman Ninja | T-Rex Edition | EUR-ES | 2022-12-01 | Mr. Nutz Studio | Microids | Meridiem Games |  |  |  |
+| New Super Lucky's Tale |  | EUR-ES | 2019-11-08 | Playful Studios | PQube | Meridiem Games | 12 | 76 | 79 |
 | New Super Mario Bros. U Deluxe |  | EUR-ES | 2019-01-11 | Nintendo EPD | Nintendo | Nintendo Ibérica | 28 | 80 | 79 |
 | Ni no Kuni II: Revenant Kingdom | Prince's Edition | EUR-ES | 2021-09-17 | LEVEL-5 | Bandai Namco Entertainment | Bandai Namco Entertainment Ibérica |  | 81 | 83 |
 | Ni no Kuni: La ira de la Bruja Blanca |  | EUR-ES | 2019-09-20 | LEVEL-5<br>Engine Software | Bandai Namco Entertainment | Bandai Namco Entertainment Ibérica | 80 | 82 | 86 |
 | NieR:Automata The End of YoRHa Edition |  | EUR-ES | 2022-10-06 | PlatinumGames<br>Virtuos | Square Enix | PLAION |  | 89 | 88 |
 | Nikoderiko: The Magical World Director's Cut |  | EUR-ES | 2025-08-22 | VEA Games | Knights Peak | Meridiem Games | 15 | 82 | 88 |
-| Nine Sols |  | EUR-ES | 2026-04-24 | Red Candle Games | Fangamer | N/D | 30 | 86 | 86 |
+| Nine Sols |  | EUR | 2026-04-24 | Red Candle Games | Fangamer | Fangamer | 30 | 86 | 86 |
 | **Ninja Gaiden: Master Collection** |  | ASIA | 2021-06-10 |  | Koei Tecmo | Koei Tecmo |  |  |  |
 | ↳ Ninja Gaiden 3: Razor's Edge |  |  |  | Team Ninja |  |  |  |  |  |
 | ↳ Ninja Gaiden Sigma |  |  |  | Team Ninja |  |  |  |  |  |
@@ -439,7 +439,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Nintendo Switch Sports |  | EUR-ES | 2022-04-29 | Nintendo EPD | Nintendo | Nintendo Ibérica | 15 | 72 | 70 |
 | Nintendo World Championships: NES Edition |  | EUR-UK | 2024-07-18 | Nintendo EPD<br>indieszero | Nintendo | Nintendo UK | 12 | 73 | 71 |
 | Nocturnal |  | EUR-ES | 2024-07-12 | Sunnyside Games | Pix'n Love Games | Meridiem Games | 5 | 81 | 76 |
-| Nuclear Blaze |  | EUR-ES | N/D | Deepnight Games | Red Art Games | Selecta Play [*] | 5 | 80 | 77 |
+| Nuclear Blaze |  | EUR | N/D | Deepnight Games | Red Art Games | Red Art Games | 5 | 80 | 77 |
 
 ## O
 
@@ -454,16 +454,16 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | ↳ Oddworld: Stranger's Wrath |  |  |  | Oddworld Inhabitants |  |  |  |  |  |
 | OFF |  | USA | 2026-03-27 | Mortis Ghost<br>Fangamer | Fangamer | Fangamer | 10 | 83 | 79 |
 | Ōkami HD |  | JPN | 2018-08-09 | Clover Studio<br>Capcom | Capcom | Capcom | 50 | 89 | 87 |
-| Okinawa Rush |  | EUR-ES | 2021-10-29 | Sokaikan Ltd. | PixelHeart<br>Just For Games | N/D | 10 | 81 | 82 |
+| Okinawa Rush |  | EUR | 2021-10-29 | Sokaikan Ltd. | PixelHeart<br>Just For Games | Just For Games | 10 | 81 | 82 |
 | Old School Rally | Special Edition | EUR-ES | 2025-12-04 | Frozen Lake Games | Astrolabe Games<br>Meridiem Games | Meridiem Games | 20 | 77 | 75 |
 | OmegaBot |  | EUR-ES | 2023-05-12 | Simon Carny | Red Art Games | Red Art Games | 6 | 63 | 67 |
 | Once Upon a KATAMARI |  | EUR-ES | 2025-10-24 | RENGAME | Bandai Namco Entertainment | Bandai Namco Entertainment Ibérica | 20 | 79 | 81 |
-| **Operation Night Strikers** |  | EUR-ES | 2026-01-23 |  | Clear River Games | Game Outlet |  |  |  |
+| **Operation Night Strikers** |  | EUR-ES | 2026-01-23 |  | Clear River Games | Game Outlet Europe |  |  |  |
 | ↳ Night Striker |  |  |  | M2<br>Taito |  |  |  |  |  |
 | ↳ Operation Thunderbolt |  |  |  | M2<br>Taito |  |  |  |  |  |
 | ↳ Operation Wolf |  |  |  | M2<br>Taito |  |  |  |  |  |
 | ↳ Space Gun |  |  |  | M2<br>Taito |  |  |  |  |  |
-| Operation Wolf Returns: First Mission | Day One Edition | EUR-ES | 2023-09-21 | Virtuallyz Gaming | Microids | N/D | 2 | 60 | 70 |
+| Operation Wolf Returns: First Mission | Rescue Edition | EUR-ES | 2023-09-21 | Virtuallyz Gaming | Microids | Meridiem Games | 2 | 60 | 70 |
 | Ori and the Blind Forest: Definitive Edition |  | EUR-ES | 2020-12-08 | Moon Studios | iam8bit<br>Skybound Games | Meridiem Games | 12 | 90 | 88 |
 | Ori and the Will of the Wisps |  | EUR-ES | 2020-12-08 | Moon Studios | iam8bit<br>Skybound Games | Meridiem Games | 20 | 93 | 90 |
 | Outer Wilds: Archaeologist Edition |  | EUR-ES | 2024-08-30 | Mobius Digital | Annapurna Interactive<br>iam8bit | Meridiem Games | 25 | 82 | 85 |
@@ -493,27 +493,27 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Pikmin 3 Deluxe |  | EUR-DE | 2020-10-30 | Nintendo EPD<br>Eighting | Nintendo | Nintendo Deutschland | 25 | 85 | 85 |
 | Pikmin 4 |  | EUR-ES | 2023-07-21 | Nintendo EPD<br>Eighting | Nintendo | Nintendo Ibérica | 40 | 87 | 88 |
 | Pinstripe |  | EUR-ES | 2020-12-04 | Atmos Games | Avance Discos<br>Tesura Games | Tesura Games | 6 | 74 | 77 |
-| Pizza Tower |  | EUR-ES | 2025-10-10 | Tour De Pizza | Fangamer | N/D | 20 | 89 | 91 |
+| Pizza Tower |  | EUR | 2025-10-10 | Tour De Pizza | Fangamer | Fangamer | 20 | 89 | 91 |
 | Planet of Lana | #131 | RF | 2025-04-17 | Wishfully Studios | Thunderful Publishing<br>Super Rare Games | Super Rare Games | 5 | 74 | 81 |
 | PlateUp! |  | USA | 2024-02-20 | It's Happening | Yogscast Games<br>Numskull Games | PM Studios |  | 71 | 73 |
 | Pocky & Rocky Reshrined |  | EUR-ES | 2022-06-24 | Tengo Project | ININ Games | Tesura Games | 6 | 81 | 78 |
 | Potion Permit | Complete Edition | EUR-ES | 2024-05-30 | MassHive Media | PQube | Meridiem Games | 35 | 74 | 71 |
 | Prince of Persia: The Lost Crown |  | EUR-ES | 2024-01-18 | Ubisoft Montpellier | Ubisoft | Ubisoft Spain | 30 | 88 | 87 |
 | Princess Peach: Showtime! |  | EUR-ES | 2024-03-22 | Good-Feel | Nintendo | Nintendo Ibérica | 18 | 74 | 77 |
-| Pronty |  | EUR-ES | 2024-02-16 | 18Light Game | Clear River Games | N/D | 12 | 71 | 73 |
-| Puzzle Bobble Everybubble! |  | EUR-ES | 2023-05-23 | Taito | ININ Games | N/D | 48 | 79 | 79 |
+| Pronty |  | EUR | 2024-02-16 | 18Light Game | Clear River Games | Game Outlet Europe | 12 | 71 | 73 |
+| Puzzle Bobble Everybubble! |  | EUR-ES | 2023-05-23 | Taito | ININ Games | Meridiem Games | 48 | 79 | 79 |
 
 ## Q
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
-| Q.U.B.E. 10th Anniversary |  | EUR-ES | 2023-10-10 | Toxic Games | Clear River Games | N/D | 10 | 85 | 82 |
+| Q.U.B.E. 10th Anniversary |  | EUR | 2023-09-29 | Toxic Games | Clear River Games | Game Outlet Europe | 10 | 85 | 82 |
 
 ## R
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
-| Rayman: 30th Anniversary Edition |  | EUR-ES | 2026-06-26 | Digital Eclipse | Ubisoft<br>Atari | N/D |  | 70 |  |
+| Rayman: 30th Anniversary Edition |  | EUR-ES | 2026-06-26 | Digital Eclipse | Ubisoft<br>Atari | Meridiem Games |  | 70 |  |
 | Rayman Legends: Definitive Edition |  | EUR-ES | 2017-09-12 | Ubisoft Montpellier | Ubisoft | Ubisoft Spain | 30 | 84 | 86 |
 | **Read Only Memories: Double Pack** |  | EUR-ES | 2024-12-06 |  | Numskull Games<br>Serenity Forge | Meridiem Games |  |  |  |
 | ↳ 2064: Read Only Memories |  |  |  | MidBoss |  |  |  |  |  |
@@ -521,7 +521,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Rebel Transmute |  | EUR-ES | 2025-05-30 | Evan Tor Games | JanduSoft<br>Tesura Games | Tesura Games | 25 |  |  |
 | Record of Lodoss War: Deedlit in Wonder Labyrinth |  | EUR-ES | 2022-02-25 | Team Ladybug<br>WSS playground | Red Art Games<br>Selecta Play | Selecta Vision | 10 | 83 | 78 |
 | Red Dead Redemption |  | EUR-ES | 2023-10-13 | Rockstar San Diego<br>Double Eleven | Rockstar Games | Take-Two Interactive España | 40 | 83 | 79 |
-| Revita |  | EUR-ES | 2024-04-26 | BenStar | Plug In Digital<br>Red Art Games | N/D | 40 | 78 |  |
+| Revita |  | EUR | 2024-03-29 | BenStar | Plug In Digital<br>Red Art Games | Red Art Games | 40 | 78 |  |
 | Rhythm Paradise Groove |  | EUR-ES | 2026-07-02 | Nintendo EPD<br>TNX | Nintendo | Nintendo Ibérica |  |  |  |
 | **River City Girls 1 & 2** |  | JPN | 2022-12-01 |  | Arc System Works | Arc System Works |  |  |  |
 | ↳ River City Girls |  |  |  | WayForward |  |  |  |  |  |
@@ -530,7 +530,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | ↳ Rocket Knight Adventures |  |  |  | Limited Run Games<br>Konami |  |  |  |  |  |
 | ↳ Sparkster |  |  |  | Limited Run Games<br>Konami |  |  |  |  |  |
 | ↳ Sparkster: Rocket Knight Adventures 2 |  |  |  | Limited Run Games<br>Konami |  |  |  |  |  |
-| RollerCoaster Tycoon Adventures Deluxe |  | EUR-ES | 2023-11-03 | Graphite Lab<br>Nvizzio Creations | Atari | N/D | 15 | 56 | 57 |
+| RollerCoaster Tycoon Adventures Deluxe |  | EUR-ES | 2023-11-03 | Graphite Lab<br>Nvizzio Creations | Atari | Meridiem Games | 15 | 56 | 57 |
 | Rusted Moss |  | JPN | 2024-06-20 | faxdoc<br>happysquared<br>sunnydaze | PLAYISM | PLAYISM | 20 | 78 |  |
 | Rusty Rabbit |  | JPN | 2025-04-17 | Nitroplus | NetEase Games | NetEase Games | 25 | 73 | 69 |
 
@@ -539,7 +539,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
 | Saga of Sins |  | EUR-ES | 2023-05-26 | Bonus Level Entertainment | Just For Games | Meridiem Games | 5 | 70 | 65 |
-| Sakuna: Of Rice and Ruin |  | EUR-ES | 2020-11-20 | Edelweiss | Marvelous | N/D | 50 | 80 | 81 |
+| Sakuna: Of Rice and Ruin |  | EUR-ES | 2020-11-20 | Edelweiss | Marvelous | Meridiem Games | 50 | 80 | 81 |
 | Samba de Amigo: Party Central |  | EUR-ES | 2023-08-29 | Sonic Team | Sega | PLAION | 8 | 71 | 73 |
 | Samurai Jack: Battle Through Time |  | JPN | 2021-01-21 | Soleil | EXNOA | EXNOA | 10 | 70 | 72 |
 | Sanabi |  | EUR-ES | 2025-05-09 | Wonder Potion | NEOWIZ<br>Meridiem Games | Meridiem Games | 15 | 83 | 82 |
@@ -561,28 +561,28 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Shovel Knight: Treasure Trove |  | EUR-ES | 2019-12-10 | Yacht Club Games | Yacht Club Games | N/D | 15 | 91 | 89 |
 | Sid Meier's Civilization VI |  | EUR-ES | 2018-11-16 | Firaxis Games<br>Aspyr Media | 2K | Take-Two Interactive España | 100 | 86 | 88 |
 | Sifu | Vengeance Edition | EUR-ES | 2022-11-08 | Sloclap | Microids<br>Meridiem Games | Meridiem Games | 20 | 81 | 81 |
-| Signalis |  | EUR-ES | 2023-03-17 | rose-engine | Humble Games | N/D | 15 | 84 | 82 |
+| Signalis |  | EUR-ES | 2023-03-17 | rose-engine | Humble Games | Meridiem Games | 15 | 84 | 82 |
 | Silt |  | EUR-ES | 2025-02-28 | Spiral Circus Games | Fireshine Games<br>Pix'n Love Games | Tesura Games | 5 | 72 | 73 |
-| Sir Lovelot |  | EUR-ES | N/D | pixel.lu | Red Art Games | Red Art Games | 5 | 66 | 67 |
+| Sir Lovelot |  | EUR | N/D | pixel.lu | Red Art Games | Red Art Games | 5 | 66 | 67 |
 | Slay the Princess – The Pristine Cut |  | EUR-ES | 2025-08-22 | Black Tabby Games | Serenity Forge<br>Tesura Games | Tesura Games | 15 | 91 | 89 |
 | Smelter |  | EUR-ES | 2022-10-07 | X PLUS | DANGEN Entertainment<br>Red Art Games<br>Selecta Play | Selecta Vision | 15 | 75 | 70 |
 | Snow Bros. 2 Special |  | EUR-ES | 2025-04-10 | CRT Games | Gravity<br>Clear River Games | Meridiem Games | 5 | 58 | 65 |
-| Snow Bros. Nick & Tom Special |  | EUR-ES | 2022-05-19 | CRT Games | Clear River Games | N/D |  | 60 | 57 |
+| Snow Bros. Nick & Tom Special |  | EUR | 2022-05-19 | CRT Games | Clear River Games | Game Outlet Europe |  | 60 | 57 |
 | Souldiers |  | EUR-UK | 2023-02-24 | Retro Forge | Pix'n Love Games<br>Just For Games | Just For Games | 40 | 72 | 76 |
 | Space Invaders Forever | Special Edition | EUR-ES | 2021-02-11 | Taito | ININ Games | Tesura Games | 80 | 65 | 66 |
 | Spinch |  | USA | N/D | Queen Bee Games | Akupara Games<br>iam8bit | iam8bit | 10 | 69 | 70 |
 | Spiritfall | #140 | RF | 2025-09-25 | Gentle Giant | Super Rare Games | Super Rare Games | 15 | 90 | 89 |
 | Spiritfarer |  | USA | 2021-07-27 | Thunder Lotus Games | Thunder Lotus Games<br>iam8bit<br>Skybound Games | Skybound Games | 35 | 84 | 85 |
-| Splasher |  | EUR-ES | N/D | Splashteam | Red Art Games | Red Art Games | 8 | 82 | 83 |
-| **Spyro Reignited Trilogy** |  | EUR-ES | 2019-09-03 |  | Activision | N/D |  |  |  |
+| Splasher |  | EUR | N/D | Splashteam | Red Art Games | Red Art Games | 8 | 82 | 83 |
+| **Spyro Reignited Trilogy** |  | EUR-ES | 2019-09-03 |  | Activision | Koch Media |  |  |  |
 | ↳ Spyro 2: Ripto's Rage! |  |  |  | Toys for Bob |  |  |  |  |  |
 | ↳ Spyro the Dragon |  |  |  | Toys for Bob |  |  |  |  |  |
 | ↳ Spyro: Year of the Dragon |  |  |  | Toys for Bob |  |  |  |  |  |
-| **Star Wars: Jedi Knight Collection** |  | EUR-ES | 2021-11-16 |  | THQ Nordic | N/D |  |  |  |
+| **Star Wars: Jedi Knight Collection** |  | EUR-ES | 2021-11-16 |  | THQ Nordic | Koch Media |  |  |  |
 | ↳ Star Wars™ Jedi Knight II: Jedi Outcast |  |  |  | Aspyr |  |  | 20 | 64 | 62 |
 | ↳ Star Wars™ Jedi Knight: Jedi Academy |  |  |  | Aspyr |  |  | 15 | 68 | 67 |
 | SteamWorld Dig 2 |  | EUR-ES | 2018-05-04 | Image & Form | Rising Star Games | N/D | 15 | 88 | 88 |
-| SteamWorld Heist II |  | EUR-ES | 2025-04-10 | Thunderful Development | Thunderful Publishing | bumble3ee [*] | 30 | 79 | 82 |
+| SteamWorld Heist II |  | EUR-ES | 2025-04-10 | Thunderful Development | Thunderful Publishing | bumble3ee | 30 | 79 | 82 |
 | Steel Assault | #179 | RF | N/D | Zenovia Interactive | Tribute Games<br>Limited Run Games | Limited Run Games | 3 | 75 | 78 |
 | Stories from Sol: The Gun-Dog | Starship Edition | EUR-ES | 2025-02-20 | Space Colony Studios | Astrolabe Games<br>Meridiem Games | Meridiem Games | 13 | 84 | 79 |
 | Streets of Rage 4 | Anniversary Edition | EUR-ES | 2021-09-24 | Dotemu<br>Guard Crush Games<br>Lizardcube | Merge Games | Tesura Games | 20 | 87 | 84 |
@@ -591,7 +591,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Sunblaze |  | ASIA | 2023-10-12 | Games from Earth | Bonus Stage Publishing<br>Leoful | Leoful | 15 | 75 | 78 |
 | Super Bomberman R |  | EUR-ES | 2017-03-03 | Konami<br>HexaDrive | Konami | Koch Media [*] | 12 | 62 | 65 |
 | Super Bomberman R 2 |  | EUR-ES | 2023-09-12 | Konami<br>HexaDrive | Konami | PLAION | 12 | 68 | 68 |
-| Super Chariot |  | EUR-ES | 2018-05-17 | Frima Studio | Microids | N/D | 25 | 76 | 77 |
+| Super Chariot |  | EUR-ES | 2018-05-17 | Frima Studio | Microids | Meridiem Games | 25 | 76 | 77 |
 | Super Life of Pixel |  | RF | 2022-09-07 | Super Icon | WhiteMoon Dreams<br>Strictly Limited Games | Strictly Limited Games |  |  |  |
 | **Super Mario 3D All-Stars** |  | EUR-ES | 2020-09-18 |  | Nintendo | Nintendo Ibérica |  |  |  |
 | ↳ Super Mario 64 |  |  |  | Nintendo EPD<br>1-UP Studio<br>NERD |  |  |  |  |  |
@@ -605,7 +605,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Super Monkey Ball Banana Mania | Launch Edition | EUR-ES | 2021-10-05 | Ryu Ga Gotoku Studio | Sega | Koch Media | 30 | 76 | 77 |
 | Super Monkey Ball: Banana Rumble |  | EUR-ES | 2024-06-25 | Ryu Ga Gotoku Studio | Sega | Nintendo Ibérica | 10 | 77 | 77 |
 | Super Smash Bros. Ultimate |  | EUR-ES | 2018-12-07 | Bandai Namco Studios<br>Sora Ltd. | Nintendo | Nintendo Ibérica | 50 | 93 | 92 |
-| Super Zangyura |  | EUR-ES | 2024-06-14 | PlatineDispositif | Mediascape<br>Red Art Games | N/D |  | 80 |  |
+| Super Zangyura |  | EUR | 2024-06-14 | PlatineDispositif | Mediascape<br>Red Art Games | Red Art Games |  | 80 |  |
 | SuperEpic: The Entertainment War |  | EUR-ES | 2020-04-03 | Undercoders | Numskull Games | Meridiem Games | 15 | 76 | 75 |
 | Sword of the Vagrant |  | EUR-ES | 2023-06-02 | O.T.K Games | Rainy Frog<br>Red Art Games<br>Selecta Play | Selecta Vision | 15 | 85 | 60 |
 
@@ -617,17 +617,17 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Teenage Mutant Ninja Turtles: Shredder's Revenge |  | EUR-ES | 2022-07-29 | Tribute Games | Dotemu<br>Merge Games | Tesura Games | 5 | 87 | 87 |
 | Terminator 2D: NO FATE | Day One Edition | EUR-ES | 2025-12-12 | Bitmap Bureau | Reef Entertainment | Meridiem Games | 3 | 68 | 75 |
 | Terracotta |  | EUR-ES | 2024-11-29 | Appnormals Team | Tesura Games | Tesura Games |  |  |  |
-| Teslagrad |  | EUR-ES | 2019-09-27 | Rain Games | SOEDESCO | N/D | 7 / 8 | 79 / 81 | 79 / 81 |
+| Teslagrad |  | EUR | 2019-09-27 | Rain Games | SOEDESCO | SOEDESCO | 7 / 8 | 79 / 81 | 79 / 81 |
 | **Teslagrad Power Pack** |  | EUR-ES | 2025-09-26 |  | Tesura Games | Tesura Games |  |  |  |
 | ↳ Teslagrad |  |  |  | Rain Games |  |  | 7 / 8 | 79 / 81 | 79 / 81 |
 | ↳ Teslagrad II |  |  |  | Rain Games |  |  | 8 | 69 | 72 |
 | Tetris 99 |  | EUR-ES | 2019-09-20 | Arika | Nintendo | Nintendo Ibérica | 40 | 83 | 83 |
 | Tetris Effect: Connected |  | JPN | 2023-01-19 | Monstars<br>Resonair<br>Stage Games | Enhance Games<br>SUPERDELUXE GAMES | SUPERDELUXE GAMES | 10 | 94 | 89 |
-| Tetris Forever |  | EUR-ES | 2025-03-31 | Digital Eclipse | Digital Eclipse<br>Clear River Games | N/D | 6 | 85 | 81 |
+| Tetris Forever |  | EUR | 2025-03-31 | Digital Eclipse | Digital Eclipse<br>Clear River Games | Game Outlet Europe | 6 | 85 | 81 |
 | Tevi |  | EUR-ES | 2024-06-07 | CreSpirit<br>GemaYue | CreSpirit<br>Numskull Games | Meridiem Games | 35 | 81 | 82 |
 | The Cub | Back to Earth Edition | EUR-ES | 2025-05-08 | Demagog Studio | Untold Tales<br>Meridiem Games | Meridiem Games | 4 | 74 | 75 |
 | The DioField Chronicle |  | EUR-ES | 2022-09-22 | Square Enix<br>Lancarse | Square Enix | PLAION | 35 | 67 | 71 |
-| **The Doinksoft Collection** |  | EUR-ES | 2024-08-30 |  | Devolver Digital | N/D |  |  |  |
+| **The Doinksoft Collection** |  | EUR-ES | 2024-05-09 |  | Devolver Digital | Meridiem Games |  |  |  |
 | ↳ Demon Throttle |  |  |  | Doinksoft |  |  |  |  |  |
 | ↳ Gato Roboto |  |  |  | Doinksoft |  |  |  |  |  |
 | ↳ Gunbrella |  |  |  | Doinksoft |  |  |  |  |  |
@@ -638,16 +638,16 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | **The Great Ace Attorney Chronicles** |  | USA | 2021-07-27 |  | Capcom | Capcom |  |  |  |
 | ↳ The Great Ace Attorney 2: Resolve |  |  |  | Capcom |  |  |  |  |  |
 | ↳ The Great Ace Attorney: Adventures |  |  |  | Capcom |  |  |  |  |  |
-| The House in Fata Morgana: Dreams of the Revenants Edition |  | EUR-ES | 2026-08-20 | Novect | Clear River Games | Game Outlet |  | 96 |  |
+| The House in Fata Morgana: Dreams of the Revenants Edition |  | EUR-ES | 2026-08-20 | Novect | Clear River Games | Game Outlet Europe |  | 96 |  |
 | The Karate Kid: Street Rumble |  | EUR-ES | 2024-09-20 | Odaclick Game Studio | GameMill Entertainment | Meridiem Games | 3 | 55 | 63 |
 | The Knight Witch | Deluxe Edition | EUR-UK | 2023-05-23 | Super Mega Team | Team17 | N/D | 15 | 72 | 73 |
-| The Last Faith |  | EUR-ES | 2024-09-13 | Kumi Souls Games | Playstack | N/D | 25 | 74 | 73 |
+| The Last Faith |  | EUR-ES | 2024-03-06 | Kumi Souls Games | Playstack | Meridiem Games | 25 | 74 | 73 |
 | The Legend of Zelda: Breath of the Wild |  | EUR-ES | 2017-03-03 | Nintendo EPD | Nintendo | Nintendo Ibérica | 120 | 97 | 96 |
 | The Legend of Zelda: Echoes of Wisdom |  | EUR-ES | 2024-09-26 | Grezzo<br>Nintendo EPD | Nintendo | Nintendo Ibérica | 30 | 85 | 85 |
 | The Legend of Zelda: Link's Awakening |  | EUR-ES | 2019-09-20 | Grezzo | Nintendo | Nintendo Ibérica | 20 | 87 | 87 |
 | The Legend of Zelda: Skyward Sword HD |  | EUR-ES | 2021-07-16 | Nintendo EPD<br>Tantalus Media | Nintendo | Nintendo Ibérica | 40 | 81 | 82 |
 | The Legend of Zelda: Tears of the Kingdom |  | EUR-ES | 2023-05-12 | Nintendo EPD | Nintendo | Nintendo Ibérica | 150 | 96 | 95 |
-| The Making of Karateka |  | EUR-ES | 2025-03-31 | Digital Eclipse | Clear River Games | Meridiem Games [*] | 5 | 84 | 85 |
+| The Making of Karateka |  | EUR | 2025-03-31 | Digital Eclipse | Clear River Games | Game Outlet Europe | 5 | 84 | 85 |
 | The Many Pieces of Mr. Coo | Fantabulous Edition | EUR-ES | 2023-09-07 | Gammera Nest | Meridiem Games | Meridiem Games | 3 | 72 | 66 |
 | The Messenger |  | EUR-ES | 2025-03-21 | Sabotage Studio | Devolver Digital<br>Meridiem Games | Meridiem Games | 15 | 86 | 86 |
 | The Pathless |  | EUR-ES | 2023-02-02 | Giant Squid | Annapurna Interactive<br>iam8bit<br>Skybound Games | Meridiem Games | 10 | 77 | 78 |
@@ -667,7 +667,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Treasures of the Aegean | Collector's Edition | EUR-ES | 2021-11-11 | Undercoders | Numskull Games | Meridiem Games | 10 |  | 78 |
 | Trek to Yomi |  | EUR-ES | 2023-05-05 | Flying Wild Hog<br>Leonard Menchiari | Devolver Digital | Meridiem Games | 10 | 64 | 72 |
 | Triangle Strategy |  | EUR-ES | 2022-03-04 | Square Enix<br>Artdink | Nintendo | Nintendo Ibérica | 50 | 83 | 83 |
-| Tunic | Deluxe Edition | EUR-ES | 2023-08-11 | Isometricorp Games | Fangamer | N/D | 20 | 85 | 88 |
+| Tunic | Deluxe Edition | EUR | 2023-08-11 | Isometricorp Games | Fangamer | Fangamer | 20 | 85 | 88 |
 | Two Point Campus | Enrolment Edition | EUR-ES | 2022-08-09 | Two Point Studios | Sega | Koch Media | 50 | 87 | 83 |
 | Two Point Hospital | JUMBO Edition | EUR-ES | 2021-03-05 | Two Point Studios | Sega | Koch Media | 80 | 85 | 84 |
 
@@ -675,15 +675,15 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
-| UFO 50 |  | EUR-ES | 2026-02-20 | Mossmouth | Fangamer | N/D | 120 | 90 | 90 |
+| UFO 50 |  | EUR | 2026-02-20 | Mossmouth | Fangamer | Fangamer | 120 | 90 | 90 |
 | Ugly |  | EUR-ES | 2024-03-14 | Team Ugly | Graffiti Games<br>Meridiem Games | Meridiem Games | 7 |  | 89 |
-| Under the Island |  | EUR-ES | 2026-10-09 | Slime King Games | Top Hat Studios<br>Curveball Games | N/D |  | 82 | 87 |
+| Under the Island |  | EUR-ES | 2026-10-09 | Slime King Games | Top Hat Studios<br>Curveball Games | Meridiem Games |  | 82 | 87 |
 | Undertale |  | USA | 2018-09-18 | Toby Fox | Fangamer | Fangamer | 15 | 93 | 93 |
 | Unicorn Overlord |  | EUR-ES | 2024-03-08 | Vanillaware | Sega | Nintendo Ibérica | 70 | 89 | 88 |
 | UnMetal |  | EUR-ES | 2023-06-30 | UnEpic Fran | Versus Evil<br>Tesura Games | Tesura Games | 12 | 77 | 82 |
 | Unpacking |  | JPN | 2022-12-15 | Witch Beam | Humble Games<br>SUPERDELUXE GAMES | SUPERDELUXE GAMES | 5 | 86 | 82 |
 | Unruly Heroes |  | RF | N/D | Magic Design Studios | Magic Design Studios<br>Pix'n Love Games | Pix'n Love Games | 15 | 78 | 77 |
-| Unto The End |  | EUR-ES | N/D | 2 Ton Studios | Red Art Games | N/D | 5 | 62 | 70 |
+| Unto The End |  | EUR | N/D | 2 Ton Studios | Red Art Games | Red Art Games | 5 | 62 | 70 |
 
 ## V
 
@@ -713,7 +713,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Windjammers 2 |  | EUR-ES | 2022-06-10 | Dotemu | Dotemu<br>Pix'n Love Games | Meridiem Games | 7 | 78 | 77 |
 | Wingspan | Special Edition | EUR-ES | 2024-09-27 | Monster Couch | Merge Games<br>Tesura Games | Tesura Games | 20 | 78 | 83 |
 | World of Goo 2 |  | EUR-ES | 2024-10-29 | 2D Boy<br>Tomorrow Corporation | Fireshine Games | bumble3ee [*] | 10 | 76 | 82 |
-| World of Horror |  | EUR-ES | 2023-12-08 | panstasz | Ysbryd Games<br>Fangamer | N/D | 10 | 81 | 79 |
+| World of Horror |  | EUR | 2023-12-08 | panstasz | Ysbryd Games<br>Fangamer | Fangamer | 10 | 81 | 79 |
 
 ## X
 
@@ -730,7 +730,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
-| Yars Rising |  | EUR-ES | 2024-09-10 | WayForward | Atari | N/D | 11 | 75 | 67 |
+| Yars Rising |  | EUR-ES | 2024-09-10 | WayForward | Atari | Meridiem Games | 11 | 75 | 67 |
 | Yoku's Island Express |  | EUR-ES | 2018-06-15 | Villa Gorilla | Team17 | Avance Discos | 8 | 82 | 83 |
 | Yooka-Laylee and the Impossible Lair |  | EUR-UK | 2019-10-08 | Playtonic Games | Team17 | Sold Out | 16 | 81 | 82 |
 | Yoshi's Crafted World |  | EUR-ES | 2019-03-29 | Good-Feel | Nintendo | Nintendo Ibérica | 17 | 79 | 80 |
@@ -743,7 +743,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 |---|---|---|---|---|---|---|--:|--:|--:|
 | 13 Sentinels: Aegis Rim |  | EUR-ES | 2022-04-12 | Vanillaware | Atlus | Koch Media | 30 | 88 | 86 |
 | 1971 Project Helios |  | EUR-ES | 2020-06-09 | RECO Technology | RECO Technology<br>Meridiem Games | Meridiem Games | 10 | 60 | 49 |
-| **20XX/30XX** |  | EUR-ES | 2025-11-07 |  | Fangamer | Meridiem Games [*] |  |  |  |
+| **20XX/30XX** |  | EUR | 2025-11-07 |  | Fangamer | Fangamer |  |  |  |
 | ↳ 20XX |  |  |  | Batterystaple Games |  |  | 20 | 77 | 80 |
 | ↳ 30XX |  |  |  | Batterystaple Games |  |  | 20 | 86 | 85 |
 | 51 Worldwide Games |  | EUR-FR | 2020-06-05 | NDcube | Nintendo | Nintendo France | 9 | 82 | 81 |

@@ -16,7 +16,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | ↳ A Plague Tale: Innocence |  |  |  | Asobo Studio |  |  | 11 | 82 | 82 |
 | ↳ A Plague Tale: Requiem |  |  |  | Asobo Studio |  |  | 17 | 82 | 83 |
 | A Tale of Paper: Refolded |  | USA | 2024-05-03 | Open House Games | Selecta Play | PM Studios | 2 | 76 | 73 |
-| Adventure of Samsara |  | EUR-ES | 2025-12-18 | Ilex Games | Clear River Games | Clear River Games | 7.5 | 82 | 68 |
+| Adventure of Samsara |  | EUR | 2025-12-18 | Ilex Games | Clear River Games | Game Outlet Europe | 7.5 | 82 | 68 |
 | Alan Wake 2 | Deluxe Edition | EUR-ES | 2024-10-22 | Remedy Entertainment | Epic Games | Meridiem Games | 19 | 89 | 89 |
 | Alone in the Dark |  | EUR-ES | 2024-03-20 | Pieces Interactive | THQ Nordic | THQ Nordic | 8 | 63 | 64 |
 | ANNO 117: Pax Romana |  | EUR-ES | 2025-11-13 | Ubisoft Mainz | Ubisoft | Ubisoft Spain | 13.5 | 83 | 83 |
@@ -40,7 +40,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Black Myth: Wukong |  | EUR-ES | 2024-12-12 | Game Science | Game Science | Meridiem Games | 37.5 | 76 | 82 |
 | Blades of Fire | Day 1 Edition | EUR-UK | 2025-05-22 | MercurySteam | 505 Games | 505 Games | 33 | 71 | 72 |
 | Blue Prince |  | EUR-ES | 2025-11-21 | Dogubomb | Raw Fury | Meridiem Games | 18.5 | 85 | 89 |
-| Breakout Beyond |  | EUR-ES | 2025-12-11 | Choice Provisions | Clear River Games | Clear River Games | 10 | 75 | 73 |
+| Breakout Beyond |  | EUR | 2025-12-11 | Choice Provisions | Clear River Games | Game Outlet Europe | 10 | 75 | 73 |
 
 ## C
 
