@@ -12,12 +12,12 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 |---|---|---|---|---|---|---|--:|--:|--:|
 | ChromaGun 2: Dye Hard |  | EUR-ES | 2026-02-12 | Pixel Maniacs | PM Studios | Meridiem Games | 11.5 | N/D | 78 |
 | Donkey Kong Bananza |  | EUR-ES | 2025-07-17 | Nintendo EPD | Nintendo | Nintendo Ibérica | 19 | 91 | 91 |
-| Hades II |  | EUR-ES | 2025-09-25 | Supergiant Games | Supergiant Games | Supergiant Games | 32 | 95 | 94 |
+| Hades II |  | EUR | 2025-11-20 | Supergiant Games | Supergiant Games | Nintendo of Europe | 32 | 95 | 94 |
 | Hyrule Warriors: Age of Imprisonment |  | EUR-ES | 2025-11-06 | Koei Tecmo | Nintendo | Nintendo Ibérica | 21.5 | 79 | 79 |
-| Kirby Air Riders |  | EUR-ES | 2025-11-20 | Sora Ltd. and Bandai Namco Studios | Nintendo | Nintendo Ibérica |  | 79 | 82 |
+| Kirby Air Riders |  | EUR-ES | 2025-11-20 | Sora Ltd.<br>Bandai Namco Studios | Nintendo | Nintendo Ibérica |  | 79 | 82 |
 | Metroid Prime 4: Beyond |  | EUR-ES | 2025-12-04 | Retro Studios | Nintendo | Nintendo Ibérica | 13.5 | 78 | 80 |
-| MIO: Memories In Orbit |  | USA | 2026-01-20 | Douze Dixièmes | Focus Entertainment |  | 15.5 | 81 | 82 |
-| Mortal Kombat: Legacy Kollection | Deluxe Edition | EUR-ES | 2025-12-12 | Digital Eclipse | Atari |  | 8.5 | 78 | 83 |
+| MIO: Memories In Orbit |  | USA | 2026-04-10 | Douze Dixièmes | Focus Entertainment | PLAION | 15.5 | 81 | 82 |
+| Mortal Kombat: Legacy Kollection | Deluxe Edition | EUR-ES | 2025-12-12 | Digital Eclipse | Atari | Meridiem Games | 8.5 | 78 | 83 |
 | MOUSE: P.I. For Hire |  | EUR-ES | 2026-07-10 | Fumi Games | PlaySide Studios | Meridiem Games | 12.5 | 75 | 81 |
 | Nintendo Switch Sports Resort |  | EUR-ES | 2026-10-22 | Nintendo EPD | Nintendo | Nintendo Ibérica | 14.5 | 79 | 80 |
 | Star Fox |  | EUR-ES | 2026-06-25 | Velan Studios | Nintendo | Nintendo Ibérica | 2 | 81 | 82 |

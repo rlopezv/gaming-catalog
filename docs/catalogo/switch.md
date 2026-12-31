@@ -128,15 +128,14 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | ↳ Castlevania: Dracula X |  |  |  | M2 |  |  |  |  |  |
 | ↳ Castlevania: Harmony of Dissonance |  |  |  | M2 |  |  |  |  |  |
 | **Castlevania Anniversary Collection** |  | JPN | 2024-11-14 |  | Konami | SUPERDELUXE GAMES |  |  |  |
-| ↳ Castlevania |  |  |  | M2 |  |  |  |  |  |
-| ↳ Castlevania Bloodlines |  |  |  | M2 |  |  |  |  |  |
-| ↳ Castlevania II Belmont's Revenge |  |  |  | M2 |  |  |  |  |  |
-| ↳ Castlevania II Simon's Quest |  |  |  | M2 |  |  |  |  |  |
-| ↳ Castlevania III Dracula's Curse |  |  |  | M2 |  |  |  |  |  |
-| ↳ Castlevania The Adventure |  |  |  | M2 |  |  |  |  |  |
-| ↳ History of Castlevania - Book of the Crescent Moon |  |  |  | M2 |  |  |  |  |  |
-| ↳ Kid Dracula (nunca publicado en inglés) |  |  |  | M2 |  |  |  |  |  |
-| ↳ Super Castlevania IV |  |  |  | M2 |  |  |  |  |  |
+| ↳ Castlevania |  |  |  | Konami<br>M2 |  |  |  |  |  |
+| ↳ Castlevania Bloodlines |  |  |  | Konami<br>M2 |  |  |  |  |  |
+| ↳ Castlevania II Belmont's Revenge |  |  |  | Konami<br>M2 |  |  |  |  |  |
+| ↳ Castlevania II Simon's Quest |  |  |  | Konami<br>M2 |  |  |  |  |  |
+| ↳ Castlevania III Dracula's Curse |  |  |  | Konami<br>M2 |  |  |  |  |  |
+| ↳ Castlevania The Adventure |  |  |  | Konami<br>M2 |  |  |  |  |  |
+| ↳ Kid Dracula (nunca publicado en inglés) |  |  |  | Konami<br>M2 |  |  |  |  |  |
+| ↳ Super Castlevania IV |  |  |  | Konami<br>M2 |  |  |  |  |  |
 | Castlevania: Belmont's Curse | Midnight Edition | EUR-ES | 2026-10-15 | Evil Empire<br>Motion Twin | Konami | PLAION [*] |  |  | 84 |
 | Castlevania Dominus Collection |  | JPN | 2025-09-18 | M2 | Konami | Konami | 40 | 92 | 90 |
 | Cat Quest + Cat Quest 2 Pawsome Pack |  | EUR-ES | 2020-07-31 | The Gentlebros | PQube | Meridiem Games |  |  |  |
@@ -345,7 +344,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Luigi's Mansion 2 HD |  | EUR-ES | 2024-06-27 | Tantalus Media | Nintendo | Nintendo Ibérica | 30 | 77 | 78 |
 | Luigi's Mansion 3 |  | EUR-ES | 2019-10-31 | Next Level Games | Nintendo | Nintendo Ibérica | 25 | 86 | 85 |
 | Lumines Remastered | #27 | RF | 2019-08-27 | Resonair | Enhance Games<br>Limited Run Games | Limited Run Games | 25 | 83 | 83 |
-| Lumo |  | EUR | 2017-11-24 | Triple Eh? | Rising Star Games | Rising Star Games | 10 | 77 | 75 |
+| Lumo |  | EUR | 2017-11-24 | Triple Eh?<br>Just Add Water | Rising Star Games | Rising Star Games | 10 | 77 | 75 |
 | Lumo 2 |  | EUR-ES | 2025-10-17 | Triple Eh? | Numskull Games | Selecta Vision | 10 | 67 | 73 |
 | Lumote: The Mastermote Chronicles |  | EUR-UK | 2022-04-21 | Luminawesome Games | Wired Productions | N/D | 7 | 81 | 72 |
 | Lunar Lander Beyond |  | EUR-ES | 2024-04-26 | Dreams Uncorporated | Atari | Meridiem Games | 6 | 64 | 74 |
@@ -474,7 +473,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
-| Pang Adventures | Buster Edition | EUR-ES | 2021-01-29 | Pastagames | Dotemu<br>Meridiem Games | Meridiem Games | 4 | 73 | 67 |
+| Pang Adventures | Buster Edition | EUR-ES | 2021-01-29 | Pastagames<br>Dotemu | Dotemu<br>Meridiem Games | Meridiem Games | 4 | 73 | 67 |
 | Paper Mario: La puerta milenaria |  | EUR-ES | 2024-05-23 | Intelligent Systems | Nintendo | Nintendo Ibérica | 50 | 88 | 88 |
 | Paper Mario: The Origami King |  | EUR-ES | 2020-07-17 | Intelligent Systems | Nintendo | Nintendo Ibérica | 35 | 80 | 78 |
 | Papetura | Craft Edition | EUR-ES | 2024-11-05 | Petums | Feardemic<br>Meridiem Games | Meridiem Games | 2 | 69 | 78 |
@@ -660,7 +659,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Tin Hearts |  | EUR-ES | 2023-04-20 | Rogue Sun | Wired Productions | Meridiem Games | 25 | 81 | 79 |
 | Tiny Bookshop |  | EUR-ES | 2026-04-10 | neoludic games | Skystone Games<br>2P Games<br>Silver Lining Interactive | Tesura Games | 30 | 82 | 82 |
 | Tinykin | #102 | RF | 2023-11-23 | Splashteam | tinyBuild<br>Super Rare Games | Super Rare Games | 10 | 87 | 82 |
-| Toki |  | EUR-ES | N/D | Golgoth Studio | Microids | Meridiem Games | 4 | 66 | 66 |
+| Toki |  | EUR-ES | N/D | Golgoth Studio<br>Microids | Microids | Meridiem Games | 4 | 66 | 66 |
 | TOKOYO: The Tower of Perpetuity |  | EUR-ES | 2023-11-10 | //commentout<br>Saebashi | PLAYISM<br>Red Art Games | Red Art Games |  | 74 | 75 |
 | Touhou Luna Nights |  | EUR-ES | 2025-07-11 | Team Ladybug<br>WSS playground | PLAYISM<br>Selecta Play | Selecta Vision | 10 | 77 |  |
 | Transiruby | #81 | RF | 2022-11-24 | SKIPMORE<br>Esquadra | Flyhigh Works<br>Super Rare Games | Super Rare Games |  |  |  |
