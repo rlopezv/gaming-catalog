@@ -1383,8 +1383,8 @@ games/switch.csv,54,game,game-switch-atari-50-the-anniversary-cele-cd247bf9250f,
 games/switch.csv,54,game_platform,gp-game-switch-atari-50-the-anniversary-494104eec928,Metric values retained as a distinct source variant.
 games/switch.csv,54,product,product-switch-atari-50-the-anniversary-cele-aa8f6d8059b3,Legacy product fields retained; empty format remains unknown.
 games/switch.csv,54,owned,owned-games-switch-csv-4610f5fb1f42,Assumed owned because the source is the collection catalog.
-games/switch.csv,55,game,game-switch-atari-50-the-anniversary-cele-9ad89a276b78,Migrated; cross-platform identity is not inferred.
-games/switch.csv,55,game_platform,gp-game-switch-atari-50-the-anniversary-a06aecc48715,Metric values retained as a distinct source variant.
+games/switch.csv,55,game,game-switch-atari-50-the-anniversary-cele-cd247bf9250f,Merged into the same game as row 54.
+games/switch.csv,55,game_platform,gp-game-switch-atari-50-the-anniversary-494104eec928,Merged into the same game platform as row 54.
 games/switch.csv,55,product,product-switch-atari-50-the-anniversary-cele-0e79a5cb87de,Legacy product fields retained; empty format remains unknown.
 games/switch.csv,55,owned,owned-games-switch-csv-8c72651f294e,Assumed owned because the source is the collection catalog.
 games/switch.csv,56,game,game-switch-atomik-rungunjumpgun-b6b44cf70f0a,Migrated; cross-platform identity is not inferred.

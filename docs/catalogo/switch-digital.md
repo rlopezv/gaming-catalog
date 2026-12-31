@@ -23,7 +23,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Horas | MC | OC |
 |---|---|---|---|---|---|--:|--:|--:|
 | Bastion |  |  |  |  |  |  |  |  |
-| Bayonetta |  |  |  | Platinum Games |  | 16 | 84 | 85 |
+| Bayonetta |  |  |  | PlatinumGames |  | 16 | 84 | 85 |
 
 ## C
 
@@ -76,7 +76,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 |---|---|---|---|---|---|--:|--:|--:|
 | Larry: Wet Dreams Don't Dry |  |  |  |  |  |  |  |  |
 | Los Pilares de la Tierra |  |  |  |  |  |  |  |  |
-| Lumo |  |  |  | Rising Star Games |  | 10 | 77 | 75 |
+| Lumo |  |  |  | Triple Eh? |  | 10 | 77 | 75 |
 
 ## M
 
@@ -90,7 +90,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Horas | MC | OC |
 |---|---|---|---|---|---|--:|--:|--:|
 | Pac-Man 99 |  |  |  |  |  |  |  |  |
-| Pang Adventures |  |  |  | Toaplan |  | 4 | 73 | 67 |
+| Pang Adventures |  |  |  | Pastagames |  | 4 | 73 | 67 |
 | Panzer Dragoon |  |  |  |  |  |  |  |  |
 | Paper Trail |  |  |  |  |  |  |  |  |
 | Portal |  |  |  |  |  |  |  |  |
@@ -109,7 +109,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Horas | MC | OC |
 |---|---|---|---|---|---|--:|--:|--:|
 | Shing |  |  |  |  |  |  |  |  |
-| Sid Meier's Civilization VI |  |  |  | Firaxis Games |  | 100 | 86 | 88 |
+| Sid Meier's Civilization VI |  |  |  | Firaxis Games<br>Aspyr Media |  | 100 | 86 | 88 |
 | Sir Lovelot |  |  |  | pixel.lu |  | 5 | 66 | 67 |
 | Steamworld Dig |  |  |  |  |  |  |  |  |
 | Steamworld Heist |  |  |  |  |  |  |  |  |

@@ -22,7 +22,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | ANNO 117: Pax Romana |  | EUR-ES | 2025-11-13 | Ubisoft Mainz | Ubisoft | Ubisoft Spain | 13.5 | 83 | 83 |
 | Anno 1800 |  | EUR-ES | 2023-03-16 | Ubisoft Blue Byte | Ubisoft | Ubisoft Spain | 15.5 | 83 | 82 |
 | Antro |  | EUR-ES | 2025-06-27 | Gatera Studio | Selecta Play | Selecta Play | 2 | 60 |  |
-| Aphelion | Pioneer Edition | EUR-ES | 2026-07-16 | DONT NOD | Maximum Entertainment | Meridiem Games | 7.5 | 65 | 67 |
+| Aphelion | Pioneer Edition | EUR-ES | 2026-07-16 | Don't Nod | Maximum Entertainment | Meridiem Games | 7.5 | 65 | 67 |
 | Armored Core Vi Fires Of Rubicon | Launch Edition | EUR-ES | 2023-08-25 | FromSoftware | Bandai Namco Entertainment | Bandai Namco Entertainment Ibérica | 29 | 86 | 85 |
 | Assassin's Creed Mirage |  | EUR-ES | 2023-10-05 | Ubisoft Bordeaux | Ubisoft | Ubisoft Spain | 16 | 76 | 76 |
 | Assassin's Creed Shadows |  | EUR-ES | 2025-03-20 | Ubisoft Quebec | Ubisoft | Ubisoft Spain | 36.5 | 81 | 81 |
@@ -108,7 +108,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Hogwarts Legacy |  | EUR-ES | 2023-02-10 | Avalanche Software | Warner Bros. Games | Warner Bros. Entertainment España [*] | 45 | 82 | 84 |
 | Horizon Forbidden West | Complete Edition | EUR-ES | 2024-04-21 | Guerrilla Games<br>Nixxes Software | Sony Interactive Entertainment | Sony Interactive Entertainment España | 63 | 88 | 89 |
 | Horizon Zero Dawn Remastered |  | EUR-ES | 2024-10-31 | Guerrilla Games<br>Nixxes Software | Sony Interactive Entertainment | Sony Interactive Entertainment España | 60 | 85 | 84 |
-| Humanity |  | JPN | 2024-11-07 | Enhance Games | Super Deluxe Games | SUPERDELUXE GAMES | 16 | 86 | 86 |
+| Humanity |  | JPN | 2024-11-07 | Enhance Games | SUPERDELUXE GAMES | SUPERDELUXE GAMES | 16 | 86 | 86 |
 | Humankind | Heritage Deluxe Edition | EUR-UK | 2023-10-10 | Amplitude Studios | Sega | PLAION | 46 | 77 | 79 |
 
 ## I
@@ -273,7 +273,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
-| Zapling Bygone | Deluxe Edition | EUR-ES | 2023-07-28 | 9FingerGames | Jandusoft | Tesura Games | 6 | 73 |  |
+| Zapling Bygone | Deluxe Edition | EUR-ES | 2023-07-28 | 9FingerGames | JanduSoft | Tesura Games | 6 | 73 |  |
 
 ## 0-9
 
