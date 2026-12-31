@@ -1,0 +1,13 @@
+# Hoja original del usuario: privada
+.data/
+
+# Catálogo legacy anterior a data/: no se publica
+games/
+/wishlist.csv
+
+# Restos de la extensión de VS Code (rutas locales)
+.github/modernize/
+
+# Python
+__pycache__/
+*.pyc

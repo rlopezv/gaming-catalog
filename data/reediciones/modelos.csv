@@ -1,0 +1,68 @@
+model_id,family,model,manufacturer,model_number,release_year,resolution,media,builtin_games_count
+reediciones-model-nintendo-classic-mini-nes-856440d6e222,Nintendo Classic Mini,Nintendo Classic Mini: NES,Nintendo,,2016,HDMI 720p,Integrado,30
+reediciones-model-nintendo-classic-mini-snes-dab2798ffa96,Nintendo Classic Mini,Nintendo Classic Mini: SNES,Nintendo,,2017,HDMI 720p,Integrado,21
+reediciones-model-super-nes-classic-edition-26ee25d247ce,Nintendo Classic Mini,Super NES Classic Edition,Nintendo,,2017,HDMI 720p,Integrado,21
+reediciones-model-nintendo-classic-mini-family-compute-ed5a166818d5,Nintendo Classic Mini,Nintendo Classic Mini: Family Computer,Nintendo,CLV-101,2016,HDMI 720p,Integrado,30
+reediciones-model-playstation-classic-7c6d2f8f32a6,PlayStation Classic,PlayStation Classic,Sony,,2018,HDMI 720p / 480p,Integrado,20
+reediciones-model-mega-drive-mini-1586afbfcc1a,Mega Drive Mini,Mega Drive Mini,Sega,,2019,,Integrado,42
+reediciones-model-mega-drive-mini-2-5d6b577d7c50,Mega Drive Mini,Mega Drive Mini 2,Sega,MK-16310-50,2022,,Integrado,60
+reediciones-model-game-gear-micro-negra-bf7b91a01993,Game Gear Micro,Game Gear Micro (negra),Sega,,2020,"LCD 1,15""",Integrado,4
+reediciones-model-game-gear-micro-azul-745d2c1ab93b,Game Gear Micro,Game Gear Micro (azul),Sega,,2020,"LCD 1,15""",Integrado,4
+reediciones-model-game-gear-micro-amarilla-dc45cc05892f,Game Gear Micro,Game Gear Micro (amarilla),Sega,,2020,"LCD 1,15""",Integrado,4
+reediciones-model-game-gear-micro-roja-6857545b9062,Game Gear Micro,Game Gear Micro (roja),Sega,,2020,"LCD 1,15""",Integrado,4
+reediciones-model-astro-city-mini-f78cec71e2ec,Astro City Mini,Astro City Mini,Sega Toys,,2020,"LCD 4"" 800×480; HDMI 720p",Integrado,37
+reediciones-model-astro-city-mini-v-b37bed37de00,Astro City Mini,Astro City Mini V,Sega Toys,,2022,"LCD 4,6"" 3:4",Integrado,22
+reediciones-model-neo-geo-mini-1b55105c70e5,Neo Geo Mini,Neo Geo Mini International,SNK,FM1I1X1800,2018,"LCD 3,5""; mini HDMI 720p",Integrado,40
+reediciones-model-mvs-mini-4372c7d5c478,Neo Geo Mini,MVS Mini,Unico,,2024,"LCD 3,5"" 4:3; mini HDMI",Integrado,45
+reediciones-model-pc-engine-mini-7f25e21b844b,PC Engine Mini,PC Engine Mini,Konami,,2020,,Integrado,58
+reediciones-model-pc-engine-core-grafx-mini-e743e2c2f027,PC Engine Mini,PC Engine Core Grafx Mini,Konami,,2020,,Integrado,57
+reediciones-model-egret-ii-mini-6d8d4d7eac74,Egret II Mini,Egret II Mini,Taito,,2022,"LCD 5"" 4:3 giratoria; HDMI",Integrado; SD,40
+reediciones-model-thec64-mini-bc461238614c,Retro Games,THEC64 Mini,Retro Games,,2018,HDMI 720p (50/60 Hz),Integrado; USB,64
+reediciones-model-a500-mini-365dde768e16,Retro Games,A500 Mini,Retro Games,,2022,HDMI 720p (50/60 Hz),Integrado; USB,25
+reediciones-model-the-spectrum-1ac47cdb2ac1,Retro Games,The Spectrum,Retro Games,,2024,HDMI 720p (50/60 Hz),Integrado; USB,48
+reediciones-model-atari-flashback-12-gold-81f27fadff5e,Atari,Atari Flashback 12 Gold,AtGames,AR3080B,2023,,Integrado,130
+reediciones-model-atari-retro-handheld-d3727c571e82,Atari,Atari Retro Handheld,Blaze,,,"LCD 2,4""; salida A/V",Integrado; SD,60
+reediciones-model-game-watch-super-mario-bros-1c87984468fa,Game & Watch,Game & Watch: Super Mario Bros.,Nintendo,,2020,"LCD 2,36"" 320×240",Integrado,3
+reediciones-model-game-watch-the-legend-of-zelda-93f32009d143,Game & Watch,Game & Watch: The Legend of Zelda,Nintendo,,2021,"LCD 2,36"" 320×240",Integrado,4
+reediciones-model-atari-mini-arcade-01-pong-2e0c4d2d6d63,Atari Mini Arcade,Atari Mini Arcade 01: Pong,Blaze,,2019,"LCD 2,8""",Integrado,12
+reediciones-model-atari-mini-arcade-02-centipede-1161a99966b1,Atari Mini Arcade,Atari Mini Arcade 02: Centipede,Blaze,,2019,"LCD 2,8""",Integrado,5
+reediciones-model-atari-mini-arcade-03-asteroids-777e32373804,Atari Mini Arcade,Atari Mini Arcade 03: Asteroids,Blaze,,,"LCD 2,8""",Integrado,5
+reediciones-model-thec64-handheld-247854d7fc1f,Retro Games,THEC64 Handheld,Retro Games / Blaze,,2027,"IPS 4,3"" 840×480",Integrado; MicroSD,25
+reediciones-model-the-spectrum-handheld-8abf3d6fc080,Retro Games,The Spectrum Handheld,Retro Games / Blaze,,2027,"IPS 4,3"" 840×480",Integrado; MicroSD,25
+reediciones-model-atari-couchcade-0d1677c0be41,Arcade1Up,Atari Couchcade,Arcade1Up,,2022,HDMI,Integrado,10
+reediciones-model-pac-man-couchcade-0c948df717a3,Arcade1Up,Pac-Man Couchcade,Arcade1Up,,2022,HDMI,Integrado,10
+reediciones-model-x68000-z-limited-edition-early-acces-31435e959f0f,X68000 Z,X68000 Z Limited Edition Early Access Kit,Zuiki,,2023,HDMI,SD,0
+reediciones-model-x68000-z-product-edition-black-model-10472d9ea0eb,X68000 Z,X68000 Z Product Edition Black Model,Zuiki,,2023,HDMI,SD,0
+reediciones-model-x68000-z-2-55075d3b13c8,X68000 Z,X68000 Z 2,Zuiki,,2025,HDMI,SD,0
+reediciones-model-nintendo-classic-mini-super-famicom-216a48e8c369,Nintendo Classic Mini,Nintendo Classic Mini: Super Famicom,Nintendo,CLV-301,2017,HDMI 720p,Integrado,21
+reediciones-model-nintendo-classic-mini-family-compute-e50a560c2eac,Nintendo Classic Mini,Nintendo Classic Mini: Family Computer Shōnen Jump 50th Anniversary,Nintendo,CLV-S-HVJJ,2018,HDMI 720p,Integrado,20
+reediciones-model-thec64-364a054c897e,Retro Games,THEC64,Retro Games,,2019,HDMI 720p (50/60 Hz),Integrado; USB,64
+reediciones-model-thevic20-e061d275e015,Retro Games,THEVIC20,Retro Games,,2020,HDMI 720p (50/60 Hz),Integrado; USB,64
+reediciones-model-the400-mini-51dea582d3f0,Retro Games,THE400 Mini,Retro Games,,2024,HDMI 720p (50/60 Hz),Integrado; USB,25
+reediciones-model-thec64-mini-black-edition-4f0750c493f9,Retro Games,THEC64 Mini Black Edition,Retro Games,,2025,HDMI 720p (50/60 Hz),Integrado; USB,25
+reediciones-model-the-spectrum-white-edition-33ed105de4ac,Retro Games,The Spectrum White Edition,Retro Games,,2026,HDMI 720p (50/60 Hz),Integrado; USB,48
+reediciones-model-thea1200-a20af74edb9d,Retro Games,THEA1200,Retro Games,,2026,HDMI,Integrado; USB,25
+reediciones-model-the-800xl-dc0413b3b865,Retro Games,THE 800XL,Retro Games,,2027,HDMI,Integrado; USB; cartuchos,25
+reediciones-model-atari-2600-24bbca397916,Atari,Atari 2600+,Atari / Plaion,,2023,HDMI,Cartuchos 2600/7800,0
+reediciones-model-atari-7800-c335861e7cde,Atari,Atari 7800+,Atari / Plaion,,2024,HDMI,Cartuchos 2600/7800,0
+reediciones-model-intellivision-sprint-7ea038b10668,Intellivision,Intellivision Sprint,Atari,,2025,HDMI,Integrado,45
+reediciones-model-capcom-home-arcade-3f5ddf74c1d9,Capcom,Capcom Home Arcade,Capcom / Koch Media,,2019,HDMI,Integrado,16
+reediciones-model-capcom-retro-station-71821f20c496,Capcom,Capcom Retro Station,Capcom,,2021,"LCD 8"" 4:3 1024×768; HDMI",Integrado,10
+reediciones-model-neo-geo-arcade-stick-pro-efacb58a5a5d,Neo Geo,Neo Geo Arcade Stick Pro,SNK,,2019,HDMI,Integrado,40
+reediciones-model-nes-classic-edition-d3abaa843f16,Nintendo Classic Mini,NES Classic Edition,Nintendo,,2016,HDMI 720p,Integrado,30
+reediciones-model-sega-genesis-mini-eaa6e2efa3d4,Mega Drive Mini,Sega Genesis Mini,Sega,,2019,,Integrado,42
+reediciones-model-sega-genesis-mini-2-734b3ce133c1,Mega Drive Mini,Sega Genesis Mini 2,Sega,,2022,,Integrado,60
+reediciones-model-turbografx-16-mini-8c23752b366c,PC Engine Mini,TurboGrafx-16 Mini,Konami,,2020,,Integrado,57
+reediciones-model-neo-geo-mini-9a932238b5ee,Neo Geo Mini,Neo Geo Mini,SNK,FM1J2X1800,2018,"LCD 3,5""; mini HDMI 720p",Integrado,40
+reediciones-model-neo-geo-mini-christmas-limited-editi-1afa74f5f86c,Neo Geo Mini,Neo Geo Mini Christmas Limited Edition,SNK,FM1J2X1810,2018,"LCD 3,5""; mini HDMI 720p",Integrado,48
+reediciones-model-neo-geo-mini-samurai-shodown-limited-9d381a5d6377,Neo Geo Mini,Neo Geo Mini Samurai Shodown Limited Edition,SNK,,2019,"LCD 3,5""; mini HDMI 720p",Integrado,40
+reediciones-model-neo-geo-mini-samurai-shodown-special-5ab062d308fb,Neo Geo Mini,Neo Geo Mini Samurai Shodown Special Limited Edition,SNK,,2019,"LCD 3,5""; mini HDMI 720p",Integrado,48
+reediciones-model-neo-geo-aes-b4d44561bc76,Neo Geo,Neo Geo AES+,SNK / Plaion,,2027,HDMI; RGB; compuesto,Cartuchos AES,0
+reediciones-model-commodore-64-ultimate-42533263f612,Commodore,Commodore 64 Ultimate,Commodore,,2025,HDMI,USB; cartuchos; red,
+reediciones-model-vectrex-mini-7dbd4d738ad7,Vectrex,Vectrex Mini,Flynn's Generation,,2027,"Pantalla 5""",Integrado; MicroSD,
+reediciones-model-dancedancerevolution-classic-mini-677372ee0907,DanceDanceRevolution,DanceDanceRevolution Classic Mini,Zuiki,,2024,,Integrado,
+reediciones-model-pasocommini-mz-80c-8729a430ea2d,PasocomMini,PasocomMini MZ-80C,HAL Laboratory,,2017,HDMI,Integrado; MicroSD,
+reediciones-model-pasocommini-pc-8001-78b9cc802dd1,PasocomMini,PasocomMini PC-8001,HAL Laboratory,,2019,HDMI,Integrado; MicroSD,
+reediciones-model-pasocommini-pc-8801mkiisr-ad7b337163ef,PasocomMini,PasocomMini PC-8801mkIISR,Dempa Micomsoft,,2025,HDMI,Integrado; MicroSD,
+reediciones-model-zemmix-mini-154da6e612ca,Zemmix,Zemmix Mini,Team-Neo,,2019,,Integrado,
+reediciones-model-zemmix-super-mini-a81764d8b707,Zemmix,Zemmix Super Mini,Team-Neo,,2021,,Integrado,

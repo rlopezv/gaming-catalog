@@ -1,0 +1,53 @@
+campo,ambito,rango,fuente,aciertos,fallos,nota,acceso
+release_date,EUR-ES,1,GAME.es (ficha del producto),1,0,Solo muestra «Lanzamiento» en reservas y novedades; en juegos ya salidos no hay fecha.,"Localizar la ficha con SearXNG «<juego> <edición> PS5 game.es» (site: y el buscador interno no sirven; acierta en ~1 de cada 3). La ficha se lee con urllib/curl: «Lanzamiento DD Mes AAAA»; JSON-LD ""brand""."
+release_date,EUR-ES,2,Amazon.es (ficha del producto),0,0,Bloquea la lectura automática (503): pedir al usuario la fecha de la ficha.,No se lee (503). Pedir al usuario la fecha de la ficha.
+release_date,EUR-ES,3,El Corte Inglés (ficha del producto),0,0,La ficha no devuelve la fecha a una petición normal.,La ficha no trae la fecha en el HTML.
+release_date,EUR-ES,4,xtralife (ficha del producto),0,0,,
+release_date,EUR-ES,5,Web del distribuidor en España (Meridiem; Tesura; PLAION…),0,0,"Meridiem: el listado JSON está incompleto (no trae Jusant); si no aparece, probar la ficha directa.","Meridiem: catálogo JSON en meridiem-games.com/services/get_games.php (name, platforms, release_date_formatted); ficha meridiem-games.com/game/<slug> con «Publicado por: X» y «Fecha de lanzamiento: DD/MM/AAAA». Si el juego está en su web, lo distribuye Meridiem."
+release_date,EUR-ES,6,Noticias (TwoHitGames; Nintenduo…),0,1,Se quedan desfasadas si el juego se retrasa: solo para localizar.,
+release_date,USA,1,Tiendas norteamericanas Shopify (VideoGamesPlus; Shopverse; Crudelane),0,0,Se leen con una petición normal o añadiendo .json a la URL (vendor y UPC); la fecha va en la descripción y puede desaparecer tras el lanzamiento.,URL de la ficha + .json: vendor (editora) y barcode (UPC); la fecha va en body_html («RELEASE DATE: …») o en el fragmento del buscador.
+release_date,USA,2,Amazon.com (ficha del producto),0,0,Confirma UPC y marca; suele bloquear la lectura automática.,No se lee; el fragmento del buscador da UPC y marca.
+release_date,USA,3,Bitjump Games (ficha del producto),0,0,Indica región NA y ESRB; no siempre da fecha.,URL + .json: vendor y barcode; región NA y ESRB en la ficha.
+release_date,USA,4,Fichas de mayoristas (Vast; PNP Games),0,1,Fechas de reserva antiguas: no se actualizan con los retrasos.,
+release_date,USA,5,Noticias (Nintendo Life; Noisy Pixel…),0,0,Solo para localizar.,
+publisher,USA,1,Campo vendor de la tienda norteamericana,0,0,,
+distributor,EUR-ES,1,GAME.es (bloque legal Fabricante/Proveedor),1,0,"El «Proveedor» que no es GAME Stores Iberia suministra el juego en España. Solo en algunas fichas. Puede ser un importador: en Dispatch da Flashpoint Germany y la noticia dice Meridiem; fiable cuando coincide con la editora (Sony, Nacon).",Misma ficha que la fecha; texto «<EMPRESA> Proveedor <dirección>».
+distributor,USA,1,Mayorista o web del publisher en EE. UU.,0,0,Lost in Cult no nombra distribuidor; Vast Inc aparece como mayorista.,
+release_date,todas,1,Anuncio oficial del publisher o desarrollador,0,0,Suele dar ventanas («Q4») más que días.,
+release_date,todas,2,Tienda oficial de la plataforma (eShop; PlayStation Store),0,0,Es la fecha digital: no vale para el físico.,
+release_date,todas,4,IGDB,0,0,,
+release_date,todas,3,VGCollect (ficha de la edición regional),1,5,"A veces guarda la fecha anunciada antes de un retraso (Returnal, Skull and Bones, Jedi: Survivor, Wo Long, Midnight Suns) o solo el año: contrastar.","Búsqueda: POST vgcollect.com/search/process con search-query=<juego> (redirige a /search/<juego>); en el HTML, item-platform («PS5 [EU]», «[NA]», «[JP]») e item-name con href item/<id>. Ficha item/<id>: «Publisher(s)», «Developer(s)», «Release Date», «Barcode», «Item Number». [EU] es toda Europa, no un país."
+release_date,todas,5,Infinite Backlog,0,0,Propuesta por el usuario; comunidad de colecciones.,"Web JS (SPA): no se lee con curl ni web-fetch. Tiene un servidor MCP propio (pendiente de valorar). De momento, pedir el dato al usuario."
+publisher,EUR-ES,1,Ficha de tienda de la región,0,0,,
+publisher,EUR-ES,2,PEGI,0,0,,
+publisher,todas,1,Web del publisher,0,0,,
+publisher,todas,3,MobyGames Releases,0,0,,
+publisher,todas,2,VGCollect (ficha de la edición regional),1,0,Una ficha por edición y región; editada por usuarios. Acertó la editora física de Jusant.,"Búsqueda: POST vgcollect.com/search/process con search-query=<juego> (redirige a /search/<juego>); en el HTML, item-platform («PS5 [EU]», «[NA]», «[JP]») e item-name con href item/<id>. Ficha item/<id>: «Publisher(s)», «Developer(s)», «Release Date», «Barcode», «Item Number». [EU] es toda Europa, no un país."
+publisher,todas,4,Infinite Backlog,0,0,Propuesta por el usuario; comunidad de colecciones.,"Web JS (SPA): no se lee con curl ni web-fetch. Tiene un servidor MCP propio (pendiente de valorar). De momento, pedir el dato al usuario."
+distributor,EUR-ES,2,Web del distribuidor,1,0,,
+distributor,EUR-ES,3,Noticias de lanzamiento físico en España,0,0,,
+distributor,EUR-ES,4,Ficha de tienda de la región,0,0,A veces confunde distribuidor con desarrollador o editora.,
+developer,todas,1,MobyGames,0,0,,
+developer,todas,2,IGDB,0,0,,
+developer,todas,3,Wikipedia,0,0,Solo para contrastar.,
+main_story_hours,todas,1,HowLongToBeat (Main Story),0,0,No se puede leer desde aquí: pedir al usuario la URL o las horas.,No se lee desde aquí: pedir al usuario la URL howlongtobeat.com/game/<id> o las horas.
+metacritic,todas,1,Metacritic (nota de la plataforma),0,0,Se lee bien; «tbd» = N/D.,"metacritic.com/game/<slug>/ y leer el JSON __NUXT_DATA__: cada plataforma («PlayStation 5», «Nintendo Switch 2»…) va seguida de un objeto con índices score y reviewCount. La meta description da la nota de la plataforma principal, no la pedida. Sin nota de la plataforma = N/D (no usar la del original de otra consola)."
+opencritic,todas,1,OpenCritic (Top Critic Average),0,0,Búsqueda solo con JS y a veces no responde: pedir al usuario la URL.,opencritic.com/game/<id>/<slug>; la búsqueda es JS y a veces no responde: pedir la URL al usuario.
+edition,EUR-ES,1,Ficha de tienda de la región,0,0,,
+barcode,todas,1,La copia del usuario,0,0,,
+barcode,todas,2,VGCollect (ficha de la edición regional),0,0,Una ficha por edición y región; editada por usuarios.,"Búsqueda: POST vgcollect.com/search/process con search-query=<juego> (redirige a /search/<juego>); en el HTML, item-platform («PS5 [EU]», «[NA]», «[JP]») e item-name con href item/<id>. Ficha item/<id>: «Publisher(s)», «Developer(s)», «Release Date», «Barcode», «Item Number». [EU] es toda Europa, no un país."
+carrier,todas,1,La copia del usuario,0,0,,
+cover_language,todas,1,La copia del usuario,0,0,,
+release_date,EUR-ES,7,spawn.es,0,0,Comparador de precios: no muestra fecha ni distribuidor.,No usar.
+edition,todas,1,Infinite Backlog,0,0,Propuesta por el usuario; comunidad de colecciones.,"Web JS (SPA): no se lee con curl ni web-fetch. Tiene un servidor MCP propio (pendiente de valorar). De momento, pedir el dato al usuario."
+juegos integrados,reediciones,1,Wikipedia inglesa (tabla de juegos por región),0,0,"Tablas con una columna por región ({{Ya}}/{{Na}}): NES, SNES, PlayStation Classic, Mega Drive Mini 1 y 2, PC Engine Mini, Atari Flashback.","API action=parse&prop=wikitext; limita por ritmo (429 con retry-after): esperar lo que diga. Parsear la wikitable: celdas «||», filas «|-», rowspan hereda título."
+juegos integrados,reediciones JPN,1,Wikipedia japonesa,0,0,"Única con artículo de Astro City Mini (y V), Egret II Mini, Game Gear Micro y Neo Geo Mini (versiones japonesa, internacional, Navidad, Samurai). Títulos en japonés.","Igual que la inglesa con ja.wikipedia.org. Nombre occidental: prop=langlinks&lllang=en del artículo enlazado; si no hay, nombre occidental conocido o romanización."
+juegos integrados,reediciones,1,Web del fabricante (retrogames.biz),0,0,"Lista oficial de THEC64 Mini, A500 Mini y The Spectrum; también salida (720p 50/60 Hz).",retrogames.biz/products/<producto>/ se lee con curl.
+juegos integrados,reediciones,2,SNK Wiki en español (snk.fandom.com/es),0,0,"Listas de Neo Geo Mini por versión y de MVS Mini (44 de 45: falta Baseball Stars Professional, que da fun-esports.de).",API api.php?action=parse&page=Neo_Geo_Mini&prop=wikitext
+model_number,reediciones,1,Wikipedia japonesa (tabla «周辺機器» / «型番»),0,0,"Da los números de modelo japoneses y a veces los occidentales (Mega Drive Mini 2 europea MK-16310-50).",Buscar «型番» en el wikitexto.
+cartuchos,evercade,1,Wikipedia inglesa (List of Evercade games),0,0,"Número, título, legacy, nº de juegos, lista y fecha de cada cartucho por línea (Console, Arcade, Home Computer); suele ir al día con los anuncios. Los juegos llevan el sistema entre paréntesis y los Expansion Packs de Doom no cuentan como juegos.","API api.php?action=parse&page=List_of_Evercade_games&prop=wikitext; filas «|-», fecha con {{dts}} y rowspan."
+cartuchos,evercade,1,Evercade Info Central (evercade.info),0,0,"Confirma el número de cartucho («Cartridge N in the Evercade ... Collection»), los legacy (/evercade-legacy-cartridges/) y los integrados de Super Pocket, EXP y Alpha (/evercade-built-in-games/). La web oficial evercade.co.uk/cartridges no da números ni fechas.",Se lee con curl; la búsqueda «evercade.info <cartucho>» lleva a la ficha.
+model_number,myarcade,1,Tienda oficial de My Arcade (myarcade.com),0,0,"El «Item Number» (DGUNL-xxxx) es el número de modelo; también da pantalla y juegos incluidos en «Features». Solo lista lo que sigue a la venta; el título de la página puede no cuadrar con la ficha (Pac-Man Micro Player Pro dice «14 Games in One»).","myarcade.com/products.json?limit=250 da todo el catálogo; la ficha es myarcade.com/products/<handle> y se lee con curl."
+juegos integrados,myarcade,1,Pac-Man Wiki (pacman.fandom.com),0,0,"Tablas por línea (Micro Player, Micro Player Pro, Pocket Player…) con DGUNL, año y versión del juego; solo productos con licencia Namco. Lista completa del Namco Museum Mini Player.",API api.php?action=parse&page=My_Arcade&prop=wikitext
+model,myarcade,2,Wayback Machine (CDX de myarcadegaming.com/products/),0,0,"Lista los productos descatalogados por su handle (nombre, sin datos); sirve para completar la serie y buscar luego cada uno.","web.archive.org/cdx/search/cdx?url=myarcadegaming.com/products/&matchType=prefix&fl=original&collapse=urlkey (si da 504, reintentar)."
+model,retro,1,Wikipedia inglesa (List of handheld game consoles),0,0,"Serie completa de portátiles con año de salida y revisiones de hardware en las notas (Lynx II, Pocket Pro, SwanCrystal, N-Gage QD).",API action=parse&prop=wikitext&page=List_of_handheld_game_consoles; tabla wikitable 0 (wtable.py).

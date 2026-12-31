@@ -1,0 +1,58 @@
+{
+  "catalogs": {
+    "retro": "Consolas retro",
+    "evercade": "Evercade y Hyper Mega Tech",
+    "myarcade": "My Arcade",
+    "reediciones": "Reediciones",
+    "emulacion": "Emulación"
+  },
+  "tables": {
+    "modelos": {
+      "file": "modelos.csv",
+      "key": "model_id",
+      "columns": ["model_id", "family", "model", "manufacturer", "model_number", "release_year", "resolution", "media", "builtin_games_count"],
+      "required": ["model_id", "family", "model", "manufacturer"]
+    },
+    "consolas": {
+      "file": "consolas.csv",
+      "key": "console_id",
+      "columns": ["console_id", "model_id", "color", "edition", "region", "condition", "complete", "owned", "status", "store", "acquired_date", "notes"],
+      "required": ["console_id", "model_id", "owned"],
+      "references": {"model_id": "modelos"}
+    },
+    "juegos": {
+      "file": "juegos.csv",
+      "key": "game_id",
+      "columns": ["game_id", "family", "line", "number", "title", "region", "edition", "games_count", "release_date", "legacy", "condition", "complete", "owned", "status", "store", "acquired_date", "notes"],
+      "required": ["game_id", "family", "title", "owned"]
+    },
+    "contenido": {
+      "file": "contenido.csv",
+      "key": ["parent_id", "title"],
+      "columns": ["parent_id", "title"],
+      "required": ["parent_id", "title"]
+    }
+  },
+  "extra_columns": {
+    "retro": {"consolas": ["refurbished", "mods"]},
+    "emulacion": {"modelos": ["cpu", "ram", "form_factor"]}
+  },
+  "labels": {
+    "refurbished": "Reacondicionada",
+    "mods": "Modificaciones",
+    "cpu": "Procesador",
+    "ram": "Memoria",
+    "form_factor": "Formato"
+  },
+  "enums": {
+    "region": ["", "ASIA", "EUR", "EUR-DE", "EUR-ES", "EUR-FR", "EUR-IT", "EUR-UK", "JPN", "USA", "RF", "N/D"],
+    "owned": ["Yes", "Wish", "No"],
+    "status": ["", "Reserved", "Purchased"],
+    "complete": ["", "Complete", "Boxed", "Loose", "N/D"],
+    "legacy": ["", "Yes"],
+    "refurbished": ["", "Yes"]
+  },
+  "dates": ["release_date", "acquired_date"],
+  "years": ["release_year"],
+  "integers": ["number", "games_count", "builtin_games_count"]
+}
