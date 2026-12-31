@@ -109,7 +109,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Horas | MC | OC |
 |---|---|---|---|---|---|--:|--:|--:|
 | Shing |  |  |  |  |  |  |  |  |
-| Sid Meier's Civilization VI |  |  |  | Firaxis Games<br>Aspyr Media |  | 100 | 86 | 88 |
+| Sid Meier's Civilization VI |  |  |  | Firaxis Games<br>Aspyr |  | 100 | 86 | 88 |
 | Sir Lovelot |  |  |  | pixel.lu |  | 5 | 66 | 67 |
 | Steamworld Dig |  |  |  |  |  |  |  |  |
 | Steamworld Heist |  |  |  |  |  |  |  |  |

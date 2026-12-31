@@ -1,144 +1,122 @@
 game_id,title,developer
-game-ps4-11-11-memories-retold-6551ecc0ebab,11-11: Memories Retold,
-game-ps4-13-sentinels-aegis-rim-d135fe648ae1,13 Sentinels: Aegis Rim,
-game-ps4-88-heroes-01c271ef7c2b,88 Heroes,
-game-ps4-aer-memories-of-old-6e8076be9020,AER: Memories of Old,
-game-ps4-air-conflicts-double-pack-ba253af93299,Air Conflicts Double Pack,
-game-ps4-alien-isolation-c354e44c69af,Alien Isolation,
-game-ps4-assassin-s-creed-chronicles-a945597ff9fa,Assassin's Creed Chronicles,
-game-ps4-assassin-s-creed-iii-remastered-b3c834b130f6,Assassin's Creed III Remastered,
-game-ps4-assassin-s-creed-iv-black-flag-6af5bead8fca,Assassin's Creed IV: Black Flag,
-game-ps4-assassin-s-creed-ezio-collection-9b8ec9703a88,Assassin's Creed: Ezio Collection,
-game-ps4-assassin-s-creed-odyssey-03bec4ef309c,Assassin's Creed: Odyssey,
-game-ps4-assassin-s-creed-origins-ac3cb4f85ebe,Assassin's Creed: Origins,
-game-ps4-assassin-s-creed-rogue-remastere-e1a95cb8bf53,Assassin’s Creed: Rogue Remastered,
-game-ps4-assassin-s-creed-syndicate-80721e0a3fd5,Assassin's Creed: Syndicate,
-game-ps4-assassin-s-creed-unity-fa95bf369322,Assassin's Creed: Unity,
-game-ps4-assassin-s-creed-valhalla-c9fe399ac14c,Assassin's Creed: Valhalla,
-game-ps4-assetto-corsa-02f5796b87bf,Assetto Corsa,
-game-ps4-aven-colony-11bc77407bd7,Aven Colony,
-game-ps4-batman-arkham-knight-6a773bc1d0a8,Batman: Arkham Knight,
-game-ps4-batman-return-to-arkham-52506885f0cd,Batman: Return To Arkham,
-game-ps4-bayonetta-vanquish-7ea502990c41,Bayonetta & Vanquish,
-game-ps4-bioshock-the-collection-1d64cdc2267d,Bioshock: The Collection,
-game-ps4-bloodborne-ad984faed983,Bloodborne,
-game-ps4-conan-exiles-900b91775ce1,Conan Exiles,
-game-ps4-control-190531eb5487,Control,
-game-ps4-crash-bandicoot-n-sane-trilogy-bf3a00e80b8e,Crash Bandicoot N. Sane Trilogy,
-game-ps4-dark-souls-ii-scholar-of-the-fir-3ca8ca188289,Dark Souls II - Scholar of the First Sin,
-game-ps4-dark-souls-iii-8aeacac8eac3,Dark Souls III,
-game-ps4-dark-souls-remastered-c6042a720e7a,Dark Souls Remastered,
-game-ps4-destiny-la-coleccion-514f400744bd,Destiny: La colección,
-game-ps4-detroit-become-human-8304f07b6f3e,Detroit: Become Human,
-game-ps4-deus-ex-mankind-divided-fb2f6263e99f,Deus Ex: Mankind Divided,
-game-ps4-devil-may-cry-f2220fa697a4,Devil May Cry,
-game-ps4-devil-may-cry-5-3aca77c07eab,Devil May Cry 5,
-game-ps4-diablo-iii-7ee43300886e,Diablo III,
-game-ps4-dragon-quest-xi-ecos-de-un-pasad-6431812ca477,Dragon Quest XI : Ecos de un Pasado Perdido,
-game-ps4-dragon-s-crown-pro-afe7ec8b2007,Dragon's Crown Pro,
-game-ps4-dragon-s-dogma-dark-arisen-6d617edd7b5e,Dragon's Dogma: Dark Arisen,
-game-ps4-fahrenheit-4d012c2491ec,Fahrenheit,
-game-ps4-fallout-4-8667c7c53a38,Fallout 4,
-game-ps4-fifa-18-8ec4e7d831a7,FIFA 18,
-game-ps4-final-fantasy-vii-remake-7cf73a4a9b0b,Final Fantasy VII Remake,
-game-ps4-final-fantasy-viii-remastered-8eda6f2abe9d,Final Fantasy VIII Remastered,
-game-ps4-final-fantasy-x-x2-f8ffc07e5591,Final Fantasy X/X2,
-game-ps4-final-fantasy-xii-the-zodiac-age-adbb4601a94b,Final Fantasy XII: The Zodiac Age,
-game-ps4-final-fantasy-xv-d1d57528821d,Final Fantasy XV,
-game-ps4-fist-of-the-north-star-lost-para-69df216fca77,Fist of The North Star: Lost Paradise,
-game-ps4-ghost-of-tsushima-d3704bf84100,Ghost of Tsushima,
-game-ps4-god-of-war-b305ddf075df,God of War,
-game-ps4-god-of-war-iii-remastered-787127793a24,God of War III Remastered,
-game-ps4-gran-turismo-sport-e8fe9c708a0a,Gran Turismo Sport,
-game-ps4-gravity-rush-2-bb5619470edb,Gravity Rush 2,
-game-ps4-gravity-rush-remastered-b932a6d6b01c,Gravity Rush Remastered,
-game-ps4-grid-legends-fd009e1e77be,Grid Legends,
-game-ps4-guardianes-de-la-galaxia-0f7b9141e6c4,Guardianes De La Galaxia,
-game-ps4-guardians-of-the-galaxy-f1cfc6492fd2,Guardians of the Galaxy,
-game-ps4-heavy-rain-beyound-two-souls-a2395bd7f781,Heavy Rain / Beyound two souls,
-game-ps4-hellblade-senua-s-sacrifice-671c4e2e1f90,Hellblade: Senua's Sacrifice,
-game-ps4-helldivers-2e8efe4b5c6a,Helldivers,
-game-ps4-hitman-definitive-edition-6c27556c9ba0,Hitman: Definitive Edition,
-game-ps4-horizon-forbidden-west-c93acc851c49,Horizon Forbidden West,
-game-ps4-horizon-zero-dawn-f28bf50d5bc7,Horizon Zero Dawn,
-game-ps4-injustice-2-bca46f489c6c,Injustice 2,
-game-ps4-injustice-gods-among-us-0f99e452df4f,Injustice: Gods among us,
-game-ps4-judgment-077e462ddd37,Judgment,
-game-ps4-kena-bridge-of-spirits-8abde439cb9f,Kena: Bridge of Spirits,
-game-ps4-kingdom-hearts-hd-1-5-2-5-remix-c2ad5162b858,Kingdom Hearts Hd 1.5 + 2.5 Remix,
-game-ps4-kingdom-hearts-hd-2-8-final-chap-a6a425f5098a,Kingdom Hearts HD 2.8 Final Chapter Prologue,
-game-ps4-knack-ii-031007177e77,Knack II,
-game-ps4-l-a-noire-89aba1d14639,L.A. Noire,
-game-ps4-lara-croft-and-the-temple-of-osi-a60ad027bff4,Lara Croft and the Temple of Osiris,
-game-ps4-lords-of-the-fallen-89608832db2c,Lords of the Fallen,
-game-ps4-lost-judgement-92ae49071bff,Lost Judgement,
-game-ps4-mafia-trilogy-7706f9272bd5,Mafia Trilogy,
-game-ps4-marvel-avengers-1711c48b8d58,Marvel Avengers,
-game-ps4-marvel-vs-capcom-infinite-6a0a73e37e1c,Marvel vs. Capcom: Infinite,
-game-ps4-marvel-s-spider-man-43c6b8a4b47b,Marvel's Spider-Man,
-game-ps4-marvel-s-spider-man-miles-morale-60697ac52248,Marvel's Spider-Man: Miles Morales,
-game-ps4-mass-effect-4d0c16a7afa2,Mass Effect,
-game-ps4-mass-effect-andromeda-9afefa1f96fd,Mass Effect: Andromeda,
-game-ps4-metal-gear-solid-v-ab847d70dcab,Metal Gear Solid V,
-game-ps4-ni-no-kuni-i-ii-ee6549f33ca0,Ni No Kuni I + II,
-game-ps4-nier-replicant-f74f1cce6749,NieR Replicant,
-game-ps4-nier-automata-442a7cfd2a0d,NieR: Automata,
-game-ps4-nioh-c003055b0bd3,Nioh,
-game-ps4-nobunaga-s-ambition-sphere-of-in-42904d317efd,Nobunaga's Ambition: Sphere of Influence - Ascension,
-game-ps4-numantia-d0dc8cad4faf,Numantia,
-game-ps4-outlast-trinity-6166da3001be,Outlast Trinity,
-game-ps4-overwatch-ed15f291e0c1,Overwatch,
-game-ps4-pes-2016-5ba27681298d,PES 2016,
-game-ps4-prey-75d615bae632,Prey,
-game-ps4-project-cars-8e2fbbca388b,Project CARS,
-game-ps4-pure-farming-2018-52a09c16ab2f,Pure Farming 2018,
-game-ps4-ratchet-clank-9fcde8a03b5d,Ratchet & Clank,
-game-ps4-rayman-legends-8db3f91be481,Rayman Legends,
-game-ps4-red-dead-redemption-61774a2bdc4a,Red Dead Redemption,
-game-ps4-red-dead-redemption-2-c0da12430277,Red Dead Redemption 2,
-game-ps4-rise-of-the-tomb-raider-f60a5059ca4e,Rise of the Tomb Raider,
-game-ps4-rocket-league-c6213e45a6b0,Rocket League,
-game-ps4-saint-seiya-soldiers-soul-80ef960c464b,Saint Seiya: Soldiers' Soul,
-game-ps4-secret-of-mana-c549ebb11124,Secret of Mana,
-game-ps4-sekiro-shadows-die-twice-39ea3a8a94c9,Sekiro: Shadows Die Twice,
-game-ps4-shadow-of-mordor-17d26c5be706,Shadow of Mordor,
-game-ps4-shadow-of-the-colossus-414463a42690,Shadow of the Colossus,
-game-ps4-shadow-of-the-tomb-raider-476df8cc62d2,Shadow of the Tomb Raider,
-game-ps4-shadow-tactics-blades-of-the-sho-17d82e8b878c,Shadow Tactics Blades Of The Shogun,
-game-ps4-shenmue-i-ii-7b2af6958373,Shenmue I & II,
-game-ps4-shenmue-iii-3c30d758ddb8,Shenmue III,
-game-ps4-sifu-32d9c607d333,Sifu,
-game-ps4-sine-mora-ex-45538911c495,Sine Mora EX,
-game-ps4-sleeping-dogs-f03121e0f56b,Sleeping Dogs,
-game-ps4-sniper-elite-iii-5551c4689321,Sniper Elite III,
-game-ps4-snk-40th-anniversary-collection-ecca7c1ac143,SNK - 40th Anniversary Collection,
-game-ps4-sombras-de-guerra-7356381ccdf0,Sombras de Guerra,
-game-ps4-star-wars-jedi-fallen-order-db03d914e2a3,Star Wars Jedi: Fallen Order,
-game-ps4-star-wars-battlefront-385edc42165b,Star Wars: Battlefront,
-game-ps4-star-wars-battlefront-ii-afafe9553b10,Star Wars: Battlefront II,
-game-ps4-star-wars-squadrons-78760a5412a1,Star Wars: Squadrons,
-game-ps4-stardew-valley-153c13f2bb8e,Stardew Valley,
-game-ps4-stellaris-052ed1723eb1,Stellaris,
-game-ps4-the-banner-saga-trilogy-1f439f6eb99c,The Banner Saga Trilogy,
-game-ps4-the-last-guardian-74ddade3ae15,The Last Guardian,
-game-ps4-the-last-of-us-part-ii-e383c84880c0,The Last of Us Part II,
-game-ps4-the-last-of-us-remastered-c6133d9459de,The Last of Us Remastered,
-game-ps4-the-witcher-iii-bd68ed17693e,The Witcher III,
-game-ps4-the-yakuza-remastered-collection-ff86ebd2945a,The Yakuza Remastered Collection,
-game-ps4-tomb-raider-27fc6e725123,Tomb Raider,
-game-ps4-torment-tides-of-numenera-c82a1a12afa0,Torment: Tides of Numenera,
-game-ps4-tropico-5-f9156cad869c,Tropico 5,
-game-ps4-uncharted-4-el-desenlace-del-lad-9d4d78e4d1f9,Uncharted 4: El Desenlace del Ladrón,
-game-ps4-uncharted-el-legado-perdido-5ded9ce1d2d5,Uncharted: El Legado Perdido,
-game-ps4-uncharted-the-nathan-drake-colle-84bae1ed391c,Uncharted: The Nathan Drake Collection,
-game-ps4-watch-dogs-c14052818f38,Watch Dogs,
-game-ps4-wipeout-omega-collection-75a70165ec37,Wipeout: Omega Collection,
-game-ps4-yakuza-0-zero-8787b7ecb037,Yakuza 0 Zero,
-game-ps4-yakuza-6-the-song-of-life-c863feb77a24,Yakuza 6: The Song of Life,
-game-ps4-yakuza-kiwami-fcdde5d20974,Yakuza Kiwami,
-game-ps4-yakuza-kiwami-2-86f431cb67c5,Yakuza Kiwami 2,
-game-ps4-yakuza-like-a-dragon-b0f82a1cc910,Yakuza Like a Dragon,
-game-ps4-yooka-laylee-e7ea0927303f,Yooka-Laylee,
+game-ps4-11-11-memories-retold-6551ecc0ebab,11-11: Memories Retold,DigixArt; Aardman Animations
+game-ps4-13-sentinels-aegis-rim-d135fe648ae1,13 Sentinels: Aegis Rim,Vanillaware
+game-ps4-88-heroes-01c271ef7c2b,88 Heroes,Bitmap Bureau
+game-ps4-aer-memories-of-old-6e8076be9020,AER: Memories of Old,Forgotten Key
+game-ps4-alien-isolation-c354e44c69af,Alien: Isolation,Creative Assembly
+game-ps4-assassin-s-creed-iii-remastered-b3c834b130f6,Assassin's Creed III Remastered,Ubisoft Barcelona
+game-ps4-assassin-s-creed-iv-black-flag-6af5bead8fca,Assassin's Creed IV: Black Flag,Ubisoft Montreal
+game-ps4-assassin-s-creed-odyssey-03bec4ef309c,Assassin's Creed: Odyssey,Ubisoft Quebec
+game-ps4-assassin-s-creed-origins-ac3cb4f85ebe,Assassin's Creed: Origins,Ubisoft Montreal
+game-ps4-assassin-s-creed-rogue-remastere-e1a95cb8bf53,Assassin's Creed: Rogue Remastered,Ubisoft Sofia
+game-ps4-assassin-s-creed-syndicate-80721e0a3fd5,Assassin's Creed: Syndicate,Ubisoft Quebec
+game-ps4-assassin-s-creed-unity-fa95bf369322,Assassin's Creed: Unity,Ubisoft Montreal
+game-ps4-assassin-s-creed-valhalla-c9fe399ac14c,Assassin's Creed: Valhalla,Ubisoft Montreal
+game-ps4-assetto-corsa-02f5796b87bf,Assetto Corsa,Kunos Simulazioni
+game-ps4-aven-colony-11bc77407bd7,Aven Colony,Mothership Entertainment
+game-ps4-batman-arkham-knight-6a773bc1d0a8,Batman: Arkham Knight,Rocksteady Studios
+game-ps4-bloodborne-ad984faed983,Bloodborne,FromSoftware; Japan Studio
+game-ps4-conan-exiles-900b91775ce1,Conan Exiles,Funcom
+game-ps4-control-190531eb5487,Control,Remedy Entertainment
+game-ps4-dark-souls-ii-scholar-of-the-fir-3ca8ca188289,Dark Souls II: Scholar of the First Sin,FromSoftware
+game-ps4-dark-souls-iii-8aeacac8eac3,Dark Souls III,FromSoftware
+game-ps4-dark-souls-remastered-c6042a720e7a,Dark Souls Remastered,QLOC; FromSoftware
+game-ps4-destiny-la-coleccion-514f400744bd,Destiny: La colección,Bungie
+game-ps4-detroit-become-human-8304f07b6f3e,Detroit: Become Human,Quantic Dream
+game-ps4-deus-ex-mankind-divided-fb2f6263e99f,Deus Ex: Mankind Divided,Eidos-Montréal
+game-ps4-devil-may-cry-5-3aca77c07eab,Devil May Cry 5,Capcom
+game-ps4-diablo-iii-7ee43300886e,Diablo III,Blizzard Entertainment
+game-ps4-dragon-quest-xi-ecos-de-un-pasad-6431812ca477,Dragon Quest XI: Ecos de un Pasado Perdido,Square Enix; Orca
+game-ps4-dragon-s-crown-pro-afe7ec8b2007,Dragon's Crown Pro,Vanillaware
+game-ps4-dragon-s-dogma-dark-arisen-6d617edd7b5e,Dragon's Dogma: Dark Arisen,Capcom
+game-ps4-fahrenheit-4d012c2491ec,Fahrenheit,Quantic Dream; Aspyr
+game-ps4-fallout-4-8667c7c53a38,Fallout 4,Bethesda Game Studios
+game-ps4-fifa-18-8ec4e7d831a7,FIFA 18,EA Vancouver; EA Romania
+game-ps4-final-fantasy-vii-remake-7cf73a4a9b0b,Final Fantasy VII Remake,Square Enix
+game-ps4-final-fantasy-viii-remastered-8eda6f2abe9d,Final Fantasy VIII Remastered,Square Enix; Dotemu
+game-ps4-final-fantasy-xii-the-zodiac-age-adbb4601a94b,Final Fantasy XII: The Zodiac Age,Square Enix; Virtuos
+game-ps4-final-fantasy-xv-d1d57528821d,Final Fantasy XV,Square Enix
+game-ps4-fist-of-the-north-star-lost-para-69df216fca77,Fist of the North Star: Lost Paradise,Ryu Ga Gotoku Studio
+game-ps4-ghost-of-tsushima-d3704bf84100,Ghost of Tsushima,Sucker Punch Productions
+game-ps4-god-of-war-b305ddf075df,God of War,Santa Monica Studio
+game-ps4-god-of-war-iii-remastered-787127793a24,God of War III Remastered,Santa Monica Studio; Wholesale Algorithms
+game-ps4-gran-turismo-sport-e8fe9c708a0a,Gran Turismo Sport,Polyphony Digital
+game-ps4-gravity-rush-2-bb5619470edb,Gravity Rush 2,Japan Studio
+game-ps4-gravity-rush-remastered-b932a6d6b01c,Gravity Rush Remastered,Bluepoint Games; Japan Studio
+game-ps4-grid-legends-fd009e1e77be,GRID Legends,Codemasters
+game-ps4-guardians-of-the-galaxy-f1cfc6492fd2,Marvel's Guardians of the Galaxy,Eidos-Montréal
+game-ps4-hellblade-senua-s-sacrifice-671c4e2e1f90,Hellblade: Senua's Sacrifice,Ninja Theory
+game-ps4-helldivers-2e8efe4b5c6a,Helldivers,Arrowhead Game Studios
+game-ps4-hitman-definitive-edition-6c27556c9ba0,Hitman: Definitive Edition,IO Interactive
+game-ps4-horizon-forbidden-west-c93acc851c49,Horizon Forbidden West,Guerrilla Games
+game-ps4-horizon-zero-dawn-f28bf50d5bc7,Horizon Zero Dawn,Guerrilla Games
+game-ps4-injustice-2-bca46f489c6c,Injustice 2,NetherRealm Studios
+game-ps4-injustice-gods-among-us-0f99e452df4f,Injustice: Gods Among Us,NetherRealm Studios
+game-ps4-judgment-077e462ddd37,Judgment,Ryu Ga Gotoku Studio
+game-ps4-kena-bridge-of-spirits-8abde439cb9f,Kena: Bridge of Spirits,Ember Lab
+game-ps4-knack-ii-031007177e77,Knack II,Japan Studio
+game-ps4-l-a-noire-89aba1d14639,L.A. Noire,Team Bondi; Virtuos
+game-ps4-lara-croft-and-the-temple-of-osi-a60ad027bff4,Lara Croft and the Temple of Osiris,Crystal Dynamics
+game-ps4-lords-of-the-fallen-89608832db2c,Lords of the Fallen,Deck13 Interactive; CI Games
+game-ps4-lost-judgement-92ae49071bff,Lost Judgment,Ryu Ga Gotoku Studio
+game-ps4-marvel-avengers-1711c48b8d58,Marvel's Avengers,Crystal Dynamics
+game-ps4-marvel-vs-capcom-infinite-6a0a73e37e1c,Marvel vs. Capcom: Infinite,Capcom
+game-ps4-marvel-s-spider-man-43c6b8a4b47b,Marvel's Spider-Man,Insomniac Games
+game-ps4-marvel-s-spider-man-miles-morale-60697ac52248,Marvel's Spider-Man: Miles Morales,Insomniac Games
+game-ps4-mass-effect-4d0c16a7afa2,Mass Effect,BioWare
+game-ps4-mass-effect-andromeda-9afefa1f96fd,Mass Effect: Andromeda,BioWare
+game-ps4-nier-replicant-f74f1cce6749,NieR Replicant ver.1.22474487139,Toylogic
+game-ps4-nier-automata-442a7cfd2a0d,NieR: Automata,PlatinumGames
+game-ps4-nioh-c003055b0bd3,Nioh,Team Ninja
+game-ps4-nobunaga-s-ambition-sphere-of-in-42904d317efd,Nobunaga's Ambition: Sphere of Influence - Ascension,Koei Tecmo Games
+game-ps4-numantia-d0dc8cad4faf,Numantia,RecoTechnology
+game-ps4-overwatch-ed15f291e0c1,Overwatch,Blizzard Entertainment
+game-ps4-pes-2016-5ba27681298d,PES 2016,PES Productions
+game-ps4-prey-75d615bae632,Prey,Arkane Studios
+game-ps4-project-cars-8e2fbbca388b,Project CARS,Slightly Mad Studios
+game-ps4-pure-farming-2018-52a09c16ab2f,Pure Farming 2018,Ice Flames
+game-ps4-ratchet-clank-9fcde8a03b5d,Ratchet & Clank,Insomniac Games
+game-ps4-rayman-legends-8db3f91be481,Rayman Legends,Ubisoft Montpellier
+game-ps4-red-dead-redemption-61774a2bdc4a,Red Dead Redemption,Rockstar San Diego; Double Eleven
+game-ps4-red-dead-redemption-2-c0da12430277,Red Dead Redemption 2,Rockstar Studios
+game-ps4-rise-of-the-tomb-raider-f60a5059ca4e,Rise of the Tomb Raider,Crystal Dynamics
+game-ps4-rocket-league-c6213e45a6b0,Rocket League,Psyonix
+game-ps4-saint-seiya-soldiers-soul-80ef960c464b,Saint Seiya: Soldiers' Soul,Dimps
+game-ps4-secret-of-mana-c549ebb11124,Secret of Mana,Square Enix; QLOC
+game-ps4-sekiro-shadows-die-twice-39ea3a8a94c9,Sekiro: Shadows Die Twice,FromSoftware
+game-ps4-shadow-of-mordor-17d26c5be706,Middle-earth: Shadow of Mordor,Monolith Productions
+game-ps4-shadow-of-the-colossus-414463a42690,Shadow of the Colossus,Bluepoint Games; Japan Studio
+game-ps4-shadow-of-the-tomb-raider-476df8cc62d2,Shadow of the Tomb Raider,Eidos-Montréal
+game-ps4-shadow-tactics-blades-of-the-sho-17d82e8b878c,Shadow Tactics: Blades of the Shogun,Mimimi Games
+game-ps4-shenmue-iii-3c30d758ddb8,Shenmue III,Ys Net
+game-ps4-sifu-32d9c607d333,Sifu,Sloclap
+game-ps4-sine-mora-ex-45538911c495,Sine Mora EX,Digital Reality; Grasshopper Manufacture
+game-ps4-sleeping-dogs-f03121e0f56b,Sleeping Dogs,United Front Games
+game-ps4-sniper-elite-iii-5551c4689321,Sniper Elite 3,Rebellion Developments
+game-ps4-snk-40th-anniversary-collection-ecca7c1ac143,SNK 40th Anniversary Collection,Digital Eclipse
+game-ps4-sombras-de-guerra-7356381ccdf0,La Tierra Media: Sombras de Guerra,Monolith Productions
+game-ps4-star-wars-jedi-fallen-order-db03d914e2a3,Star Wars Jedi: Fallen Order,Respawn Entertainment
+game-ps4-star-wars-battlefront-385edc42165b,Star Wars: Battlefront,EA DICE
+game-ps4-star-wars-battlefront-ii-afafe9553b10,Star Wars: Battlefront II,EA DICE; Motive Studio; Criterion Games
+game-ps4-star-wars-squadrons-78760a5412a1,Star Wars: Squadrons,Motive Studio
+game-ps4-stardew-valley-153c13f2bb8e,Stardew Valley,ConcernedApe; Sickhead Games
+game-ps4-stellaris-052ed1723eb1,Stellaris,Paradox Development Studio; Tantalus Media
+game-ps4-the-last-guardian-74ddade3ae15,The Last Guardian,genDESIGN; Japan Studio
+game-ps4-the-last-of-us-part-ii-e383c84880c0,The Last of Us Part II,Naughty Dog
+game-ps4-the-last-of-us-remastered-c6133d9459de,The Last of Us Remastered,Naughty Dog
+game-ps4-the-witcher-iii-bd68ed17693e,The Witcher 3: Wild Hunt,CD Projekt Red
+game-ps4-tomb-raider-27fc6e725123,Tomb Raider,Crystal Dynamics; United Front Games
+game-ps4-torment-tides-of-numenera-c82a1a12afa0,Torment: Tides of Numenera,inXile Entertainment
+game-ps4-tropico-5-f9156cad869c,Tropico 5,Haemimont Games
+game-ps4-uncharted-4-el-desenlace-del-lad-9d4d78e4d1f9,Uncharted 4: El Desenlace del Ladrón,Naughty Dog
+game-ps4-uncharted-el-legado-perdido-5ded9ce1d2d5,Uncharted: El Legado Perdido,Naughty Dog
+game-ps4-watch-dogs-c14052818f38,Watch Dogs,Ubisoft Montreal
+game-ps4-yakuza-0-zero-8787b7ecb037,Yakuza 0,Ryu Ga Gotoku Studio
+game-ps4-yakuza-6-the-song-of-life-c863feb77a24,Yakuza 6: The Song of Life,Ryu Ga Gotoku Studio
+game-ps4-yakuza-kiwami-fcdde5d20974,Yakuza Kiwami,Ryu Ga Gotoku Studio
+game-ps4-yakuza-kiwami-2-86f431cb67c5,Yakuza Kiwami 2,Ryu Ga Gotoku Studio
+game-ps4-yakuza-like-a-dragon-b0f82a1cc910,Yakuza: Like a Dragon,Ryu Ga Gotoku Studio
+game-ps4-yooka-laylee-e7ea0927303f,Yooka-Laylee,Playtonic Games; Team17
 game-ps5-legacy-of-kain-defiance-remaster-613a5e5f302b,Legacy of Kain: Defiance Remastered,Crystal Dynamics; PlayEveryWare
 game-ps5-greedfall-the-dying-world-848513374b14,GreedFall: The Dying World,Spiders
 game-ps5-shadow-gambit-the-cursed-crew-3ddbf82a1834,Shadow Gambit: The Cursed Crew,Mimimi Games
@@ -234,7 +212,7 @@ game-ps5-marvel-midnight-suns-68fb9520d621,Marvel's Midnight Suns,Firaxis Games
 game-ps5-marvel-s-spiderman-2-e59db8b1b52a,Marvel's Spider-Man 2,Insomniac Games
 game-ps5-metal-gear-solid-snake-eater-5e433d396df1,Metal Gear Solid △ Snake Eater,Konami
 game-ps5-metaphor-refantazio-4e117772ccab,Metaphor: ReFantazio,Atlus
-game-ps5-mortal-kombat-1-5791c5435105,Mortal Kombat 1,NetherRealm Studio
+game-ps5-mortal-kombat-1-5791c5435105,Mortal Kombat 1,NetherRealm Studios
 game-ps5-ninja-gaiden-4-695639b347d6,Ninja Gaiden 4,Team Ninja; PlatinumGames
 game-ps5-nioh-remastered-complete-edition-cc01da5e4050,Nioh Remastered: Complete Edition,Kou Shibusawa; Team Ninja
 game-ps5-nioh-2-remastered-complete-editi-feef55732390,Nioh 2 Remastered: Complete Edition,Kou Shibusawa; Team Ninja
@@ -737,7 +715,7 @@ game-switch-sheepo-fb127da78022,Sheepo,Kyle Thompson
 game-switch-shing-7ffdff0703ff,Shing,
 game-switch-shinobi-art-of-vengeance-849fed123686,SHINOBI: Art of Vengeance,Lizardcube
 game-switch-shovel-knight-treasure-trove-9eebe46de885,Shovel Knight: Treasure Trove,Yacht Club Games
-game-switch-sid-meier-s-civilization-vi-5565c1a5821c,Sid Meier's Civilization VI,Firaxis Games; Aspyr Media
+game-switch-sid-meier-s-civilization-vi-5565c1a5821c,Sid Meier's Civilization VI,Firaxis Games; Aspyr
 game-switch-sifu-871f6d7639b9,Sifu,Sloclap
 game-switch-signalis-3f40d5b236f0,Signalis,rose-engine
 game-switch-silt-4a20b898e6bb,Silt,Spiral Circus Games
@@ -908,3 +886,60 @@ game-switch-efootball-kick-off-a526e2c78baa,eFootball Kick-Off!,
 game-switch-pac-man-99-58bfd8d867bd,Pac-Man 99,
 game-switch-airport-a2f3a7adb31e,Airport,
 game-switch2-mario-kart-world-644bc77870a9,Mario Kart World,
+game-ps4-air-conflicts-pacific-carriers-8d02367859c4,Air Conflicts: Pacific Carriers,Games Farm
+game-ps4-air-conflicts-vietnam-fc9ae9a5b6a6,Air Conflicts: Vietnam,Games Farm
+game-ps4-assassin-s-creed-chronicles-chin-649c45b68d69,Assassin's Creed Chronicles: China,Climax Studios
+game-ps4-assassin-s-creed-chronicles-indi-688dc7152206,Assassin's Creed Chronicles: India,Climax Studios
+game-ps4-assassin-s-creed-chronicles-russ-7a0f2c56d5e0,Assassin's Creed Chronicles: Russia,Climax Studios
+game-ps4-assassin-s-creed-ii-1be38b6f60d2,Assassin's Creed II,Virtuos; Ubisoft Montreal
+game-ps4-assassin-s-creed-brotherhood-304a07dac328,Assassin's Creed Brotherhood,Virtuos; Ubisoft Montreal
+game-ps4-assassin-s-creed-revelations-5d75d3abc6d4,Assassin's Creed Revelations,Virtuos; Ubisoft Montreal
+game-ps4-assassin-s-creed-liberation-rema-f2b6381243e6,Assassin's Creed Liberation Remastered,Ubisoft Sofia
+game-ps4-batman-arkham-asylum-6c0c14cd0b65,Batman: Arkham Asylum,Virtuos; Rocksteady Studios
+game-ps4-batman-arkham-city-e961f01661af,Batman: Arkham City,Virtuos; Rocksteady Studios
+game-ps4-bayonetta-151175b35022,Bayonetta,PlatinumGames
+game-ps4-vanquish-f1735920da14,Vanquish,PlatinumGames
+game-ps4-bioshock-03c563dd01e7,BioShock,Irrational Games; Blind Squirrel Games
+game-ps4-bioshock-2-b23cc0e0b1be,BioShock 2,2K Marin; Blind Squirrel Games
+game-ps4-bioshock-infinite-41ffbdb3c445,BioShock Infinite,Irrational Games
+game-ps4-crash-bandicoot-9c3477dfe1bb,Crash Bandicoot,Vicarious Visions
+game-ps4-crash-bandicoot-2-cortex-strikes-9df7f5a4c741,Crash Bandicoot 2: Cortex Strikes Back,Vicarious Visions
+game-ps4-crash-bandicoot-3-warped-8246e91a6611,Crash Bandicoot 3: Warped,Vicarious Visions
+game-ps4-devil-may-cry-2a2aff2b6fe9,Devil May Cry,Capcom; Pipeworks Studios
+game-ps4-devil-may-cry-2-23895047dfd3,Devil May Cry 2,Capcom; Pipeworks Studios
+game-ps4-devil-may-cry-3-dante-s-awakenin-122f1181cc57,Devil May Cry 3: Dante's Awakening,Capcom; Pipeworks Studios
+game-ps4-final-fantasy-x-hd-remaster-609d66ab8fbd,Final Fantasy X HD Remaster,Square Enix; Virtuos
+game-ps4-final-fantasy-x-2-hd-remaster-48e9efa47a9a,Final Fantasy X-2 HD Remaster,Square Enix; Virtuos
+game-ps4-heavy-rain-a9e35e512ee4,Heavy Rain,Quantic Dream
+game-ps4-beyond-two-souls-032ed1c2beb7,Beyond: Two Souls,Quantic Dream
+game-ps4-kingdom-hearts-final-mix-75153afb056e,Kingdom Hearts Final Mix,Square Enix
+game-ps4-kingdom-hearts-re-chain-of-memor-5676521e708f,Kingdom Hearts Re:Chain of Memories,Square Enix
+game-ps4-kingdom-hearts-ii-final-mix-986f3fc59b7e,Kingdom Hearts II Final Mix,Square Enix
+game-ps4-kingdom-hearts-birth-by-sleep-fi-182cf639b28d,Kingdom Hearts Birth by Sleep Final Mix,Square Enix
+game-ps4-kingdom-hearts-dream-drop-distan-047d0b7879e9,Kingdom Hearts Dream Drop Distance HD,Square Enix
+game-ps4-kingdom-hearts-0-2-birth-by-slee-f82ca0990282,Kingdom Hearts 0.2 Birth by Sleep – A Fragmentary Passage,Square Enix
+game-ps4-mass-effect-2-aed466b000d4,Mass Effect 2,BioWare
+game-ps4-mass-effect-3-1c20318f29e3,Mass Effect 3,BioWare
+game-ps4-metal-gear-solid-v-ground-zeroes-74a2def8fb9b,Metal Gear Solid V: Ground Zeroes,Kojima Productions
+game-ps4-metal-gear-solid-v-the-phantom-p-1a5aa44cb9f2,Metal Gear Solid V: The Phantom Pain,Kojima Productions
+game-ps4-ni-no-kuni-la-ira-de-la-bruja-bl-b3f39fafd664,Ni no Kuni: La ira de la Bruja Blanca,Level-5; QLOC
+game-ps4-ni-no-kuni-ii-revenant-kingdom-eefbd04d42e5,Ni no Kuni II: Revenant Kingdom,Level-5
+game-ps4-outlast-3a6f8fb0ad87,Outlast,Red Barrels
+game-ps4-outlast-2-e6390f3e1130,Outlast 2,Red Barrels
+game-ps4-shenmue-ba90342c71f2,Shenmue,Sega AM2; d3t
+game-ps4-shenmue-ii-e947e55eaee3,Shenmue II,Sega AM2; d3t
+game-ps4-the-banner-saga-628cfa197498,The Banner Saga,Stoic Studio
+game-ps4-the-banner-saga-2-c33769e572a3,The Banner Saga 2,Stoic Studio
+game-ps4-the-banner-saga-3-5d8d0da1b052,The Banner Saga 3,Stoic Studio
+game-ps4-yakuza-3-remastered-33a5cf084580,Yakuza 3 Remastered,Ryu Ga Gotoku Studio
+game-ps4-yakuza-4-remastered-6542df36a4d2,Yakuza 4 Remastered,Ryu Ga Gotoku Studio
+game-ps4-yakuza-5-remastered-9415f3093a25,Yakuza 5 Remastered,Ryu Ga Gotoku Studio
+game-ps4-uncharted-drake-s-fortune-33f29c559954,Uncharted: Drake's Fortune,Bluepoint Games; Naughty Dog
+game-ps4-uncharted-2-among-thieves-731645f9c122,Uncharted 2: Among Thieves,Bluepoint Games; Naughty Dog
+game-ps4-uncharted-3-drake-s-deception-7a63fc1ebc45,Uncharted 3: Drake's Deception,Bluepoint Games; Naughty Dog
+game-ps4-wipeout-hd-262aa60134c9,WipEout HD,Studio Liverpool; Clever Beans
+game-ps4-wipeout-hd-fury-53cd99039b20,WipEout HD Fury,Studio Liverpool; Clever Beans
+game-ps4-wipeout-2048-8971bc92455b,WipEout 2048,Studio Liverpool; EPOS Game Studios
+game-ps4-mafia-definitive-edition-af4518b42945,Mafia: Definitive Edition,Hangar 13
+game-ps4-mafia-ii-definitive-edition-437979907311,Mafia II: Definitive Edition,Hangar 13; d3t
+game-ps4-mafia-iii-definitive-edition-a1376a7eed71,Mafia III: Definitive Edition,Hangar 13

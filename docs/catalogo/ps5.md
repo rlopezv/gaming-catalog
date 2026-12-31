@@ -168,7 +168,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | ↳ Metal Gear Solid: Peace Walker |  |  |  | Konami Digital Entertainment |  |  |  | N/D |  |
 | Metal Gear Solid △ Snake Eater |  | EUR-ES | 2025-08-28 | Konami | Konami | PLAION [*] | 20 | 85 | 86 |
 | Metaphor: ReFantazio |  | EUR-ES | 2024-10-11 | Atlus | Sega | PLAION | 100 | 94 | 93 |
-| Mortal Kombat 1 |  | EUR-ES | 2023-09-19 | NetherRealm Studio | Warner Bros. Games | Warner Bros. Entertainment España [*] | 16 | 83 | 84 |
+| Mortal Kombat 1 |  | EUR-ES | 2023-09-19 | NetherRealm Studios | Warner Bros. Games | Warner Bros. Entertainment España [*] | 16 | 83 | 84 |
 
 ## N
 

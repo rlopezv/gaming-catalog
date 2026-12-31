@@ -169,7 +169,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Crisis Core: Final Fantasy VII – Reunion |  | EUR-ES | 2022-12-13 | Square Enix<br>TOSE | Square Enix | PLAION | 21 | 77 | 80 |
 | CrossCode |  | EUR | 2020-09-15 | Radical Fish Games | ININ Games | ININ Games | 55 | 82 | 84 |
 | Crown Trick | Special Edition | EUR-ES | 2021-12-10 | NEXT Studios | Team17<br>Selecta Play | Selecta Vision | 27 | 80 | 81 |
-| Cruis'n Blast |  | EUR-UK | 2021-09-14 | Raw Thrills | GameMill Entertainment<br>Maximum Games | N/D | 5 | 70 | 72 |
+| Cruis'n Blast |  | EUR | 2021-09-14 | Raw Thrills | GameMill Entertainment<br>Maximum Games | Maximum Games | 5 | 70 | 72 |
 | Crypt Custodian |  | EUR-ES | 2025-08-29 | Kyle Thompson | Curveball Games<br>Top Hat Studios | Meridiem Games | 12 | 83 | 83 |
 | Crypt of the NecroDancer |  | EUR | 2021-04-09 | Brace Yourself Games | Brace Yourself Games | N/D | 23 |  | 87 |
 | Cult of the Lamb |  | EUR-ES | 2023-04-14 | Massive Monster | Devolver Digital | Meridiem Games | 20 | 79 | 84 |
@@ -288,7 +288,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Hot Wheels Unleashed |  | EUR-ES | 2021-09-30 | Milestone | Milestone | Koch Media | 40 | 73 | 74 |
 | Hot Wheels Unleashed 2: Turbocharged |  | EUR-ES | 2023-10-19 | Milestone | Milestone | PLAION | 30 | 75 | 77 |
 | Hotline Miami Collection |  | EUR | 2021-07-16 | Dennaton Games | Devolver Digital | Just For Games | 15 | 82 | 84 |
-| Hotshot Racing |  | EUR-FR | 2021-03-26 | Lucky Mountain Games<br>Sumo Nottingham | Curve Digital<br>Merge Games | N/D | 25 | 74 | 75 |
+| Hotshot Racing |  | EUR | 2021-03-26 | Lucky Mountain Games<br>Sumo Nottingham | Curve Digital<br>Merge Games | Just For Games | 25 | 74 | 75 |
 | Hundred Days: Wine Making Simulator |  | EUR-ES | 2025-09-12 | Broken Arms Games | Broken Arms Games<br>Meridiem Games | Meridiem Games | 20 | 74 |  |
 | Huntdown |  | EUR | 2021-10-29 | Easy Trigger Games | Clear River Games<br>Coffee Stain Publishing | Game Outlet Europe | 25 | 86 | 85 |
 | Hyrule Warriors: Age of Calamity |  | EUR-ES | 2020-11-20 | Omega Force | Nintendo | Nintendo Ibérica | 80 | 78 | 79 |
@@ -559,7 +559,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Sheepo |  | RF | N/D | Kyle Thompson | Top Hat Studios<br>Limited Run Games | Limited Run Games | 5 | 70 |  |
 | SHINOBI: Art of Vengeance |  | JPN | 2025-08-29 | Lizardcube | Sega | Sega | 15 | 87 | 88 |
 | Shovel Knight: Treasure Trove |  | EUR-ES | 2019-12-10 | Yacht Club Games | Yacht Club Games | N/D | 15 | 91 | 89 |
-| Sid Meier's Civilization VI |  | EUR-ES | 2018-11-16 | Firaxis Games<br>Aspyr Media | 2K | Take-Two Interactive España | 100 | 86 | 88 |
+| Sid Meier's Civilization VI |  | EUR-ES | 2018-11-16 | Firaxis Games<br>Aspyr | 2K | Take-Two Interactive España | 100 | 86 | 88 |
 | Sifu | Vengeance Edition | EUR-ES | 2022-11-08 | Sloclap | Microids<br>Meridiem Games | Meridiem Games | 20 | 81 | 81 |
 | Signalis |  | EUR-ES | 2023-03-17 | rose-engine | Humble Games | Meridiem Games | 15 | 84 | 82 |
 | Silt |  | EUR-ES | 2025-02-28 | Spiral Circus Games | Fireshine Games<br>Pix'n Love Games | Tesura Games | 5 | 72 | 73 |
