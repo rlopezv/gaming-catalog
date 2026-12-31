@@ -1,10 +1,10 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
 # Lista de deseos
 
-128 juegos. Ordenados por fecha de salida; sin fecha, al final.
+127 juegos. Ordenados por fecha de salida; sin fecha, al final.
 Edición vacía = estándar. «Ya tienes» avisa si ya hay en la colección algo con ese nombre.
 
-[Pendientes de recibir](#pendientes-de-recibir-2) · [PlayStation 4](#playstation-4-5) · [PlayStation 5](#playstation-5-33) · [PlayStation Vita](#playstation-vita-15) · [Nintendo Switch](#nintendo-switch-63) · [Nintendo Switch 2](#nintendo-switch-2-10)
+[Pendientes de recibir](#pendientes-de-recibir-2) · [PlayStation 4](#playstation-4-5) · [PlayStation 5](#playstation-5-33) · [PlayStation Vita](#playstation-vita-15) · [Nintendo Switch](#nintendo-switch-64) · [Nintendo Switch 2](#nintendo-switch-2-8)
 
 ## Pendientes de recibir (2)
 
@@ -81,7 +81,7 @@ Edición vacía = estándar. «Ya tienes» avisa si ya hay en la colección algo
 | Thomas Was Alone |  |  |  |  |  |
 | WipEout 2048 |  |  |  |  |  |
 
-## Nintendo Switch (63)
+## Nintendo Switch (64)
 
 | Juego | Salida | Disponibilidad | Edición | Región | Ya tienes |
 |---|---|---|---|---|---|
@@ -128,6 +128,7 @@ Edición vacía = estándar. «Ya tienes» avisa si ya hay en la colección algo
 | The Eternal Life of Goldman | 2026-12-03 |  |  |  |  |
 | Paper Trail | 2026-12-09 |  |  | USA | Paper Trail (digital) |
 | Cotton Reboot! High Tension! | 2026-12-10 |  |  | EUR-ES |  |
+| El profesor Layton y el Nuevo Mundo a vapor | 2026-12-10 |  |  | JPN |  |
 | Arco | 2026-12-11 |  |  | USA |  |
 | Farlands | 2026-12-11 |  |  |  |  |
 | Until Then | 2026-12-11 |  |  | EUR-ES |  |
@@ -149,7 +150,7 @@ Edición vacía = estándar. «Ya tienes» avisa si ya hay en la colección algo
 | The Mummy Demastered | N/D | Descatalogado |  |  |  |
 | Timespinner | N/D | Descatalogado |  |  |  |
 
-## Nintendo Switch 2 (10)
+## Nintendo Switch 2 (8)
 
 | Juego | Salida | Disponibilidad | Edición | Región | Ya tienes |
 |---|---|---|---|---|---|
@@ -157,8 +158,6 @@ Edición vacía = estándar. «Ya tienes» avisa si ya hay en la colección algo
 | Indiana Jones y el Gran Círculo | 2026-05-12 |  |  |  |  |
 | Ratatan | 2026-10-15 |  |  |  |  |
 | Hollow Knight: Silksong | 2026-11-27 |  |  |  |  |
-| Cotton Reboot! | 2026-12-10 |  |  | EUR-ES |  |
-| El profesor Layton y el Nuevo Mundo a vapor | 2026-12-10 |  |  |  |  |
 | Dispatch | 2027-01-26 |  | Deluxe Edition | EUR-ES |  |
 | Metroid Ravenous | 2027-01-28 |  |  | EUR-ES |  |
 | Shin Chan: Me and the Professor on Summer Vacation & Shiro and the Coal Town Double Pack | 2027-03-04 |  |  | EUR-ES |  |

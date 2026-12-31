@@ -9,7 +9,7 @@
 | Nintendo Switch | [484](switch.md) | [43](switch-digital.md) | 607 |
 | Nintendo Switch 2 | [15](switch2.md) | [2](switch2-digital.md) | 18 |
 
-**[Lista de deseos](deseados.md)**: 128 juegos, 2 de ellos reservados o comprados pendientes de recibir.
+**[Lista de deseos](deseados.md)**: 127 juegos, 2 de ellos reservados o comprados pendientes de recibir.
 
 Las tablas se generan desde `data/` con cada push.
 
