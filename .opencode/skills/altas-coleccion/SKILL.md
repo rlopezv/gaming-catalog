@@ -30,7 +30,7 @@ se queda en la wishlist.
 
 ## Añadir un deseo, una reserva o una compra
 
-1. Necesitas nombre y plataforma (`PS4`, `PS5`, `SWITCH`, `SWITCH2`); si
+1. Necesitas nombre y plataforma (`PS4`, `PS5`, `PSVITA`, `SWITCH`, `SWITCH2`); si
    falta alguno, pregunta. Traduce a los dominios de `data/schema.json`
    («España» → `EUR-ES`).
    Si el usuario no da la fecha de lanzamiento, búscala (skill

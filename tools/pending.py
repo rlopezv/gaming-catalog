@@ -81,7 +81,7 @@ def describe(field_gaps):
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("platform", choices=["PS4", "PS5", "SWITCH", "SWITCH2"])
+    parser.add_argument("platform", choices=["PS4", "PS5", "PSVITA", "SWITCH", "SWITCH2"])
     parser.add_argument("--copy", action="store_true", help="incluir EAN, soporte e idioma de la caja")
     args = parser.parse_args(argv)
     result = collect(args.platform, copy=args.copy)

@@ -59,6 +59,7 @@ PLATFORMS = {
     "switch": "SWITCH", "swiitch": "SWITCH", "swich": "SWITCH",
     "switch2": "SWITCH2", "swittch2": "SWITCH2", "switch 2": "SWITCH2",
     "ps5": "PS5", "ps4": "PS4",
+    "psvita": "PSVITA", "ps vita": "PSVITA", "vita": "PSVITA",
 }
 FORMAT_LABELS = {"Physical": "física", "Digital": "digital"}
 AVAILABILITY = {"descatalogado": "OutOfPrint", "digital only": "DigitalOnly", "digitalonly": "DigitalOnly"}

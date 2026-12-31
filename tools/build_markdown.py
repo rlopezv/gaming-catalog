@@ -115,7 +115,8 @@ def build_data():
 
 
 HEADER = "<!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->"
-PLATFORM_NAMES = {"PS4": "PlayStation 4", "PS5": "PlayStation 5", "SWITCH": "Nintendo Switch",
+PLATFORM_NAMES = {"PS4": "PlayStation 4", "PS5": "PlayStation 5", "PSVITA": "PlayStation Vita",
+                  "SWITCH": "Nintendo Switch",
                   "SWITCH2": "Nintendo Switch 2"}
 AVAILABILITY = {"OutOfPrint": "Descatalogado", "DigitalOnly": "Solo digital"}
 STATUS = {"Reserved": "Reservado", "Purchased": "Comprado"}

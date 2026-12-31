@@ -1,10 +1,10 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
 # Lista de deseos
 
-113 juegos. Ordenados por fecha de salida; sin fecha, al final.
+128 juegos. Ordenados por fecha de salida; sin fecha, al final.
 Edición vacía = estándar. «Ya tienes» avisa si ya hay en la colección algo con ese nombre.
 
-[Pendientes de recibir](#pendientes-de-recibir-2) · [PlayStation 4](#playstation-4-5) · [PlayStation 5](#playstation-5-33) · [Nintendo Switch](#nintendo-switch-63) · [Nintendo Switch 2](#nintendo-switch-2-10)
+[Pendientes de recibir](#pendientes-de-recibir-2) · [PlayStation 4](#playstation-4-5) · [PlayStation 5](#playstation-5-33) · [PlayStation Vita](#playstation-vita-15) · [Nintendo Switch](#nintendo-switch-63) · [Nintendo Switch 2](#nintendo-switch-2-10)
 
 ## Pendientes de recibir (2)
 
@@ -60,6 +60,26 @@ Edición vacía = estándar. «Ya tienes» avisa si ya hay en la colección algo
 | Slitterhead |  | Solo digital |  |  |  |
 | Vampire Survivors |  | Solo digital |  |  |  |
 | Lumines Arise | N/D |  |  |  |  |
+
+## PlayStation Vita (15)
+
+| Juego | Salida | Disponibilidad | Edición | Región | Ya tienes |
+|---|---|---|---|---|---|
+| Assassin's Creed Chronicles |  |  |  |  |  |
+| Dragon's Crown |  |  |  |  |  |
+| Gravity Rush |  |  |  |  |  |
+| Injustice: Gods Among Us |  |  |  |  |  |
+| LittleBigPlanet |  |  |  |  |  |
+| Metal Gear Solid HD Collection |  |  |  |  |  |
+| Mortal Kombat |  |  |  |  |  |
+| Muramasa Rebirth |  |  |  |  |  |
+| Sly Cooper: Thieves in Time |  |  |  |  |  |
+| Soul Sacrifice |  |  |  |  |  |
+| Tearaway |  |  |  |  |  |
+| The Ratchet & Clank Trilogy |  |  |  |  |  |
+| The Sly Trilogy |  |  |  |  |  |
+| Thomas Was Alone |  |  |  |  |  |
+| WipEout 2048 |  |  |  |  |  |
 
 ## Nintendo Switch (63)
 
