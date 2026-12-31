@@ -5,7 +5,7 @@
 |---|--:|--:|--:|
 | PlayStation 4 | [142](ps4.md) | 0 | 140 |
 | PlayStation 5 | [132](ps5.md) | 0 | 149 |
-| Nintendo Switch | [484](switch.md) | [45](switch-digital.md) | 602 |
+| Nintendo Switch | [484](switch.md) | [45](switch-digital.md) | 603 |
 | Nintendo Switch 2 | [15](switch2.md) | [1](switch2-digital.md) | 17 |
 
 **[Lista de deseos](deseados.md)**: 113 juegos, 2 de ellos reservados o comprados pendientes de recibir.

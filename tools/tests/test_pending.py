@@ -29,11 +29,15 @@ class PendingTest(unittest.TestCase):
         self.add("products", product_id="p2", product_name="Stray", platform="PS5", format="Physical",
                  release_date="", publisher="Skybound Games", distributor="N/D")
         self.add("products", product_id="p3", product_name="No poseído", platform="PS5", format="Physical")
+        self.add("products", product_id="p4", product_name="Tekken 8", platform="PS5", format="Physical",
+                 release_date="2024-01-26", publisher="Bandai Namco Entertainment",
+                 distributor="Bandai Namco Entertainment Ibérica [*]")
         self.add("product_games", product_id="p1", game_id="g1")
         self.add("product_games", product_id="p2", game_id="g2")
         self.add("physical_products", product_id="p1", barcode="", carrier="Disco")
         self.add("owned", owned_id="o1", product_id="p1")
         self.add("owned", owned_id="o2", product_id="p2")
+        self.add("owned", owned_id="o4", product_id="p4")
         for name, columns in self.columns.items():
             with (self.data / f"{name}.csv").open("w", encoding="utf-8", newline="") as stream:
                 stream.write(",".join(columns) + "\n")
@@ -48,10 +52,15 @@ class PendingTest(unittest.TestCase):
 
     def test_lists_empty_and_nd_fields_of_owned_products(self):
         result = pending.collect("PS5", self.data)
-        self.assertEqual([p["product_id"] for p, _, _ in result], ["p2"])
+        self.assertEqual([p["product_id"] for p, _, _ in result], ["p2", "p4"])
         _, own, per_game = result[0]
         self.assertEqual(own, {"release_date": "vacío", "distributor": "N/D"})
         self.assertEqual(per_game, [("Stray", {"developer": "vacío", "main_story_hours": "vacío", "metacritic": "N/D"})])
+
+    def test_lists_fields_to_confirm(self):
+        result = pending.collect("PS5", self.data)
+        tekken = [own for p, own, _ in result if p["product_id"] == "p4"][0]
+        self.assertEqual(tekken, {"distributor": "[*]"})
 
     def test_copy_fields_only_with_flag(self):
         result = pending.collect("PS5", self.data, copy=True)

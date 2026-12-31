@@ -40,11 +40,14 @@ durante la curación normal.
   IDs del título visible.
 - Nunca infieras el formato por la región, el publisher o el aspecto de una
   edición.
-- Publisher y distribuidor son datos separados. La editora es la de la edición (la de la caja) y el distribuidor se escribe con el nombre de la matriz, solo si una fuente lo confirma: ver «Editora y distribuidor» en la skill `investigacion-juegos`.
+- Publisher y distribuidor son datos separados. La editora es la de la edición (la de la caja) y el distribuidor sale de las reglas de `distribuidores.csv` o, sin regla, solo de una fuente que lo confirme: ver «Editora y distribuidor» en la skill `investigacion-juegos`.
 - Si el usuario no indica edición, es la estándar: `edition` = `Standard`.
 - Vacío significa «aún sin investigar». Si se investigó y no se pudo averiguar
   (o las fuentes no se ponen de acuerdo), escribe `N/D`; así no se vuelve a
   buscar. `N/D` no se admite en IDs, referencias, `title`, `product_name`,
   `platform`, `release_type`, `role` ni `information_quality`.
+- Un dato probable pero sin confirmar (en `publisher`, `distributor` o
+  `developer`) se escribe con ` [*]` al final: ver «Datos por confirmar» en la
+  skill `investigacion-juegos`.
 - No escribas valores no confirmados. La calidad es `High`, `Medium` o
   `Low` y refleja la certeza de la entidad, no el número de campos llenos.

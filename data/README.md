@@ -48,6 +48,11 @@ de los dos se completa por inferencia. `N/D` se admite en cualquier campo salvo
 IDs, referencias, `title`, `product_name`, `platform`, `release_type`, `role` e
 `information_quality`.
 
+Un valor terminado en ` [*]` («PLAION [*]») es un dato probable pendiente de
+confirmar: por ejemplo, el distribuidor sacado de una regla aún sin verificar.
+Solo se admite en `publisher`, `distributor` y `developer`; se publica tal
+cual y `tools/pending.py` lo lista para confirmarlo.
+
 ### `games.csv` — identidad del juego
 
 | Campo | Significado |
@@ -86,7 +91,7 @@ a productos distintos.
 | `release_date` | Fecha de lanzamiento de este producto, en formato `YYYY-MM-DD`. |
 | `format` | `Physical` o `Digital`; vacío si no está confirmado. |
 | `publisher` | Editora de esta edición, la que figura en la caja de su región (puede no ser la del juego ni la de la versión digital). |
-| `distributor` | Distribuidor en la región del producto, con el nombre de la matriz; solo si una fuente lo confirma (nunca se deduce de la editora). |
+| `distributor` | Distribuidor en la región del producto, con el nombre de su entidad en esa región. Sale de las reglas por editora y fecha de `.opencode/skills/investigacion-juegos/distribuidores.csv`; sin regla, solo si una fuente lo confirma (nunca se deduce de la editora). |
 | `release_type` | `Single` para un juego o `Compilation` para un recopilatorio. |
 | `information_quality` | Confianza global: `High`, `Medium` o `Low`. |
 
@@ -96,7 +101,7 @@ a productos distintos.
 |---|---|
 | `product_id` | Producto al que pertenece la relación; referencia `products.product_id`. |
 | `game_id` | Juego incluido; referencia `games.game_id`. |
-| `role` | `standalone_game` para el juego individual o `included_game` para un juego incluido en un pack. |
+| `role` | `standalone_game` para el juego individual, `included_game` para un juego incluido en un pack y `download_game` para uno incluido que no está en el soporte y se descarga (Final Fantasy X-2 HD en el cartucho de Switch de X/X-2). Se publica con «(descarga)». |
 
 La pareja `product_id` + `game_id` es única.
 

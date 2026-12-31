@@ -90,16 +90,41 @@ personales.
   físico en Europa → `Pix'n Love Games` (el juego es de Don't Nod). En un
   producto digital, la editora de la tienda oficial. El estudio va en
   `games.developer`.
-- **Distribuidor (`distributor`):** la empresa que lo pone en las tiendas de
-  la región del producto, con el nombre de la matriz, no de la filial
-  («SONY INTERACTIVE ESPAÑA S.A.» → `Sony Interactive Entertainment`; «NACON
-  GAMING ESPAÑA, S.L.» → `Nacon`).
-- **Nunca deduzcas que el distribuidor es la editora.** A menudo no lo es (2K
-  o Atari usan a veces Meridiem en España, pero no siempre). Escríbelo solo si
-  lo confirma una fuente de la región: el «Proveedor» de la ficha de GAME.es,
-  el catálogo de un distribuidor (si el juego está en la web de Meridiem,
-  Tesura, Selecta o PLAION, lo distribuye ese) o una noticia del lanzamiento
-  físico en esa región. Si no, `N/D`.
+- **Distribuidor (`distributor`):** la empresa que pone la edición física en
+  las tiendas de la región del producto, con el nombre de la entidad de esa
+  región tal como figura en `distribuidores.csv` («Nintendo Ibérica»,
+  «Sony Interactive Entertainment España»…), sin «S.A.» ni «S.L.». Koch Media
+  pasó a llamarse PLAION en agosto de 2022: se escribe el nombre vigente en la
+  fecha de lanzamiento.
+- **Reglas de distribución (`distribuidores.csv`):** junto a esta skill, una
+  fila por ámbito (región), editora, plataforma (vacía = todas) y periodo
+  (`desde`/`hasta`, vacíos = sin límite, por `release_date`). Si un producto
+  físico de ese ámbito tiene esa editora (si hay varias, la primera con regla)
+  y su fecha cae en el periodo, su distribuidor es el de la fila, sin buscar
+  fuente. Si la regla depende de la fecha y el producto no la tiene (o es
+  incompleta, como `2025`, y cae a los dos lados de un cambio), busca antes la
+  fecha; si sigue sin saberse, `N/D`. Si una fuente de la región (la
+  caja del usuario, el «Proveedor» de GAME.es) contradice la regla, manda la
+  fuente: avisa al usuario y anota la excepción en `notes` del producto.
+  Las reglas sin verificar llevan `[*]` en el distribuidor, y el valor se
+  copia tal cual (con `[*]`) al producto. Antes de añadir una regla nueva,
+  verifícala con noticias o fuentes de la región y cítalas en `nota`; si no
+  se puede, añádela con `[*]`. Al verificarla, quita el `[*]` de la regla y
+  de los productos que la tengan.
+- **Sin regla, nunca deduzcas que el distribuidor es la editora.** A menudo no
+  lo es. Escríbelo solo si lo confirma una fuente de la región: el
+  «Proveedor» de la ficha de GAME.es, el catálogo de un distribuidor (si el
+  juego está en la web de Meridiem, Tesura, Selecta o PLAION, lo distribuye
+  ese) o una noticia del lanzamiento físico en esa región. Si no, `N/D`.
+
+## Datos por confirmar (`[*]`)
+
+Un valor seguido de ` [*]` (espacio y `[*]` al final) es un dato probable,
+deducido de una regla sin verificar o de una fuente poco fiable, que hay que
+confirmar. Solo se admite en `publisher`, `distributor` y `developer`.
+`tools/pending.py` lo lista junto a los vacíos y los `N/D`. Al confirmarlo,
+quita el `[*]`; si resulta falso, corrígelo o pon `N/D`. Un producto con algún
+`[*]` no puede tener `information_quality` `High`.
 
 ## Calidad de la información
 

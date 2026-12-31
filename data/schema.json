@@ -74,7 +74,7 @@
       "game_id": "games.game_id"
     },
     "enums": {
-      "role": ["standalone_game", "included_game"]
+      "role": ["standalone_game", "included_game", "download_game"]
     }
   },
   "physical_products": {

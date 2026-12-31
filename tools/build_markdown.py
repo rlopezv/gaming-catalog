@@ -82,8 +82,12 @@ def build_data():
 
     products = {row["product_id"]: row for row in read_table("products.csv")}
     product_games = defaultdict(list)
+    # Juegos incluidos que no están en el soporte y se descargan.
+    downloads = set()
     for row in read_table("product_games.csv"):
         product_games[row["product_id"]].append(row["game_id"])
+        if row.get("role") == "download_game":
+            downloads.add((row["product_id"], row["game_id"]))
 
     owned_counts = Counter(row["product_id"] for row in read_table("owned.csv"))
     physical = {row["product_id"]: row for row in read_table("physical_products.csv")}
@@ -101,6 +105,7 @@ def build_data():
         "metrics": metrics,
         "products": products,
         "product_games": product_games,
+        "downloads": downloads,
         "owned_counts": owned_counts,
         "physical": physical,
         "digital": digital,
@@ -263,6 +268,8 @@ def make_platform(platform, entries, data, digital):
             lines.append(row(f"**{name}**", *head, "", *tail, "", "", ""))
             for game_id in game_ids:
                 title_ = data["games"].get(game_id, {}).get("title", game_id)
+                if (product_id, game_id) in data["downloads"]:
+                    title_ += " (descarga)"
                 lines.append(row(f"↳ {title_}", *([""] * before_dev), developer(game_id),
                                  *([""] * after_dev), *game_metrics(game_id, platform, data["metrics"])))
         if use_letters:

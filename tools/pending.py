@@ -3,7 +3,8 @@
 
 Recorre los productos poseídos (``owned.csv``) de la plataforma y, para cada
 uno, los campos de producto, de sus juegos y de sus fichas de plataforma que
-están vacíos (sin investigar) o en ``N/D`` (investigado, no encontrado). Sirve
+están vacíos (sin investigar), en ``N/D`` (investigado, no encontrado) o
+marcados con ``[*]`` (dato probable pendiente de confirmar). Sirve
 de lista de trabajo para completarlos a mano, por ejemplo con la caja delante.
 
 Uso:
@@ -20,6 +21,7 @@ from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 ND = "N/D"
+TO_CONFIRM = "[*]"
 
 PRODUCT_FIELDS = ["release_date", "publisher", "distributor"]
 COPY_FIELDS = ["barcode", "carrier", "cover_language"]
@@ -33,7 +35,7 @@ def load(name, data_dir):
 
 
 def gaps(row, fields):
-    """{campo: 'vacío' | 'N/D'} de los campos sin dato."""
+    """{campo: 'vacío' | 'N/D' | '[*]'} de los campos sin dato o por confirmar."""
     out = {}
     for field in fields:
         value = (row.get(field) or "").strip()
@@ -41,6 +43,8 @@ def gaps(row, fields):
             out[field] = "vacío"
         elif value == ND:
             out[field] = ND
+        elif value.endswith(TO_CONFIRM):
+            out[field] = TO_CONFIRM
     return out
 
 

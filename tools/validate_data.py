@@ -14,6 +14,10 @@ SCHEMA = json.loads((DATA / "schema.json").read_text(encoding="utf-8"))
 # sin investigar. No se admite en claves, referencias ni en estos campos:
 UNKNOWN = "N/D"
 NO_UNKNOWN = {"title", "product_name", "platform", "release_type", "information_quality", "role"}
+# Sufijo para un dato probable pendiente de confirmar («PLAION [*]»). Solo en
+# los campos de texto libre de empresas:
+TO_CONFIRM = "[*]"
+CONFIRMABLE = {"publisher", "distributor", "developer"}
 errors = []
 warnings = []
 
@@ -66,6 +70,11 @@ def validate_rows(tables):
                     field in key_fields or field in spec.get("references", {}) or field in NO_UNKNOWN
                 ):
                     errors.append(f"{location}: {field} no admite {UNKNOWN}")
+                if TO_CONFIRM in text(value):
+                    if field not in CONFIRMABLE:
+                        errors.append(f"{location}: {field} no admite {TO_CONFIRM}")
+                    elif not text(value).endswith(" " + TO_CONFIRM) or text(value) == TO_CONFIRM or text(value).count(TO_CONFIRM) > 1:
+                        errors.append(f"{location}: {field}={value!r}: {TO_CONFIRM} va una vez, al final y tras un valor")
 
             for field, allowed in spec.get("enums", {}).items():
                 value = text(row.get(field))

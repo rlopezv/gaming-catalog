@@ -19,16 +19,16 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Adventure of Samsara |  | EUR-ES | 2025-12-18 | Ilex Games | Clear River Games | N/D | 7.5 | 82 | 68 |
 | Alan Wake 2 | Deluxe Edition | EUR-ES | 2024-10-22 | Remedy Entertainment | Epic Games | N/D | 19 | 89 | 89 |
 | Alone in the Dark |  | EUR-ES | 2024-03-20 | Pieces Interactive | THQ Nordic | THQ Nordic | 8 | 63 | 64 |
-| ANNO 117: Pax Romana |  | EUR-ES | 2025-11-13 | Ubisoft Mainz | Ubisoft | N/D | 13.5 | 83 | 83 |
-| Anno 1800 |  | EUR-ES | 2023-03-16 | Ubisoft Blue Byte | Ubisoft | N/D | 15.5 | 83 | 82 |
+| ANNO 117: Pax Romana |  | EUR-ES | 2025-11-13 | Ubisoft Mainz | Ubisoft | Ubisoft Spain | 13.5 | 83 | 83 |
+| Anno 1800 |  | EUR-ES | 2023-03-16 | Ubisoft Blue Byte | Ubisoft | Ubisoft Spain | 15.5 | 83 | 82 |
 | Antro |  | EUR-ES | 2025-06-27 | Gatera Studio | Selecta Play | Selecta Play | 2 | 60 |  |
 | Aphelion | Pioneer Edition | EUR-ES | 2026-07-16 | DONT NOD | Maximum Entertainment | Meridiem Games | 7.5 | 65 | 67 |
-| Armored Core Vi Fires Of Rubicon | Launch Edition | EUR-ES | 2023-08-25 | FromSoftware | Bandai Namco Entertainment Europe | Bandai Namco Entertainment | 29 | 86 | 85 |
-| Assassin's Creed Mirage |  | EUR-ES | 2023-10-05 | Ubisoft Bordeaux | Ubisoft | Ubisoft | 16 | 76 | 76 |
-| Assassin's Creed Shadows |  | EUR-ES | 2025-03-20 | Ubisoft Quebec | Ubisoft | Ubisoft | 36.5 | 81 | 81 |
-| Astro Bot |  | EUR-ES | 2024-09-06 | Team Asobi | Sony Interactive Entertainment | Sony Interactive Entertainment | 11 | 94 | 94 |
+| Armored Core Vi Fires Of Rubicon | Launch Edition | EUR-ES | 2023-08-25 | FromSoftware | Bandai Namco Entertainment | Bandai Namco Entertainment Ibérica | 29 | 86 | 85 |
+| Assassin's Creed Mirage |  | EUR-ES | 2023-10-05 | Ubisoft Bordeaux | Ubisoft | Ubisoft Spain | 16 | 76 | 76 |
+| Assassin's Creed Shadows |  | EUR-ES | 2025-03-20 | Ubisoft Quebec | Ubisoft | Ubisoft Spain | 36.5 | 81 | 81 |
+| Astro Bot |  | EUR-ES | 2024-09-06 | Team Asobi | Sony Interactive Entertainment | Sony Interactive Entertainment España | 11 | 94 | 94 |
 | Aureole - Wings of Hope | Celestial Edition | EUR-ES | N/D | Team Stargazers | Tesura Games | Tesura Games |  | N/D | 82 |
-| Avatar: Frontiers of Pandora |  | EUR-ES | 2023-12-07 | Massive Entertainment | Ubisoft | Ubisoft | 23.5 | 72 | 72 |
+| Avatar: Frontiers of Pandora |  | EUR-ES | 2023-12-07 | Massive Entertainment | Ubisoft | Ubisoft Spain | 23.5 | 72 | 72 |
 | Awaken - Astral Blade | Tania's Edition | EUR-ES | 2024-10-22 | Dark Pigeon Games | Meridiem Games | Meridiem Games | 10 | 64 | 58 |
 | Awesome Pea 3 |  | EUR-ES | 2025-08-22 | PigeonDev | Red Art Games | Meridiem Games | 1.5 | N/D |  |
 
@@ -46,22 +46,22 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
-| Civilization VII |  | EUR-ES | 2025-02-11 | Firaxis Games | 2K | N/D | 19 | 78 | 79 |
+| Civilization VII |  | EUR-ES | 2025-02-11 | Firaxis Games | 2K | Take-Two Interactive España | 19 | 78 | 79 |
 | Clair Obscur: Expedition 33 |  | EUR-ES | 2025-04-24 | Sandfall Interactive | Kepler Interactive | Kepler Interactive | 29.5 | 92 | 92 |
-| Cyberpunk 2077: Ultimate Edition | Ultimate Edition | EUR-ES | 2023-12-05 | CD Projekt Red | CD Projekt Red | N/D | 40.5 | 75 | 76 |
+| Cyberpunk 2077: Ultimate Edition | Ultimate Edition | EUR-ES | 2023-12-05 | CD Projekt Red | CD Projekt Red | Bandai Namco Entertainment Ibérica | 40.5 | 75 | 76 |
 | CYGNI: All Guns Blazing |  | EUR-ES | 2024-08-06 | KeelWorks | Konami | Flashpoint | 2.5 | 74 | 74 |
 
 ## D
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
-| Dead Space |  | EUR-ES | 2023-01-27 | Motive Studio | Electronic Arts | Electronic Arts | 12 | 89 | 89 |
-| Death Stranding 2: On the Beach |  | EUR-ES | 2025-06-26 | Kojima Productions | Sony Interactive Entertainment | Sony Interactive Entertainment | 36.2 | 90 | 90 |
-| Death Stranding: Director's Cut | Director's Cut | EUR-ES | 2021-09-24 | Kojima Productions | Sony Interactive Entertainment | Sony Interactive Entertainment | 38 | 85 | 86 |
+| Dead Space |  | EUR-ES | 2023-01-27 | Motive Studio | Electronic Arts | Electronic Arts España | 12 | 89 | 89 |
+| Death Stranding 2: On the Beach |  | EUR-ES | 2025-06-26 | Kojima Productions | Sony Interactive Entertainment | Sony Interactive Entertainment España | 36.2 | 90 | 90 |
+| Death Stranding: Director's Cut | Director's Cut | EUR-ES | 2021-09-24 | Kojima Productions | Sony Interactive Entertainment | Sony Interactive Entertainment España | 38 | 85 | 86 |
 | Deathloop | Steel Poster Edition | EUR-UK | 2021-09-14 | Arkane Lyon | Bethesda Softworks | Bethesda Softworks | 16.5 | 88 | 88 |
-| Deliver At All Costs |  | EUR-ES | N/D | Far Out Games | Konami | Flashpoint |  | 69 | 71 |
+| Deliver At All Costs |  | EUR-ES | 2025-05-22 | Far Out Games | Konami | Flashpoint |  | 69 | 71 |
 | Deliver Us The Moon |  | EUR-ES | 2022-06-23 | KeokeN Interactive | Wired Productions | Wired Productions | 5 | 71 | 73 |
-| Demon's Souls |  | EUR-ES | 2020-11-19 | Bluepoint Games | Sony Interactive Entertainment | Sony Interactive Entertainment | 24 | 92 | 92 |
+| Demon's Souls |  | EUR-ES | 2020-11-19 | Bluepoint Games | Sony Interactive Entertainment | Sony Interactive Entertainment España | 24 | 92 | 92 |
 | Diablo IV |  | EUR-ES | 2023-06-06 | Blizzard Entertainment | Blizzard Entertainment | Activision Blizzard | 26 | 86 | 88 |
 | Dragon Age: The Veilguard |  | EUR-UK | 2024-10-31 | BioWare | Electronic Arts | Electronic Arts | 28.5 | 82 | 80 |
 | Dragon's Dogma 2 |  | EUR | 2024-03-22 | Capcom | Capcom | PLAION | 32 | 86 | 87 |
@@ -70,14 +70,14 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
-| Elden Ring |  | EUR-ES | 2022-02-25 | FromSoftware | Bandai Namco Entertainment | Bandai Namco Entertainment | 60 | 96 | 95 |
+| Elden Ring |  | EUR-ES | 2022-02-25 | FromSoftware | Bandai Namco Entertainment | Bandai Namco Entertainment Ibérica | 60 | 96 | 95 |
 
 ## F
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
 | Final Fantasy VII Rebirth |  | EUR-ES | 2024-02-29 | Square Enix | Square Enix | PLAION | 48.5 | 92 | 91 |
-| Final Fantasy VII Remake Intergrade |  | EUR-ES | 2021-06-10 | Square Enix | Square Enix | PLAION | 32 | 89 | 87 |
+| Final Fantasy VII Remake Intergrade |  | EUR-ES | 2021-06-10 | Square Enix | Square Enix | Koch Media | 32 | 89 | 87 |
 | Final Fantasy XVI |  | EUR-ES | 2023-06-22 | Square Enix | Square Enix | PLAION | 38.5 | 87 | 87 |
 | Forspoken |  | EUR-ES | 2023-01-24 | Luminous Productions | Square Enix | PLAION | 14.5 | 64 | 66 |
 
@@ -86,12 +86,12 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
 | Gears of War: Reloaded |  | EUR-ES | 2025-08-26 | The Coalition | Xbox Game Studios | PLAION | 7 | 79 | 81 |
-| Ghost of Yotei |  | EUR-ES | 2025-10-02 | Sucker Punch Productions | Sony Interactive Entertainment | N/D | 30 | 86 | 87 |
+| Ghost of Yotei |  | EUR-ES | 2025-10-02 | Sucker Punch Productions | Sony Interactive Entertainment | Sony Interactive Entertainment España | 30 | 86 | 87 |
 | Ghostwire: Tokyo | Metal Poster | EUR-UK | 2022-03-25 | Tango Gameworks | Bethesda Softworks | N/D | 11 | 77 | 77 |
-| God of War Ragnarok |  | EUR-ES | 2022-11-09 | Santa Monica Studio | Sony Interactive Entertainment | N/D | 26.5 | 94 | 92 |
-| Gotham Knights |  | EUR-ES | 2022-10-20 | WB Games Montréal | Warner Bros. Games | Warner Bros. Games | 17.5 | 67 | 68 |
-| Gran Turismo 7 |  | EUR-ES | 2022-03-04 | Polyphony Digital | Sony Interactive Entertainment | N/D | 25.5 | 87 | 87 |
-| Grand Theft Auto V |  | EUR-ES | 2022-04-12 | Rockstar North | Rockstar Games | N/D | 32 | 81 | 92 |
+| God of War Ragnarok |  | EUR-ES | 2022-11-09 | Santa Monica Studio | Sony Interactive Entertainment | Sony Interactive Entertainment España | 26.5 | 94 | 92 |
+| Gotham Knights |  | EUR-ES | 2022-10-20 | WB Games Montréal | Warner Bros. Games | Warner Bros. Entertainment España [*] | 17.5 | 67 | 68 |
+| Gran Turismo 7 |  | EUR-ES | 2022-03-04 | Polyphony Digital | Sony Interactive Entertainment | Sony Interactive Entertainment España | 25.5 | 87 | 87 |
+| Grand Theft Auto V |  | EUR-ES | 2022-04-12 | Rockstar North | Rockstar Games | Take-Two Interactive España | 32 | 81 | 92 |
 | Greedfall | Gold Edition | EUR-UK | 2021-06-30 | Spiders | Focus Home Interactive | N/D | 23.5 | 73 | 74 |
 | GreedFall: The Dying World | Retail | EUR-ES | 2026-03-12 | Spiders | Nacon | Nacon |  | 65 | 66 |
 
@@ -105,9 +105,9 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | ↳ HITMAN™ |  |  |  | IO Interactive |  |  |  | N/D |  |
 | ↳ HITMAN™ 2 |  |  |  | IO Interactive |  |  |  | N/D |  |
 | ↳ HITMAN™ III |  |  |  | IO Interactive |  |  |  | 84 |  |
-| Hogwarts Legacy |  | EUR-ES | 2023-02-10 | Avalanche Software | Warner Bros Games | N/D | 45 | 82 | 84 |
-| Horizon Forbidden West | Complete Edition | EUR-ES | 2024-04-21 | Guerrilla Games<br>Nixxes Software | Sony Interactive Entertainment | N/D | 63 | 88 | 89 |
-| Horizon Zero Dawn Remastered |  | EUR-ES | 2024-10-31 | Guerrilla Games<br>Nixxes Software | Sony Interactive Entertainment | N/D | 60 | 85 | 84 |
+| Hogwarts Legacy |  | EUR-ES | 2023-02-10 | Avalanche Software | Warner Bros. Games | Warner Bros. Entertainment España [*] | 45 | 82 | 84 |
+| Horizon Forbidden West | Complete Edition | EUR-ES | 2024-04-21 | Guerrilla Games<br>Nixxes Software | Sony Interactive Entertainment | Sony Interactive Entertainment España | 63 | 88 | 89 |
+| Horizon Zero Dawn Remastered |  | EUR-ES | 2024-10-31 | Guerrilla Games<br>Nixxes Software | Sony Interactive Entertainment | Sony Interactive Entertainment España | 60 | 85 | 84 |
 | Humanity |  | JPN | N/D | Enhance Games | Super Deluxe Games | N/D | 16 | 86 | 86 |
 | Humankind | Heritage Deluxe Edition | EUR-UK | N/D | Amplitude Studios | Sega | N/D | 46 | 77 | 79 |
 
@@ -116,7 +116,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
 | Immortals Fenyx Rising |  | EUR-UK | 2020-12-03 | Ubisoft Quebec | Ubisoft | N/D | 26 | 78 | 79 |
-| Indiana Jones y el Gran Círculo |  | EUR-ES | 2025-04-17 | MachineGames | Bethesta | N/D | 26 | 88 | 87 |
+| Indiana Jones y el Gran Círculo |  | EUR-ES | 2025-04-17 | MachineGames | Bethesda Softworks | Microsoft Ibérica [*] | 26 | 88 | 87 |
 
 ## J
 
@@ -137,45 +137,45 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Legacy of Kain: Defiance Remastered | Regular | EUR-ES | 2026-11-13 | Crystal Dynamics<br>PlayEveryWare | Crystal Dynamics | PLAION | 10 | 70 | 67 |
 | Legacy of Kain: Soul Reaver 1 & 2 Remastered |  | EUR-ES | 2025-06-13 | Aspyr | Aspyr | N/D | 22 | 65 | 75 |
 | Lies of P |  | EUR-ES | N/D | Round8 Studio | Fireshine Games | N/D | 36 | 80 | 82 |
-| **Life is Strange Collection** |  | EUR-ES | 2025-10-02 |  | Square Enix | N/D |  |  |  |
+| **Life is Strange Collection** |  | EUR-ES | 2025-10-02 |  | Square Enix | Bandai Namco Entertainment Ibérica |  |  |  |
 | ↳ Life is Strange 2 |  |  |  | DONTNOD Entertainment |  |  |  | N/D |  |
 | ↳ Life is Strange: Before the Storm Remastered |  |  |  | DONTNOD Entertainment |  |  |  | N/D |  |
 | ↳ Life is Strange: Double Exposure |  |  |  | DONTNOD Entertainment |  |  |  | 73 |  |
 | ↳ Life is Strange Remastered |  |  |  | DONTNOD Entertainment |  |  |  | N/D |  |
 | ↳ Life is Strange: True Colors |  |  |  | DONTNOD Entertainment |  |  |  | 81 |  |
 | Like a Dragon Gaiden: The Man Who Erased His Name |  | ASIA | 2023-11-09 | Ryu Ga Gotoku Studio | Sega | N/D | 22 | 78 | 79 |
-| Like a Dragon Infinite Wealth |  | EUR-ES | N/D | Ryu Ga Gotoku Studio | Sega | N/D | 84 | 89 | 90 |
-| Like a Dragon ISHIN | Launch Edition | EUR-ES | 2023-02-21 | Ryu Ga Gotoku Studio | Sega | N/D | 45 | 81 | 81 |
-| Like a Dragon: Pirate Yakuza in Hawaii |  | EUR-ES | 2025-02-21 | Ryu Ga Gotoku Studio | Sega | N/D | 40 | 79 | 81 |
+| Like a Dragon Infinite Wealth |  | EUR-ES | 2024-01-26 | Ryu Ga Gotoku Studio | Sega | PLAION | 84 | 89 | 90 |
+| Like a Dragon ISHIN | Launch Edition | EUR-ES | 2023-02-21 | Ryu Ga Gotoku Studio | Sega | PLAION | 45 | 81 | 81 |
+| Like a Dragon: Pirate Yakuza in Hawaii |  | EUR-ES | 2025-02-21 | Ryu Ga Gotoku Studio | Sega | PLAION | 40 | 79 | 81 |
 | Lords Of The Fallen |  | EUR-ES | 2023-10-13 | Hexworks | CI Games | N/D | 45 | 70 | 73 |
-| Lost Soul Aside |  | EUR-ES | 2025-08-29 | Ultizero Games | Sony Interactive Entertainment | Sony Interactive Entertainment | 18.5 | 62 | 63 |
+| Lost Soul Aside |  | EUR-ES | 2025-08-29 | Ultizero Games | Sony Interactive Entertainment | Sony Interactive Entertainment España | 18.5 | 62 | 63 |
 
 ## M
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
-| Mafia The Old Country |  | EUR-ES | 2025-08-08 | Hangar 13 | 2K Games | N/D | 25 | 73 | 73 |
-| Marvel Midnight Suns | Enhanced Edition | EUR-ES | N/D | Firaxis Games | 2K Games | N/D | 66 | 81 | 82 |
-| Marvel's Spiderman 2 |  | EUR-ES | N/D | Insomniac Games | Sony Interactive Entertainment | N/D | 25 | 90 | 88 |
-| Marvel's Wolverine | Regular | EUR-ES | 2026-09-15 | Insomniac Games | Sony Interactive Entertainment | Sony Interactive Entertainment |  | 77 | 78 |
-| **Metal Gear Solid: Master Collection Vol. 1** | Día Uno | EUR-ES | 2023-10-24 |  | Konami | Konami |  |  |  |
+| Mafia The Old Country |  | EUR-ES | 2025-08-08 | Hangar 13 | 2K | Take-Two Interactive España | 25 | 73 | 73 |
+| Marvel Midnight Suns | Enhanced Edition | EUR-ES | N/D | Firaxis Games | 2K | Take-Two Interactive España | 66 | 81 | 82 |
+| Marvel's Spiderman 2 |  | EUR-ES | N/D | Insomniac Games | Sony Interactive Entertainment | Sony Interactive Entertainment España | 25 | 90 | 88 |
+| Marvel's Wolverine | Regular | EUR-ES | 2026-09-15 | Insomniac Games | Sony Interactive Entertainment | Sony Interactive Entertainment España |  | 77 | 78 |
+| **Metal Gear Solid: Master Collection Vol. 1** | Día Uno | EUR-ES | 2023-10-24 |  | Konami | PLAION [*] |  |  |  |
 | ↳ Metal Gear Solid |  |  |  | Konami<br>Konami Digital Entertainment |  |  |  | N/D |  |
 | ↳ Metal Gear Solid 2: Sons of Liberty |  |  |  | Konami<br>Konami Digital Entertainment |  |  |  | N/D |  |
 | ↳ Metal Gear Solid 3: Snake Eater |  |  |  | Konami<br>Konami Digital Entertainment |  |  |  | N/D |  |
-| **Metal Gear Solid: Master Collection Vol. 2** |  | EUR-ES | 2026-08-27 |  | Konami | Konami |  |  |  |
+| **Metal Gear Solid: Master Collection Vol. 2** |  | EUR-ES | 2026-08-27 |  | Konami | PLAION [*] |  |  |  |
 | ↳ Metal Gear: Ghost Babel |  |  |  | Konami Digital Entertainment |  |  |  | N/D |  |
 | ↳ Metal Gear Solid 4: Guns of the Patriots |  |  |  | Konami Digital Entertainment |  |  |  | N/D |  |
 | ↳ Metal Gear Solid: Peace Walker |  |  |  | Konami Digital Entertainment |  |  |  | N/D |  |
-| Metal Gear Solid △ Snake Eater |  | EUR-ES | 2025-08-28 | Konami | Konami | N/D | 20 | 85 | 86 |
-| Metaphor: ReFantazio |  | EUR-ES | 2024-10-11 | Atlus | Sega | N/D | 100 | 94 | 93 |
-| Mortal Kombat 1 |  | EUR-ES | 2023-09-19 | NetherRealm Studio | Warner Bros Games | N/D | 16 | 83 | 84 |
+| Metal Gear Solid △ Snake Eater |  | EUR-ES | 2025-08-28 | Konami | Konami | PLAION [*] | 20 | 85 | 86 |
+| Metaphor: ReFantazio |  | EUR-ES | 2024-10-11 | Atlus | Sega | PLAION | 100 | 94 | 93 |
+| Mortal Kombat 1 |  | EUR-ES | 2023-09-19 | NetherRealm Studio | Warner Bros. Games | Warner Bros. Entertainment España [*] | 16 | 83 | 84 |
 
 ## N
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
-| Ninja Gaiden 4 |  | EUR-ES | 2025-10-21 | Team Ninja<br>PlatinumGames | Xbox Game Studios | N/D | 30 | 80 | 82 |
-| **Nioh Collection** |  | EUR-ES | 2021-02-05 |  | Sony Interactive Entertainment<br>Koei Tecmo | N/D |  |  |  |
+| Ninja Gaiden 4 |  | EUR-ES | 2025-10-21 | Team Ninja<br>PlatinumGames | Xbox Game Studios | Microsoft Ibérica [*] | 30 | 80 | 82 |
+| **Nioh Collection** |  | EUR-ES | 2021-02-05 |  | Sony Interactive Entertainment<br>Koei Tecmo | Sony Interactive Entertainment España |  |  |  |
 | ↳ Nioh 2 Remastered: Complete Edition |  |  |  | Kou Shibusawa<br>Team Ninja |  |  |  |  |  |
 | ↳ Nioh Remastered: Complete Edition |  |  |  | Kou Shibusawa<br>Team Ninja |  |  |  |  |  |
 
@@ -184,19 +184,19 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
 | Planet of Lana II: Children of the Leaf | Kindred Spirits Edition | EUR-ES | 2026-10-29 | Wishfully | Thunderful Publishing | Microids | 6.5 | 83 | 82 |
-| Power Wash |  | EUR-ES | N/D | FuturLab | Square Enix | N/D | 50 | 84 | 77 |
-| Pragmata |  | EUR-ES | 2026-04-17 | Capcom | Capcom | N/D | 20 | 85 | 86 |
-| Prince of Persia: The Lost Crown |  | EUR-ES | 2024-01-18 | Ubisoft Montpellier | Ubisoft | N/D | 25 | 86 | 87 |
+| PowerWash Simulator |  | EUR-ES | 2023-06-13 | FuturLab | Square Enix | PLAION | 50 | 84 | 77 |
+| Pragmata |  | EUR-ES | 2026-04-17 | Capcom | Capcom | PLAION | 20 | 85 | 86 |
+| Prince of Persia: The Lost Crown |  | EUR-ES | 2024-01-18 | Ubisoft Montpellier | Ubisoft | Ubisoft Spain | 25 | 86 | 87 |
 
 ## R
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
-| Ratchet & Clank: Una Dimensión Aparte |  | EUR-ES | N/D | Insomniac Games | Sony Interactive Entertainment | Sony Interactive Entertainment | 15 | 88 | 88 |
+| Ratchet & Clank: Una Dimensión Aparte |  | EUR-ES | N/D | Insomniac Games | Sony Interactive Entertainment | Sony Interactive Entertainment España | 15 | 88 | 88 |
 | Recompile | Limited Edition | EUR-ES | N/D | Phigames | Mindscape | N/D | 7 | 56 | 54 |
 | Resonance: A Plague Tale Legacy | Regular | EUR-ES | 2026-08-27 | Asobo Studio | Focus Entertainment | Focus Entertainment | 11.5 | 80 | 81 |
-| Returnal |  | EUR-ES | N/D | Housemarque | Sony Interactive Entertainment | N/D | 31 | 86 | 86 |
-| Rise of the Ronin |  | EUR-ES | 2024-03-22 | Team Ninja | Sony Interactive Entertainment | Sony Interactive Entertainment | 53 | 76 | 77 |
+| Returnal |  | EUR-ES | N/D | Housemarque | Sony Interactive Entertainment | Sony Interactive Entertainment España | 31 | 86 | 86 |
+| Rise of the Ronin |  | EUR-ES | 2024-03-22 | Team Ninja | Sony Interactive Entertainment | Sony Interactive Entertainment España | 53 | 76 | 77 |
 | Robocop |  | EUR-FR | N/D | Teyon | Nacon | N/D | 16 | 72 | 73 |
 | RoboCop: Rogue City - Unfinished Business |  | EUR-ES | 2025-05-17 | Teyon | Nacon | N/D | 35 | 74 | 76 |
 
@@ -204,36 +204,36 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
-| Sackboy: Una Aventura a lo Grande |  | EUR-ES | N/D | Sumo Digital | Sony Interactive Entertainment | N/D | 17 | 79 | 80 |
-| Sand Land |  | EUR-ES | 2024-04-26 | ILCA | Bandai Namco Entertainment | N/D | 40 | 71 | 74 |
+| Sackboy: Una Aventura a lo Grande |  | EUR-ES | N/D | Sumo Digital | Sony Interactive Entertainment | Sony Interactive Entertainment España | 17 | 79 | 80 |
+| Sand Land |  | EUR-ES | 2024-04-26 | ILCA | Bandai Namco Entertainment | Bandai Namco Entertainment Ibérica | 40 | 71 | 74 |
 | Scarlet Nexus |  | EUR-UK | 2021-06-25 | Bandai Namco<br>Tose | Bandai Namco Entertainment | N/D | 36 | 80 | 79 |
 | Shadow Gambit: The Cursed Crew | Complete Edition | EUR-ES | 2026-06-24 | Mimimi Games | Strictly Limited Games | Strictly Limited Games | 26.2 | 85 | 85 |
-| Skull & Bones | Limited Edition | EUR-ES | N/D | Ubisoft Singapore | Ubisoft | N/D | 38 | 59 | 60 |
+| Skull & Bones | Limited Edition | EUR-ES | N/D | Ubisoft Singapore | Ubisoft | Ubisoft Spain | 38 | 59 | 60 |
 | Slave Zero X |  | EUR-ES | N/D | Poppy Works | Ziggurat Interactive | N/D | 11 | 69 | 69 |
-| Star Wars Jedi: Survivor |  | EUR-ES | N/D | Respawn Entertainment | Electronic Arts | N/D | 34 | 85 | 84 |
-| Star Wars Outlaws |  | EUR-ES | N/D | Massive Entertainment | Ubisoft | N/D | 35 | 75 | 75 |
-| Starfield |  | EUR-ES | 2026-04-07 | Bethesda | Bethesda | N/D | 80 | 80 | 85 |
+| Star Wars Jedi: Survivor |  | EUR-ES | N/D | Respawn Entertainment | Electronic Arts | Electronic Arts España | 34 | 85 | 84 |
+| Star Wars Outlaws |  | EUR-ES | N/D | Massive Entertainment | Ubisoft | Ubisoft Spain | 35 | 75 | 75 |
+| Starfield |  | EUR-ES | 2026-04-07 | Bethesda | Bethesda Softworks | Microsoft Ibérica [*] | 80 | 80 | 85 |
 | Steelrising |  | EUR-ES | 2022-09-08 | Spiders | Nacon | Nacon | 22 | 72 | 71 |
-| Stellar Blade |  | EUR-ES | 2024-04-26 | Shift Up | Sony Interactive Entertainment | N/D | 38 | 81 | 81 |
-| Stray |  | EUR-ES |  | BlueTwelve Studio | Anapurna Interactive |  | 7 | 80 | 84 |
-| Street Fighter 6 | Lenticular | EUR-ES | 2023-06-02 | Capcom | Capcom | N/D | 33 | 87 | 91 |
+| Stellar Blade |  | EUR-ES | 2024-04-26 | Shift Up | Sony Interactive Entertainment | Sony Interactive Entertainment España | 38 | 81 | 81 |
+| Stray |  | EUR-ES |  | BlueTwelve Studio | Annapurna Interactive |  | 7 | 80 | 84 |
+| Street Fighter 6 | Lenticular | EUR-ES | 2023-06-02 | Capcom | Capcom | PLAION | 33 | 87 | 91 |
 
 ## T
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
-| Tekken 8 |  | EUR-ES | 2024-01-26 | Bandai Namco | Bandai Namco Entertainment | N/D | 11 | 90 | 90 |
-| The Adventures of Elliot: The Millennium Tales |  | EUR-ES | 2026-06-18 | Claytechworks<br>Square Enix | Square Enix | Square Enix | 18.2 | 78 | 80 |
+| Tekken 8 |  | EUR-ES | 2024-01-26 | Bandai Namco | Bandai Namco Entertainment | Bandai Namco Entertainment Ibérica | 11 | 90 | 90 |
+| The Adventures of Elliot: The Millennium Tales |  | EUR-ES | 2026-06-18 | Claytechworks<br>Square Enix | Square Enix | Bandai Namco Entertainment Ibérica | 18.2 | 78 | 80 |
 | The Alters |  | EUR-ES | 2025-07-18 | 11 bit studios | 11 bit studios | N/D | 25 | 83 | 86 |
 | The Callisto Protocol |  | EUR-UK | N/D | Striking Distance Studios | Krafton | N/D | 12 | 69 | 67 |
 | The Devil Within Satgat |  | EUR-ES | 2025-07-02 | Newcore Games | Selecta Play | N/D | 15 | N/D |  |
-| The Elder Scrolls IV: Oblivion Remastered |  | EUR-ES | 2025-10-13 | Bethesda | Bethesda | N/D | 80 | 82 | 82 |
+| The Elder Scrolls IV: Oblivion Remastered |  | EUR-ES | 2025-10-13 | Bethesda | Bethesda Softworks | Microsoft Ibérica [*] | 80 | 82 | 82 |
 | The Invincible |  | EUR-ES | 2023-11-07 | Starward Industries | Merge Games | N/D | 8 | 71 | 73 |
-| The Last Of Us Parte I |  | EUR-ES | 2022-09-02 | Naughty Dog | Sony Interactive Entertainment | N/D | 15 | 89 | 89 |
-| The Last of Us: Parte II Remastered |  | EUR-ES | 2024-01-19 | Naughty Dog | Sony Interactive Entertainment | Sony Interactive Entertainment | 24 | 90 | 90 |
+| The Last Of Us Parte I |  | EUR-ES | 2022-09-02 | Naughty Dog | Sony Interactive Entertainment | Sony Interactive Entertainment España | 15 | 89 | 89 |
+| The Last of Us: Parte II Remastered |  | EUR-ES | 2024-01-19 | Naughty Dog | Sony Interactive Entertainment | Sony Interactive Entertainment España | 24 | 90 | 90 |
 | The Precinct |  | EUR-ES | 2025-05-13 | Fallen Tree Games | Kwalee<br>Microids |  | 13 | 66 | 70 |
 | The Talos Principle 2 |  | EUR-ES | 2024-04-12 | Croteam | Devolver Digital | N/D | 31 | 90 | 89 |
-| The Thaumaturge |  | EUR-ES | 2024-12-19 | Fool's Theory | 11 Bit Studios | N/D | 26 | 82 | 76 |
+| The Thaumaturge |  | EUR-ES | 2024-12-19 | Fool's Theory | 11 bit studios | N/D | 26 | 82 | 76 |
 | **Tomb Raider I-III Remastered** |  | EUR-ES | N/D |  | Aspyr | N/D |  |  |  |
 | ↳ Tomb Raider |  |  |  | Aspyr |  |  |  | N/D |  |
 | ↳ Tomb Raider II |  |  |  | Aspyr |  |  |  | N/D |  |
@@ -249,7 +249,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 |---|---|---|---|---|---|---|--:|--:|--:|
 | Ultros | Deluxe Edition | EUR-ES | 2025-09-30 | Hadoque | Maximum Entertainment | Meridiem Games | 20 | 79 | 79 |
 | Unbound: Worlds Apart |  | EUR-UK | N/D | Alien Pixel Studios | Digerati | N/D | 8 | 78 | 77 |
-| **Uncharted: Legacy of Thieves Collection** |  | EUR-ES | 2022-01-28 |  | Sony Interactive Entertainment | N/D |  |  |  |
+| **Uncharted: Legacy of Thieves Collection** |  | EUR-ES | 2022-01-28 |  | Sony Interactive Entertainment | Sony Interactive Entertainment España |  |  |  |
 | ↳ Uncharted 4: A Thief's End |  |  |  | Naughty Dog |  |  |  | N/D |  |
 | ↳ Uncharted: The Lost Legacy |  |  |  | Naughty Dog |  |  |  | N/D |  |
 
@@ -258,8 +258,8 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Horas | MC | OC |
 |---|---|---|---|---|---|---|--:|--:|--:|
 | Warhammer 40000 Space Marine 2 |  | EUR-ES | 2024-09-09 | Saber Interactive | Focus Home Interactive | N/D | 16 | 80 | 81 |
-| Wild Hearts |  | EUR-ES | 2023-02-17 | Koei Tecmo | Electronic Arts | N/D | 52 | 79 | 78 |
-| Wo Long: Fallen Dynasty |  | EUR-ES | N/D | Team Ninja | Koei Tecmo | N/D | 35 | 80 | 81 |
+| Wild Hearts |  | EUR-ES | 2023-02-17 | Koei Tecmo | Electronic Arts | Electronic Arts España | 52 | 79 | 78 |
+| Wo Long: Fallen Dynasty |  | EUR-ES | 2023-03-03 | Team Ninja | Koei Tecmo | PLAION | 35 | 80 | 81 |
 
 ## Y
 
@@ -267,7 +267,7 @@ Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.
 |---|---|---|---|---|---|---|--:|--:|--:|
 | Yakuza 0 Director’s Cut |  | EUR-UK | 2025-12-08 | Ryu Ga Gotoku Studio | Sega | N/D | 60 | 85 | 87 |
 | Yakuza Kiwami 1+2 |  | USA | 2025-12-08 | Ryu Ga Gotoku Studio | Sega | N/D |  |  |  |
-| Yakuza Kiwami 3 + Dark Ties |  | EUR-ES | 2026-02-12 | Ryu Ga Gotoku Studio | Sega | N/D | 20 | 79 | 75 |
+| Yakuza Kiwami 3 + Dark Ties |  | EUR-ES | 2026-02-12 | Ryu Ga Gotoku Studio | Sega | PLAION | 20 | 79 | 75 |
 
 ## Z
 
