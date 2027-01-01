@@ -201,6 +201,20 @@ def page_name(platform, digital):
     return f"{platform.lower()}{'-digital' if digital else ''}.md"
 
 
+def download_of(product, data):
+    """Tipos de contenido que hay que descargar de un producto físico, en orden alfabético;
+    vacío si el soporte lo trae todo o no se sabe."""
+    value = data["physical"].get(product["product_id"], {}).get("download_content", "").strip()
+    if value in ("", "No", "N/D"):
+        return ""
+    return "; ".join(sorted(part.strip() for part in value.split(";") if part.strip()))
+
+
+def box_checked(product, data):
+    """El producto físico se ha revisado con una foto de su caja."""
+    return bool(data["physical"].get(product["product_id"], {}).get("box_photo", "").strip())
+
+
 def link(text, target):
     return f"[{text}]({target})"
 
@@ -212,8 +226,8 @@ def make_index(data, groups):
         HEADER,
         "# Catálogo de videojuegos",
         "",
-        "| Plataforma | Físico | Digital | Juegos |",
-        "|---|--:|--:|--:|",
+        "| Plataforma | Físico | Digital | Juegos | Con descarga | Caja revisada |",
+        "|---|--:|--:|--:|--:|--:|",
     ]
     for platform in sorted(groups):
         entries = groups[platform]
@@ -222,8 +236,14 @@ def make_index(data, groups):
         games = {g for product, _ in entries for g in data["product_games"].get(product["product_id"], [])}
         physical_cell = link(str(physical), page_name(platform, False)) if physical else "0"
         digital_cell = link(str(digital), page_name(platform, True)) if digital else "0"
-        lines.append(f"| {platform_name(platform)} | {physical_cell} | {digital_cell} | {len(games)} |")
+        downloads = sum(1 for product, _ in entries if not is_digital(product) and download_of(product, data))
+        checked = sum(1 for product, _ in entries if not is_digital(product) and box_checked(product, data))
+        lines.append(f"| {platform_name(platform)} | {physical_cell} | {digital_cell} | {len(games)} | {downloads} "
+                     f"| {checked} |")
     lines += [
+        "",
+        "«Con descarga»: productos físicos cuyo disco o cartucho no trae todo el contenido gratuito. "
+        "«Caja revisada»: productos físicos cuyos datos se han comprobado con una foto de la caja.",
         "",
         f"**[Lista de deseos](deseados.md)**: {len(wishes)} juegos, "
         f"{pending} de ellos reservados o comprados pendientes de recibir.",
@@ -245,15 +265,22 @@ def make_platform(platform, entries, data, digital):
     if digital:
         title = f"{platform_name(platform)} · Digital"
         summary = f"{len(entries)} productos digitales."
+        downloads = 0
         other = link("Ver ediciones físicas", page_name(platform, False))
         columns = ["Juego", "Edición", "Región", "Salida", "Desarrollador", "Editora", "Horas", "MC", "OC"]
     else:
         unknown = sum(1 for product, _ in entries if not product.get("format"))
         title = f"{platform_name(platform)} · Físico"
         summary = f"{len(entries)} productos físicos"
-        summary += (f", {unknown} de ellos sin formato confirmado (se consideran físicos)." if unknown else ".")
+        summary += (f", {unknown} de ellos sin formato confirmado (se consideran físicos)" if unknown else "")
+        downloads = sum(1 for product, _ in entries if download_of(product, data))
+        verb = "necesita" if downloads == 1 else "necesitan"
+        summary += (f"; {downloads} {verb} descarga para tener todo su contenido gratuito" if downloads else "")
+        checked = sum(1 for product, _ in entries if box_checked(product, data))
+        summary += f". Revisados con la caja: {checked} de {len(entries)}."
         other = link("Ver catálogo digital", page_name(platform, True))
-        columns = ["Juego", "Edición", "Región", "Salida", "Desarrollador", "Editora", "Distribuidor", "Horas", "MC", "OC"]
+        columns = ["Juego", "Edición", "Región", "Salida", "Desarrollador", "Editora", "Distribuidor", "Descarga",
+                   "Horas", "MC", "OC"]
     has_other = any(is_digital(p) != digital for p, _ in data["platform_groups"][platform])
     lines = [HEADER, f"# {title}", "", summary, ""]
     if has_other:
@@ -265,6 +292,10 @@ def make_platform(platform, entries, data, digital):
         "porque esta versión no tiene ficha propia. En cursiva tras el nombre, el tipo según IGDB "
         "(remaster, remake, port, versión ampliada); una nota como «96 (PS3)» es de la versión original, "
         "y «82 (tbd)» es la media de menos de 4 críticas, sin nota oficial de Metacritic.",
+    ]
+    if not digital:
+        lines.append("Descarga = contenido gratuito que no está en el disco o cartucho y hay que descargar.")
+    lines += [
         "",
     ]
     sections = defaultdict(list)
@@ -302,7 +333,7 @@ def make_platform(platform, entries, data, digital):
                     product.get("release_date", "")]
             tail = [multi(product.get("publisher", ""))]
             if not digital:
-                tail.append(multi(product.get("distributor", "")))
+                tail += [multi(product.get("distributor", "")), download_of(product, data)]
             if len(game_ids) == 1:
                 game = data["games"].get(game_ids[0])
                 name = igdb_name(name, game) + count_mark + type_mark(game)

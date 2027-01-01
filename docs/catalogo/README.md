@@ -1,15 +1,17 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
 # Catálogo de videojuegos
 
-| Plataforma | Físico | Digital | Juegos |
-|---|--:|--:|--:|
-| PlayStation 4 | [139](ps4.md) | 0 | 175 |
-| PlayStation 5 | [132](ps5.md) | 0 | 152 |
-| PlayStation Vita | [12](psvita.md) | 0 | 16 |
-| Nintendo Switch | [484](switch.md) | [43](switch-digital.md) | 615 |
-| Nintendo Switch 2 | [15](switch2.md) | [2](switch2-digital.md) | 18 |
+| Plataforma | Físico | Digital | Juegos | Con descarga | Caja revisada |
+|---|--:|--:|--:|--:|--:|
+| PlayStation 4 | [139](ps4.md) | 0 | 175 | 0 | 0 |
+| PlayStation 5 | [132](ps5.md) | 0 | 152 | 1 | 8 |
+| PlayStation Vita | [12](psvita.md) | 0 | 16 | 1 | 0 |
+| Nintendo Switch | [489](switch.md) | [43](switch-digital.md) | 638 | 6 | 21 |
+| Nintendo Switch 2 | [15](switch2.md) | [2](switch2-digital.md) | 18 | 1 | 5 |
 
-**[Lista de deseos](deseados.md)**: 127 juegos, 2 de ellos reservados o comprados pendientes de recibir.
+«Con descarga»: productos físicos cuyo disco o cartucho no trae todo el contenido gratuito. «Caja revisada»: productos físicos cuyos datos se han comprobado con una foto de la caja.
+
+**[Lista de deseos](deseados.md)**: 126 juegos, 1 de ellos reservados o comprados pendientes de recibir.
 
 Las tablas se generan desde `data/` con cada push.
 

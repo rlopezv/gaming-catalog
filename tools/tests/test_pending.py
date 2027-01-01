@@ -34,7 +34,7 @@ class PendingTest(unittest.TestCase):
                  distributor="Bandai Namco Entertainment Ibérica [*]")
         self.add("product_games", product_id="p1", game_id="g1")
         self.add("product_games", product_id="p2", game_id="g2")
-        self.add("physical_products", product_id="p1", barcode="", carrier="Disco")
+        self.add("physical_products", product_id="p1", barcode="", download_content="No")
         self.add("owned", owned_id="o1", product_id="p1")
         self.add("owned", owned_id="o2", product_id="p2")
         self.add("owned", owned_id="o4", product_id="p4")

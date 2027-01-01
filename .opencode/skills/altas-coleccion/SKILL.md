@@ -69,12 +69,16 @@ lista para que el usuario diga si ya lo tiene.
    casa), añádelo primero como `Purchased` con su tienda.
 2. Simula: `python3 tools/receive_wish.py "<nombre o wish_id>" [--date
    AAAA-MM-DD] [--condition "<estado>"]`. La fecha por defecto es hoy. Si es
-   un recopilatorio o pack, pregunta qué juegos incluye y pásalos con
-   `--games "<juego 1>" "<juego 2>"`.
+   un recopilatorio o pack, saca sus juegos de **IGDB** sin preguntar: busca
+   el bundle por nombre (`game_type` Bundle) y lista los juegos con
+   `where bundles = (<id>)`; pásalos con `--games "<juego 1>" "<juego 2>"`
+   usando los títulos de IGDB. Solo si IGDB no tiene el bundle, pregúntalo.
+   Comprueba también la región con el criterio EUR / EUR-ES: una caja
+   multilingüe paneuropea es `EUR` aunque el deseo diga `EUR-ES`.
 3. Si el usuario corrige algo de la copia que tiene (edición, región,
    formato), actualiza antes la fila del deseo y vuelve a simular.
 4. Enseña la simulación y espera su aprobación. Después, repite el comando con
-   `--apply`.
+   `--apply`. No bloquees el alta por datos que solo se ven en la caja.
 
 El script reutiliza el juego de esa plataforma y el producto con mismo
 nombre, región, edición y formato; crea lo que falte con calidad `Low`, añade
@@ -87,19 +91,25 @@ La recepción no termina con el alta: cura a continuación las entidades que el
 script lista en «Para curar». Usa los IDs que imprime la ejecución con
 `--apply`; los de la simulación son aleatorios y no se escriben.
 
-1. **Datos de la copia:** si es físico, pregunta al usuario lo que solo él puede
-   ver en la caja: EAN (`barcode`), soporte (`carrier`), idioma de la carátula
-   (`cover_language`) y si edición y región son las que constan. Lo que diga se
-   escribe tal cual; si no lo sabe o la caja no lo indica, `N/D`.
-2. **Investigación:** para el resto de campos vacíos de esas entidades sigue la
+1. **IGDB primero:** con la API oficial (credenciales en `.data/igdb.env`,
+   sin mostrarlas) rellena de cada juego `developer`, `igdb_url` y
+   `game_type`, con los criterios de `data/README.md`. No preguntes al
+   usuario lo que IGDB ya dice.
+2. **Datos de la copia:** EAN (`barcode`), contenido gratuito que no está en
+   el soporte (`download_content`) e idioma de la carátula (`cover_language`)
+   solo se escriben si el usuario los da o los muestra en una foto; si no,
+   quedan vacíos (pendientes de la caja). No insistas en pedirlos.
+3. **Investigación:** para el resto de campos vacíos de esas entidades sigue la
    skill `investigacion-juegos`: producto (`release_date`, `publisher`,
    `distributor`; con fecha física y digital separadas), juego (`developer`) y
    ficha de plataforma (`main_story_hours`, `metacritic`, `opencritic`).
    Comprueba cada dato en la fuente original de la plataforma y región de la
-   copia. Si es un producto digital, la ficha de la tienda oficial.
-3. **Propuesta:** enseña por entidad los valores, la fuente y la confianza de
+   copia: para una edición EUR o EUR-ES, solo fuentes europeas o españolas,
+   nunca tiendas de Norteamérica u Oceanía. Si es un producto digital, la
+   ficha de la tienda oficial.
+4. **Propuesta:** enseña por entidad los valores, la fuente y la confianza de
    cada uno, y lo que quede sin confirmar. Espera aprobación.
-4. **Escritura:** aplica los valores aprobados con la skill `edicion-csv` y
+5. **Escritura:** aplica los valores aprobados con la skill `edicion-csv` y
    ajusta `information_quality` de cada entidad a la certeza conseguida. Lo que
    se investigó sin poder confirmarlo se escribe `N/D`, para no volver a
    buscarlo.

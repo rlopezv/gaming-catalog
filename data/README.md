@@ -117,8 +117,9 @@ La pareja `product_id` + `game_id` es única.
 |---|---|
 | `product_id` | Producto físico; referencia `products.product_id`. |
 | `barcode` | Código de barras EAN/UPC, si se conoce. |
-| `carrier` | Soporte físico, por ejemplo disco o cartucho. |
-| `cover_language` | Idioma o idiomas indicados en la carátula. |
+| `download_content` | Qué contenido gratuito no está en el disco o cartucho y hay que descargar. Uno o varios tipos separados por «;»: `Juegos` (juegos de un pack; cuáles, en `product_games` con rol `download_game`), `DLC` (incluido en la edición, con código en la caja o no), `Actualización` (actualizaciones gratuitas que añaden contenido), `Funciones en línea` (el juego está completo en el soporte, pero la caja avisa de una descarga obligatoria para jugar en línea, por ejemplo «Descarga necesaria (aprox. 400 MB): funciones en línea»), `Mejora a PS5` o `Mejora a Switch 2` (mejora gratuita de plataforma). `No` si el soporte lo trae todo. No cuentan los parches de corrección ni el contenido de pago. El soporte no se guarda: es disco en PS4 y PS5, cartucho en Switch y Switch 2 y tarjeta en PS Vita. |
+| `cover_language` | Idiomas principales de la carátula, separados por «; » (por ejemplo «Inglés; Francés»). |
+| `box_photo` | Foto de la caja con la que se revisó el producto: `AAAA-MM-DD-NN.ext`, guardada en `.data/covers/processed/` (no se publica). Una foto puede tener varios productos. Vacío = sin revisar con la caja. |
 | `notes` | Observaciones adicionales del producto físico. |
 
 ### `digital_products.csv` — detalles de producto digital

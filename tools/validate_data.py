@@ -130,6 +130,10 @@ def validate_rows(tables):
     validate_relationships(tables, indexes)
 
 
+# Tipos de contenido gratuito que no está en el soporte (physical_products.download_content).
+DOWNLOAD_CONTENT = ("Juegos", "DLC", "Actualización", "Funciones en línea", "Mejora a PS5", "Mejora a Switch 2")
+
+
 def validate_relationships(tables, indexes):
     for row in tables["games"]:
         url = text(row.get("igdb_url"))
@@ -167,6 +171,28 @@ def validate_relationships(tables, indexes):
             for field in ("metacritic", "opencritic"):
                 if text(product.get(field)):
                     errors.append(f"{product_id}: {field} solo se rellena en recopilatorios")
+
+    # download_content: «No» o tipos de contenido separados por «;». «Juegos» va a la par
+    # con los download_game del producto, que dicen cuáles.
+    with_download_games = {text(row["product_id"]) for row in tables["product_games"]
+                           if text(row.get("role")) == "download_game"}
+    for row in tables["physical_products"]:
+        product_id = text(row["product_id"])
+        photo = text(row.get("box_photo"))
+        if photo and not re.fullmatch(r"\d{4}-\d{2}-\d{2}-\d{2}\.(png|jpe?g|heic|webp)", photo):
+            errors.append(f"{product_id}: box_photo={photo!r} no sigue el formato AAAA-MM-DD-NN.ext")
+        value = text(row.get("download_content"))
+        if value in ("", UNKNOWN, "No"):
+            parts = []
+        else:
+            parts = [part.strip() for part in value.split(";")]
+            for part in parts:
+                if part not in DOWNLOAD_CONTENT:
+                    errors.append(f"{product_id}: download_content={part!r} no es uno de {', '.join(DOWNLOAD_CONTENT)}")
+        if product_id in with_download_games and "Juegos" not in parts:
+            errors.append(f"{product_id}: tiene un download_game pero download_content no incluye «Juegos»")
+        if "Juegos" in parts and product_id not in with_download_games:
+            errors.append(f"{product_id}: download_content incluye «Juegos» sin ningún download_game")
 
     platforms_by_game = {}
     for row in tables["game_platforms"]:

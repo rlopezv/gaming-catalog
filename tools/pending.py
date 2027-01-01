@@ -10,7 +10,7 @@ de lista de trabajo para completarlos a mano, por ejemplo con la caja delante.
 Uso:
 
     python3 tools/pending.py PS5
-    python3 tools/pending.py SWITCH --copy   # incluye EAN, soporte e idioma
+    python3 tools/pending.py SWITCH --copy   # incluye EAN, descarga e idioma
 """
 
 from __future__ import annotations
@@ -24,7 +24,7 @@ ND = "N/D"
 TO_CONFIRM = "[*]"
 
 PRODUCT_FIELDS = ["release_date", "publisher", "distributor"]
-COPY_FIELDS = ["barcode", "carrier", "cover_language"]
+COPY_FIELDS = ["barcode", "download_content", "cover_language"]
 GAME_FIELDS = ["developer"]
 GP_FIELDS = ["main_story_hours", "metacritic", "opencritic"]
 

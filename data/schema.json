@@ -100,8 +100,9 @@
     "columns": [
       "product_id",
       "barcode",
-      "carrier",
+      "download_content",
       "cover_language",
+      "box_photo",
       "notes"
     ],
     "references": {

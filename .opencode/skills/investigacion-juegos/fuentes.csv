@@ -36,7 +36,9 @@ opencritic,todas,1,OpenCritic (Top Critic Average),0,0,Búsqueda solo con JS y a
 edition,EUR-ES,1,Ficha de tienda de la región,0,0,,
 barcode,todas,1,La copia del usuario,0,0,,
 barcode,todas,2,VGCollect (ficha de la edición regional),0,0,Una ficha por edición y región; editada por usuarios.,"Búsqueda: POST vgcollect.com/search/process con search-query=<juego> (redirige a /search/<juego>); en el HTML, item-platform («PS5 [EU]», «[NA]», «[JP]») e item-name con href item/<id>. Ficha item/<id>: «Publisher(s)», «Developer(s)», «Release Date», «Barcode», «Item Number». [EU] es toda Europa, no un país."
-carrier,todas,1,La copia del usuario,0,0,,
+download_content,todas,1,La copia del usuario (contraportada e insertos),0,0,,
+download_content,PS4/PS5,2,Ficha de PlayStation Store,0,0,Mejora gratuita de PS4 a PS5 y actualizaciones con contenido.,
+download_content,SWITCH/SWITCH2,2,Ficha oficial de Nintendo,0,0,Mejora gratuita a Switch 2 y actualizaciones con contenido.,
 cover_language,todas,1,La copia del usuario,0,0,,
 release_date,EUR-ES,7,spawn.es,0,0,Comparador de precios: no muestra fecha ni distribuidor.,No usar.
 edition,todas,1,Infinite Backlog,0,0,Propuesta por el usuario; comunidad de colecciones.,"Web JS (SPA): no se lee con curl ni web-fetch. Tiene un servidor MCP propio (pendiente de valorar). De momento, pedir el dato al usuario."

@@ -234,8 +234,9 @@ def make_dataset():
             physical_rows[product_id] = {
                 "product_id": product_id,
                 "barcode": "",
-                "carrier": "",
+                "download_content": "",
                 "cover_language": "",
+                "box_photo": "",
                 "notes": "",
             }
         elif product["format"] == "Digital":
