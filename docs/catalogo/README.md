@@ -4,9 +4,9 @@
 | Plataforma | Físico | Digital | Juegos |
 |---|--:|--:|--:|
 | PlayStation 4 | [139](ps4.md) | 0 | 175 |
-| PlayStation 5 | [132](ps5.md) | 0 | 149 |
+| PlayStation 5 | [132](ps5.md) | 0 | 152 |
 | PlayStation Vita | [12](psvita.md) | 0 | 16 |
-| Nintendo Switch | [484](switch.md) | [43](switch-digital.md) | 607 |
+| Nintendo Switch | [484](switch.md) | [43](switch-digital.md) | 615 |
 | Nintendo Switch 2 | [15](switch2.md) | [2](switch2-digital.md) | 18 |
 
 **[Lista de deseos](deseados.md)**: 127 juegos, 2 de ellos reservados o comprados pendientes de recibir.

@@ -2,6 +2,7 @@
 """Validate the normalized CSV tables in data/ against data/schema.json."""
 
 import csv
+import re
 import json
 import sys
 from datetime import date
@@ -85,6 +86,12 @@ def validate_rows(tables):
                 value = text(row.get(field))
                 if not value or value == UNKNOWN:
                     continue
+                # «82 tbd»: media de 1 a 3 críticas, sin Metascore oficial.
+                if bounds.get("tbd") and value.endswith(" tbd"):
+                    value = value[:-4]
+                    if not value.isdigit():
+                        errors.append(f"{location}: {field} tbd debe ser un entero: {row.get(field)!r}")
+                        continue
                 try:
                     number = float(value)
                 except ValueError:
@@ -124,6 +131,13 @@ def validate_rows(tables):
 
 
 def validate_relationships(tables, indexes):
+    for row in tables["games"]:
+        url = text(row.get("igdb_url"))
+        if url and url != UNKNOWN and not re.fullmatch(r"https://www\.igdb\.com/games/[a-z0-9-]+", url):
+            errors.append(f"{row['game_id']}: igdb_url={url!r} no es una ficha de IGDB")
+        if text(row.get("igdb_original")) and not url:
+            errors.append(f"{row['game_id']}: igdb_original sin igdb_url")
+
     products = {text(row["product_id"]): row for row in tables["products"]}
     physical = {text(row["product_id"]) for row in tables["physical_products"]}
     digital = {text(row["product_id"]) for row in tables["digital_products"]}
@@ -148,10 +162,22 @@ def validate_relationships(tables, indexes):
             errors.append(f"{product_id}: producto sin juegos en product_games.csv")
         if text(product.get("release_type")) == "Single" and member_count != 1:
             errors.append(f"{product_id}: producto Single con {member_count} juegos")
+        # Las notas de un juego suelto van en game_platforms; aquí solo las del recopilatorio.
+        if text(product.get("release_type")) != "Compilation":
+            for field in ("metacritic", "opencritic"):
+                if text(product.get(field)):
+                    errors.append(f"{product_id}: {field} solo se rellena en recopilatorios")
 
     platforms_by_game = {}
     for row in tables["game_platforms"]:
         platforms_by_game.setdefault(text(row["game_id"]), set()).add(text(row["platform"]))
+        # score_platform: las notas son de la versión original en otra plataforma.
+        origin = text(row.get("score_platform"))
+        if origin:
+            if origin == text(row.get("platform")):
+                errors.append(f"{row['game_platform_id']}: score_platform igual a platform; déjalo vacío")
+            if not any(text(row.get(f)) not in ("", UNKNOWN) for f in ("metacritic", "opencritic")):
+                errors.append(f"{row['game_platform_id']}: score_platform sin ninguna nota numérica")
     for row in tables["product_games"]:
         product = products.get(text(row["product_id"]))
         if not product:

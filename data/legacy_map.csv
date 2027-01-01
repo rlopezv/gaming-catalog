@@ -1331,7 +1331,7 @@ games/switch.csv,41,game,game-switch-assault-suit-leynos-2-984d15734b00,Migrated
 games/switch.csv,41,game_platform,gp-game-switch-assault-suit-leynos-2-98-c23106794cbc,Metric values retained as a distinct source variant.
 games/switch.csv,41,product,product-switch-assault-suit-leynos-2-jpn-cit-2945551b3e9e,Legacy product fields retained; empty format remains unknown.
 games/switch.csv,41,owned,owned-games-switch-csv-82b05cf0a7f3,Assumed owned because the source is the collection catalog.
-games/switch.csv,42,game,game-switch-assault-suit-leynos-2-saturn--32114eb06d38,Migrated; cross-platform identity is not inferred.
+games/switch.csv,42,game,game-switch-assault-suit-leynos-2-984d15734b00,Migrated; cross-platform identity is not inferred.
 games/switch.csv,42,game_platform,gp-game-switch-assault-suit-leynos-2-sa-a35fa4ae1179,Metric values retained as a distinct source variant.
 games/switch.csv,42,product,product-switch-assault-suit-leynos-2-saturn--01cab2db776e,Legacy product fields retained; empty format remains unknown.
 games/switch.csv,42,owned,owned-games-switch-csv-b3021803b4ce,Assumed owned because the source is the collection catalog.
@@ -3231,7 +3231,7 @@ games/switch.csv,516,game,game-switch-the-diofield-chronicle-24b7da8223eb,Migrat
 games/switch.csv,516,game_platform,gp-game-switch-the-diofield-chronicle-2-f9967051d0d7,Metric values retained as a distinct source variant.
 games/switch.csv,516,product,product-switch-the-diofield-chronicle-eur-es-23e306415c1c,Legacy product fields retained; empty format remains unknown.
 games/switch.csv,516,owned,owned-games-switch-csv-15f063af737f,Assumed owned because the source is the collection catalog.
-games/switch.csv,517,game,game-switch-demon-throttle-c01f2d40c651,Migrated; cross-platform identity is not inferred.
+games/switch.csv,517,game,game-switch-daemon-throttle-140f078f672d,Migrated; cross-platform identity is not inferred.
 games/switch.csv,517,game_platform,gp-game-switch-demon-throttle-c01f2d40c-b444908fdd0a,Metric values retained as a distinct source variant.
 games/switch.csv,517,product,product-switch-the-doinksoft-collection-eur--e36df908200f,Legacy product fields retained; empty format remains unknown.
 games/switch.csv,517,owned,owned-pack-product-switch-the-doinksoft-collect-ca173c8cb706,Assumed owned because the source is the collection catalog.

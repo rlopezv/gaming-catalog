@@ -60,6 +60,9 @@ cual y `tools/pending.py` lo lista para confirmarlo.
 | `game_id` | Identificador estable del juego. |
 | `title` | Título del juego, independiente de la edición comercial. |
 | `developer` | Desarrollador o desarrolladores. |
+| `game_type` | Tipo de juego según IGDB: vacío si es el juego original; `Remaster` (mismo juego con mejoras técnicas), `Remake` (rehecho desde cero), `Port` (llevado a otra plataforma sin cambios de peso) o `Expanded` (versión ampliada con contenido nuevo, como un Final Mix o una Royal). |
+| `igdb_url` | Ficha del juego en IGDB (`https://www.igdb.com/games/<slug>`), como referencia comunitaria. Si tu versión no tiene ficha propia (clásicos dentro de colecciones), la del juego original. |
+| `igdb_original` | `Yes` si `igdb_url` es la ficha del juego original y no la de esta versión; vacío si es la suya. El catálogo lo marca con un asterisco tras el enlace. |
 
 ### `game_platforms.csv` — datos del juego por plataforma
 
@@ -69,8 +72,9 @@ cual y `tools/pending.py` lo lista para confirmarlo.
 | `game_id` | Juego al que corresponden estos datos; referencia `games.game_id`. |
 | `platform` | Plataforma de esta ficha. |
 | `main_story_hours` | Duración estimada de la historia principal, en horas. |
-| `metacritic` | Nota de Metacritic para esta plataforma, sobre 100. |
-| `opencritic` | Nota Top Critic Average de OpenCritic, sobre 100. |
+| `metacritic` | Nota de Metacritic del juego en esta plataforma, sobre 100. En un recopilatorio solo si Metacritic puntúa ese juego por separado; no se copia la nota del pack. Si la ficha de la plataforma tiene de 1 a 3 críticas (Metacritic no da Metascore), media simple redondeada con sufijo: `82 tbd`; solo si no hay nota propia ni, en remasters y ports, nota del original. |
+| `opencritic` | Nota Top Critic Average de OpenCritic, sobre 100, con el mismo criterio. |
+| `score_platform` | Vacío si las notas son de esta plataforma. Si esta versión (remaster, port) no tiene nota propia, plataforma de la versión original de la que salen `metacritic` y `opencritic` (`PS3`, `PS2`, `NES`…); se elige la del mismo fabricante o, si no, la ficha con más críticas. El catálogo la muestra como «96 (PS3)». |
 | `information_quality` | Confianza global: `High`, `Medium` o `Low`. |
 
 ### `products.csv` — edición o lanzamiento comercial
@@ -93,6 +97,8 @@ a productos distintos.
 | `publisher` | Editora de esta edición, la que figura en la caja de su región (puede no ser la del juego ni la de la versión digital). |
 | `distributor` | Distribuidor en la región del producto, con el nombre de su entidad en esa región. Sale de las reglas por editora y fecha de `.opencode/skills/investigacion-juegos/distribuidores.csv`; sin regla, solo si una fuente lo confirma (nunca se deduce de la editora). |
 | `release_type` | `Single` para un juego o `Compilation` para un recopilatorio. |
+| `metacritic` | Solo en recopilatorios: nota de Metacritic del pack en esta plataforma, si la tiene (o `NN tbd`, con el mismo criterio que en los juegos). En un `Single` la nota va en `game_platforms.csv`. |
+| `opencritic` | Solo en recopilatorios: nota Top Critic Average de OpenCritic del pack, si la tiene. |
 | `information_quality` | Confianza global: `High`, `Medium` o `Low`. |
 
 ### `product_games.csv` — juegos incluidos en cada producto

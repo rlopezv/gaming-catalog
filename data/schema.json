@@ -2,7 +2,11 @@
   "games": {
     "file": "games.csv",
     "key": "game_id",
-    "columns": ["game_id", "title", "developer"]
+    "columns": ["game_id", "title", "developer", "game_type", "igdb_url", "igdb_original"],
+    "enums": {
+      "game_type": ["Remaster", "Remake", "Port", "Expanded"],
+      "igdb_original": ["Yes"]
+    }
   },
   "game_platforms": {
     "file": "game_platforms.csv",
@@ -14,6 +18,7 @@
       "main_story_hours",
       "metacritic",
       "opencritic",
+      "score_platform",
       "information_quality"
     ],
     "references": {
@@ -21,11 +26,17 @@
     },
     "enums": {
       "platform": ["PS4", "PS5", "PSVITA", "SWITCH", "SWITCH2"],
+      "score_platform": [
+        "ARCADE", "NES", "SNES", "N64", "GC", "WII", "WIIU", "SWITCH",
+        "GB", "GBC", "GBA", "DS", "3DS",
+        "PS1", "PS2", "PS3", "PS4", "PSP", "PSVITA",
+        "MD", "SATURN", "DC", "XBOX", "X360", "XONE", "PC", "MOBILE"
+      ],
       "information_quality": ["High", "Medium", "Low"]
     },
     "numeric": {
       "main_story_hours": {"min": 0},
-      "metacritic": {"min": 0, "max": 100},
+      "metacritic": {"min": 0, "max": 100, "tbd": true},
       "opencritic": {"min": 0, "max": 100}
     }
   },
@@ -43,6 +54,8 @@
       "publisher",
       "distributor",
       "release_type",
+      "metacritic",
+      "opencritic",
       "information_quality"
     ],
     "enums": {
@@ -62,6 +75,10 @@
       "format": ["Physical", "Digital"],
       "release_type": ["Single", "Compilation"],
       "information_quality": ["High", "Medium", "Low"]
+    },
+    "numeric": {
+      "metacritic": {"min": 0, "max": 100, "tbd": true},
+      "opencritic": {"min": 0, "max": 100}
     },
     "dates_iso": ["release_date"]
   },

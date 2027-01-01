@@ -62,12 +62,48 @@ def display_hours(value):
     return value
 
 
+GAME_TYPE_LABELS = {"Remaster": "remaster", "Remake": "remake", "Port": "port", "Expanded": "versión ampliada"}
+
+
+def type_mark(game):
+    """Marca del tipo de juego (IGDB) tras el nombre: « _(remaster)_»; nada si es el original."""
+    label = GAME_TYPE_LABELS.get((game or {}).get("game_type", ""))
+    return f" _({label})_" if label else ""
+
+
+def igdb_name(name, game):
+    """Nombre enlazado a su ficha de IGDB; con asterisco si la ficha es la del juego original."""
+    url = (game or {}).get("igdb_url", "")
+    if not url:
+        return name
+    star = r"\*" if (game or {}).get("igdb_original") else ""
+    return f"[{name}{star}]({url})"
+
+
+def score_label(row, field):
+    """Nota con la plataforma original entre paréntesis si viene de otra versión: «96 (PS3)»."""
+    value = row.get(field, "")
+    origin = row.get("score_platform", "")
+    if field != "main_story_hours" and origin and value not in ("", "N/D"):
+        return tbd_label(value, origin)
+    return tbd_label(value)
+
+
+def tbd_label(value, origin=""):
+    """«82 tbd» → «82 (tbd)»: media de menos de 4 críticas; con origen, «82 (tbd, PS3)»."""
+    notes = [origin] if origin else []
+    if value.endswith(" tbd"):
+        value = value[:-4]
+        notes.insert(0, "tbd")
+    return f"{value} ({', '.join(notes)})" if notes else value
+
+
 def game_metrics(game_id, platform, metrics):
     """Horas, Metacritic y OpenCritic de un juego en una plataforma."""
     variants = metrics.get((game_id, platform), [])
     values = []
     for field in ("main_story_hours", "metacritic", "opencritic"):
-        distinct = sorted({row.get(field, "") for row in variants if row.get(field, "")})
+        distinct = sorted({score_label(row, field) for row in variants if row.get(field, "")})
         rendered = " / ".join(distinct)
         values.append(display_hours(rendered) if field == "main_story_hours" else rendered)
     return values
@@ -225,6 +261,10 @@ def make_platform(platform, entries, data, digital):
     lines += [
         "Edición vacía = estándar. Horas = historia principal (HowLongToBeat).",
         "Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.",
+        "El nombre enlaza a su ficha de IGDB; con asterisco (Nombre\\*), la ficha es la del juego original "
+        "porque esta versión no tiene ficha propia. En cursiva tras el nombre, el tipo según IGDB "
+        "(remaster, remake, port, versión ampliada); una nota como «96 (PS3)» es de la versión original, "
+        "y «82 (tbd)» es la media de menos de 4 críticas, sin nota oficial de Metacritic.",
         "",
     ]
     sections = defaultdict(list)
@@ -253,7 +293,8 @@ def make_platform(platform, entries, data, digital):
                 set(data["product_games"].get(product_id, [])),
                 key=lambda game_id: normalized_name(data["games"].get(game_id, {}).get("title", game_id)),
             )
-            name = product["product_name"] + (f" (×{count})" if count > 1 else "")
+            name = product["product_name"]
+            count_mark = f" (×{count})" if count > 1 else ""
             def developer(game_id):
                 return multi(data["games"].get(game_id, {}).get("developer", ""))
 
@@ -263,12 +304,17 @@ def make_platform(platform, entries, data, digital):
             if not digital:
                 tail.append(multi(product.get("distributor", "")))
             if len(game_ids) == 1:
+                game = data["games"].get(game_ids[0])
+                name = igdb_name(name, game) + count_mark + type_mark(game)
                 lines.append(row(name, *head, developer(game_ids[0]), *tail,
                                  *game_metrics(game_ids[0], platform, data["metrics"])))
                 continue
-            lines.append(row(f"**{name}**", *head, "", *tail, "", "", ""))
+            # El recopilatorio muestra sus propias notas; cada juego, las suyas.
+            lines.append(row(f"**{name}{count_mark}**", *head, "", *tail, "",
+                             tbd_label(product.get("metacritic", "")), product.get("opencritic", "")))
             for game_id in game_ids:
-                title_ = data["games"].get(game_id, {}).get("title", game_id)
+                game = data["games"].get(game_id)
+                title_ = igdb_name((game or {}).get("title", game_id), game) + type_mark(game)
                 if (product_id, game_id) in data["downloads"]:
                     title_ += " (descarga)"
                 lines.append(row(f"↳ {title_}", *([""] * before_dev), developer(game_id),
