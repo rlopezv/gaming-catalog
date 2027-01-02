@@ -38,7 +38,9 @@ juego.
 - **Región:** el ámbito manda. Fecha, editora, distribuidor y edición física
   de un producto se buscan en fuentes de su `region` (EUR-ES → tiendas y
   distribuidores españoles; EUR-UK → británicos; USA → norteamericanos…). Si
-  no hay filas para esa región, añádelas al descubrir fuentes.
+  no hay filas para esa región, añádelas al descubrir fuentes. En las `EUR`,
+  el distribuidor español de la edición paneuropea va aparte, en
+  `distributor_es`, y se busca en fuentes españolas.
 - **Fuente nueva:** añádela al final de su campo con 0 aciertos y 0 fallos.
 
 Las secciones siguientes explican qué ofrece cada fuente; el orden lo manda

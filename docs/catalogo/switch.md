@@ -1,7 +1,7 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
 # Nintendo Switch · Físico
 
-489 productos físicos; 6 necesitan descarga para tener todo su contenido gratuito. Revisados con la caja: 21 de 489.
+490 productos físicos; 11 necesitan descarga para tener todo su contenido gratuito. Revisados con la caja: 75 de 490.
 
 [Ver catálogo digital](switch-digital.md)
 
@@ -21,8 +21,8 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | [A Little to the Left](https://www.igdb.com/games/a-little-to-the-left) | Extra Tidy Edition | EUR-ES | 2024-10-18 | Max Inferno | Secret Mode | Flashpoint |  | 3 | 76 | 77 |
 | [A Space for the Unbound](https://www.igdb.com/games/a-space-for-the-unbound) |  | EUR-ES | 2024-05-10 | Mojiken Studio | Tesura Games | Tesura Games |  | 10 | 85 | 85 |
 | [Aaero](https://www.igdb.com/games/aaero-complete-edition) | Complete Edition | RF | 2022-04-08 | Mad Fellows | Strictly Limited Games | Strictly Limited Games |  | 3 | 80 | 84 |
-| [Abathor](https://www.igdb.com/games/abathor) | Collector's Edition | EUR-ES | 2024-09-27 | Pow Pixel Games | JanduSoft | Tesura Games |  | 8 | 78 | 78 |
-| [Absolum](https://www.igdb.com/games/absolum) |  | EUR-ES | 2025-10-17 | Dotemu<br>Guard Crush Games<br>Supamonks | Silver Lining Interactive | Tesura Games |  | 30 | 90 | 86 |
+| [Abathor](https://www.igdb.com/games/abathor) | Collector's Edition | EUR | 2024-09-27 | Pow Pixel Games | JanduSoft | Tesura Games<br>España: Tesura Games |  | 8 | 78 | 78 |
+| [Absolum](https://www.igdb.com/games/absolum) |  | EUR | 2025-10-17 | Dotemu<br>Guard Crush Games<br>Supamonks | Silver Lining Interactive | España: Tesura Games |  | 30 | 90 | 86 |
 | **Ace Attorney Investigations Collection** |  | USA | 2024-09-06 |  | Capcom | Capcom |  |  | 85 | 84 |
 | ↳ [Ace Attorney Investigations 2: Prosecutor's Gambit](https://www.igdb.com/games/ace-attorney-investigations-2-prosecutors-gambit) _(remaster)_ |  |  |  | Capcom |  |  |  | 35 | N/D | N/D |
 | ↳ [Ace Attorney Investigations: Miles Edgeworth](https://www.igdb.com/games/ace-attorney-investigations-miles-edgeworth--2) _(remaster)_ |  |  |  | Capcom |  |  |  | 22.5 | 78 (DS) | N/D |
@@ -30,13 +30,13 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | [Aeterna Noctis](https://www.igdb.com/games/aeterna-noctis) |  | EUR-ES | 2022-11-04 | Aeternum Game Studios | Selecta Play | Selecta Play |  | 32 | 67 | 72 |
 | [Afterimage](https://www.igdb.com/games/afterimage) | Deluxe Edition | EUR-ES | 2023-04-25 | Aurogon Shanghai | Maximum Games | Tesura Games |  | 25 | 64 | 67 |
 | [Aggelos](https://www.igdb.com/games/aggelos) |  | EUR-ES | 2019-09-20 | Storybird Games | PQube | Meridiem Games |  | 9 | 79 | 74 |
-| [Aggelos 2](https://www.igdb.com/games/aggelos-2) |  | EUR | 2026-08-27 | Wonderboy Bobi | PQube | Meridiem Games |  | 11 | 78 | 75 |
+| [Aggelos 2](https://www.igdb.com/games/aggelos-2) |  | EUR | 2026-08-27 | Wonderboy Bobi | PQube | España: Meridiem Games |  | 11 | 78 | 75 |
 | [AK-Xolotl](https://www.igdb.com/games/ak-xolotl) |  | EUR-ES | 2024-03-31 | 2Awesome Studio | Playstack | Tesura Games |  | 7 | 75 | 69 |
 | [Alex Kidd in Miracle World DX](https://www.igdb.com/games/alex-kidd-in-miracle-world-dx) _(remake)_ |  | EUR-ES | 2021-06-22 | Jankenteam | Merge Games | Tesura Games |  | 3 | 65 | 64 |
 | **Alwa's Collection** |  | EUR | 2021-12-17 |  | Clear River Games | Game Outlet Europe |  |  | N/D | N/D |
 | ↳ [Alwa's Awakening](https://www.igdb.com/games/alwas-awakening) |  |  |  | Elden Pixels |  |  |  | 10 | 75 | 72 |
 | ↳ [Alwa's Legacy](https://www.igdb.com/games/alwas-legacy) |  |  |  | Elden Pixels |  |  |  | 14 | 80 | 78 |
-| [American Arcadia](https://www.igdb.com/games/american-arcadia) |  | EUR | 2026-10-09 | Out of the Blue Games | Tesura Games | Tesura Games |  | 7 | 70 (tbd) | 79 |
+| [American Arcadia](https://www.igdb.com/games/american-arcadia) |  | EUR | 2026-10-09 | Out of the Blue Games | Tesura Games | Tesura Games<br>España: Tesura Games |  | 7 | 70 (tbd) | 79 |
 | [Animal Crossing: New Horizons](https://www.igdb.com/games/animal-crossing-new-horizons) |  | EUR-ES | 2020-03-20 | Nintendo EPD | Nintendo | Nintendo Ibérica |  | 100 | 90 | 90 |
 | [Animal Well](https://www.igdb.com/games/animal-well) |  | RF | N/D | Shared Memory | Limited Run Games | Limited Run Games |  | 7 | 90 | 89 |
 | [Another Code: Recollection](https://www.igdb.com/games/another-code-recollection) _(remake)_ |  | EUR-ES | 2024-01-19 | Arc System Works | Nintendo | Nintendo Ibérica |  | 17 | 73 | 74 |
@@ -66,7 +66,7 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | [Astronite](https://www.igdb.com/games/astronite) |  | EUR-ES | 2022-12-02 | Dume Games Studio | JanduSoft | Selecta Vision |  | 7 | 73 | 71 |
 | [Atari 50: The Anniversary Celebration](https://www.igdb.com/games/atari-50-the-anniversary-celebration) | Steelbook Edition | EUR | 2022-11-11 | Digital Eclipse | Atari | N/D |  | 9 | 89 | 86 |
 | [Atari 50: The Anniversary Celebration](https://www.igdb.com/games/atari-50-the-anniversary-celebration) | Steelbook Expandida | EUR-ES | 2024-11-08 | Digital Eclipse | Atari | Meridiem Games |  | 9 | 89 | 86 |
-| [Axiom Verge](https://www.igdb.com/games/axiom-verge) | Multiverse Edition | EUR-FR | 2018-01-26 | Thomas Happ Games | BadLand Games | N/D |  | 11 | 87 | 85 |
+| [Axiom Verge](https://www.igdb.com/games/axiom-verge) | Multiverse Edition | EUR | 2018-01-26 | Thomas Happ Games | BadLand Games | BadLand Games<br>España: BadLand Games |  | 11 | 87 | 85 |
 | [Axiom Verge 2](https://www.igdb.com/games/axiom-verge-2) | #123 | RF | N/D | Thomas Happ Games | Limited Run Games | Limited Run Games |  | 9 | 76 | 78 |
 | **Azure Striker Gunvolt Trilogy Enhanced** |  | JPN | 2025-07-24 |  | Inti Creates | Inti Creates |  |  | N/D | N/D |
 | ↳ [Azure Striker Gunvolt](https://www.igdb.com/games/azure-striker-gunvolt) _(port)_ |  |  |  | Inti Creates |  |  |  | 4 | 77 (3DS) | N/D |
@@ -94,7 +94,7 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | [Bayonetta 3](https://www.igdb.com/games/bayonetta-3) |  | EUR-ES | 2022-10-28 | PlatinumGames | Nintendo | Nintendo Ibérica |  | 19 | 86 | 85 |
 | [Bayonetta Origins: Cereza and the Lost Demon](https://www.igdb.com/games/bayonetta-origins-cereza-and-the-lost-demon) |  | EUR-ES | 2023-03-17 | PlatinumGames | Nintendo | Nintendo Ibérica |  | 18 | 80 | 81 |
 | [Bear & Breakfast](https://www.igdb.com/games/bear-and-breakfast) |  | EUR | 2023-09-05 | Gummy Cat | iam8bit<br>Skybound Games | Skybound Games |  | 26 | 72 | 75 |
-| [Berserk Boy](https://www.igdb.com/games/berserk-boy) |  | EUR-ES | 2025-05-09 | BerserkBoy Games | Red Art Games | Meridiem Games |  | 10 | 81 | 82 |
+| [Berserk Boy](https://www.igdb.com/games/berserk-boy) |  | EUR | 2025-05-09 | BerserkBoy Games | Red Art Games | Red Art Games<br>España: Meridiem Games |  | 10 | 81 | 82 |
 | [Beyond Good & Evil 20th Anniversary Edition](https://www.igdb.com/games/beyond-good-and-evil-20th-anniversary-edition) _(remaster)_ | #247 | RF | N/D | Ubisoft Montpellier | Limited Run Games | Limited Run Games |  | 12 | 79 | 80 |
 | [Big Brain Academy: Batalla de ingenio](https://www.igdb.com/games/big-brain-academy-brain-vs-brain) |  | EUR-ES | 2021-12-03 | Nintendo EPD<br>indieszero | Nintendo | Nintendo Ibérica |  | 6 | 73 | 73 |
 | [Black Future '88](https://www.igdb.com/games/black-future-88) |  | EUR-UK | 2020-02-14 | SuperScarySnakes | Good Shepherd Entertainment | N/D |  | 8 | 74 | 75 |
@@ -113,7 +113,7 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | [Boulder Dash: Ultimate Collection](https://www.igdb.com/games/boulder-dash-ultimate-collection) |  | EUR-UK | 2022-01-28 | BBG Entertainment | ININ Games | N/D |  | N/D | N/D | N/D |
 | [Brain Training del Dr. Kawashima para Nintendo Switch](https://www.igdb.com/games/dr-kawashimas-brain-training-for-nintendo-switch) |  | EUR-ES | 2020-01-03 | Nintendo EPD<br>indieszero | Nintendo | Nintendo Ibérica |  | 53 | 64 | 67 |
 | [Broforce](https://www.igdb.com/games/broforce) |  | EUR | 2024-02-23 | Free Lives | Devolver Digital | U&I Entertainment |  | 10 | 74 | 79 |
-| [Bubble Ghost Remake](https://www.igdb.com/games/bubble-ghost-remake) _(remake)_ |  | EUR-ES | 2025-03-27 | Nakama Game Studio | Selecta Play | Selecta Play |  | 11.5 | 74 | N/D |
+| [Bubble Ghost Remake](https://www.igdb.com/games/bubble-ghost-remake) _(remake)_ |  | EUR | 2025-03-27 | Nakama Game Studio | Selecta Play | Selecta Play<br>España: Selecta Play |  | 11.5 | 74 | N/D |
 | [BurgerTime Party!](https://www.igdb.com/games/burgertime-party) |  | USA | 2019-10-08 | G-Mode | XSEED Games | XSEED Games |  | 4 | 70 | 65 |
 
 ## C
@@ -177,9 +177,9 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | [Crime O'Clock](https://www.igdb.com/games/crime-oclock) |  | EUR-ES | 2023-06-30 | Bad Seed | Just For Games | Meridiem Games |  | 19 | 69 | 73 |
 | [Crisis Core: Final Fantasy VII – Reunion](https://www.igdb.com/games/crisis-core-final-fantasy-vii-reunion) _(remaster)_ |  | EUR-ES | 2022-12-13 | Square Enix<br>TOSE | Square Enix | PLAION |  | 21 | 77 | 80 |
 | [CrossCode](https://www.igdb.com/games/crosscode) |  | EUR | 2020-09-15 | Radical Fish Games | ININ Games | ININ Games |  | 55 | 82 | 84 |
-| [Crown Trick](https://www.igdb.com/games/crown-trick) | Special Edition | EUR-ES | 2021-12-10 | NEXT Studios | Team17<br>Selecta Play | Selecta Vision |  | 27 | 80 | 81 |
+| [Crown Trick](https://www.igdb.com/games/crown-trick) | Special Edition | EUR | 2021-12-10 | NEXT Studios | Team17<br>Selecta Play | Selecta Vision<br>España: Selecta Vision | DLC | 27 | 80 | 81 |
 | [Cruis'n Blast](https://www.igdb.com/games/cruisn-blast--1) _(port)_ |  | EUR | 2021-09-14 | Raw Thrills | GameMill Entertainment<br>Maximum Games | Maximum Games |  | 5 | 70 | 72 |
-| [Crypt Custodian](https://www.igdb.com/games/crypt-custodian) |  | EUR-ES | 2025-08-29 | Kyle Thompson | Curveball Games<br>Top Hat Studios | Meridiem Games |  | 12 | 83 | 83 |
+| [Crypt Custodian](https://www.igdb.com/games/crypt-custodian) |  | EUR | 2025-08-29 | Kyle Thompson | Curveball Games<br>Top Hat Studios | Curveball Games<br>España: Meridiem Games |  | 12 | 83 | 83 |
 | [Crypt of the NecroDancer](https://www.igdb.com/games/crypt-of-the-necrodancer) |  | EUR | 2021-04-09 | Brace Yourself Games | Brace Yourself Games | N/D |  | 20.5 | 86 | 87 |
 | [Cult of the Lamb](https://www.igdb.com/games/cult-of-the-lamb) |  | EUR-ES | 2023-04-14 | Massive Monster | Devolver Digital | Meridiem Games |  | 20 | 79 | 84 |
 | [Cuphead](https://www.igdb.com/games/cuphead) |  | EUR-ES | 2022-12-06 | Studio MDHR | Studio MDHR<br>Skybound Games | Meridiem Games |  | 16 | 87 | 88 |
@@ -211,21 +211,21 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | [Doki Doki Literature Club Plus!](https://www.igdb.com/games/doki-doki-literature-club-plus) _(versión ampliada)_ |  | EUR-ES | 2021-11-12 | Team Salvato | Serenity Forge | Meridiem Games |  | 8 | 85 | 87 |
 | [Donkey Kong Country Returns HD](https://www.igdb.com/games/donkey-kong-country-returns-hd) _(remaster)_ |  | EUR-ES | 2025-01-16 | Forever Entertainment<br>Retro Studios | Nintendo | Nintendo Ibérica |  | 20 | 77 | 77 |
 | [Donkey Kong Country: Tropical Freeze](https://www.igdb.com/games/donkey-kong-country-tropical-freeze--1) _(port)_ |  | EUR-ES | 2018-05-04 | Retro Studios | Nintendo | Nintendo Ibérica |  | 20 | 86 | 84 |
-| [Donut Dodo](https://www.igdb.com/games/donut-dodo) |  | EUR-ES | 2024-04-26 | Pixel Games | Pix'n Love Games | Tesura Games |  | 3 | 79 | 76 |
+| [Donut Dodo](https://www.igdb.com/games/donut-dodo) |  | EUR | 2024-04-26 | Pixel Games | Pix'n Love Games | España: Tesura Games |  | 3 | 79 | 76 |
 | [Dordogne](https://www.igdb.com/games/dordogne) |  | EUR-ES | 2024-09-20 | Un Je Ne Sais Quoi<br>Umanimation | Pix'n Love Games | Tesura Games |  | 5 | 74 | 77 |
 | [Dredge](https://www.igdb.com/games/dredge) | Deluxe Edition | EUR-UK | 2023-03-30 | Black Salt Games | Team17<br>Fireshine Games | Fireshine Games |  | 15 | 84 | 82 |
-| [Dunjungle](https://www.igdb.com/games/dunjungle) | Premium Edition | EUR-ES | 2025-12-11 | Patapez Interactive | Astrolabe Games<br>Meridiem Games | Meridiem Games |  | 10 | 81 | 82 |
+| [Dunjungle](https://www.igdb.com/games/dunjungle) | Premium Edition | EUR | 2025-12-11 | Patapez Interactive | Astrolabe Games<br>Meridiem Games | Meridiem Games<br>España: Meridiem Games |  | 10 | 81 | 82 |
 
 ## E
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Descarga | Horas | MC | OC |
 |---|---|---|---|---|---|---|---|--:|--:|--:|
 | [Eastward](https://www.igdb.com/games/eastward) |  | EUR-ES | 2022-05-24 | Pixpil | iam8bit<br>Skybound Games | Meridiem Games |  | 25 | 78 | 80 |
-| [Eden Genesis](https://www.igdb.com/games/eden-genesis) |  | EUR | 2026-07-31 | Aeternum Game Studios | Tesura Games | Tesura Games |  | 5.5 | 80 (tbd) | 71 |
+| [Eden Genesis](https://www.igdb.com/games/eden-genesis) |  | EUR | 2026-07-31 | Aeternum Game Studios | Tesura Games | Tesura Games<br>España: Tesura Games |  | 5.5 | 80 (tbd) | 71 |
 | [Effie](https://www.igdb.com/games/effie) | Galand's Edition | EUR-ES | 2021-10-01 | Inverge Studios | Klabater<br>Meridiem Games | Meridiem Games |  | 6 | 70 | 69 |
 | [Elderand](https://www.igdb.com/games/elderand) |  | EUR-ES | 2023-09-08 | Mantra<br>Sinergia Games | Graffiti Games | Meridiem Games |  | 10 | 70 | 70 |
-| [Elementallis](https://www.igdb.com/games/elementallis) |  | EUR | 2026-10-30 | AnKae Games | Top Hat Studios<br>Tesura Games | Tesura Games |  | 19.5 | 85 | 86 |
-| [Elsie](https://www.igdb.com/games/elsie) | Magitek Edition | EUR-ES | 2025-07-10 | Knight Shift Games | Meridiem Games | Meridiem Games |  | 3 | 78 | 77 |
+| [Elementallis](https://www.igdb.com/games/elementallis) |  | EUR | 2026-10-30 | AnKae Games | Top Hat Studios<br>Tesura Games | Tesura Games<br>España: Tesura Games |  | 19.5 | 85 | 86 |
+| [Elsie](https://www.igdb.com/games/elsie) | Magitek Edition | EUR | 2025-07-10 | Knight Shift Games | Meridiem Games | Meridiem Games<br>España: Meridiem Games |  | 3 | 78 | 77 |
 | [Elypse](https://www.igdb.com/games/elypse) | First Edition | EUR | 2025-09-10 | Hot Chili Games | Pix'n Love Games | Pix'n Love Games |  | 5.5 | N/D | N/D |
 | [Emio – The Smiling Man: Famicom Detective Club](https://www.igdb.com/games/emio-the-smiling-man-famicom-detective-club--1) |  | EUR-UK | 2024-08-29 | Nintendo EPD<br>MAGES. | Nintendo | Nintendo UK |  | 15 | 74 | 76 |
 | [Ender Lilies: Quietus of the Knights](https://www.igdb.com/games/ender-lilies-quietus-of-the-knights) |  | USA | N/D | Adglobe<br>Live Wire | Limited Run Games | Limited Run Games |  | 20 | 84 | 85 |
@@ -244,7 +244,7 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Descarga | Horas | MC | OC |
 |---|---|---|---|---|---|---|---|--:|--:|--:|
 | [F.I.S.T.: Forged in Shadow Torch](https://www.igdb.com/games/f-dot-i-s-dot-t-forged-in-shadow-torch) | Limited Edition | EUR-ES | 2022-09-06 | TiGames | Microids | Meridiem Games |  | 12.5 | 79 | 80 |
-| [Fading Afternoon](https://www.igdb.com/games/fading-afternoon) | Uncensored | EUR-ES | 2025-07-25 | yeo | Tesura Games | Tesura Games |  | 25 | 77 | 83 |
+| [Fading Afternoon](https://www.igdb.com/games/fading-afternoon) | Uncensored | EUR | 2025-07-25 | yeo | Tesura Games | Tesura Games<br>España: Tesura Games |  | 25 | 77 | 83 |
 | **Final Fantasy I-VI Pixel Remaster Collection** | Anniversary Edition | EUR-ES | 2024-10-08 |  | Square Enix | PLAION |  |  | N/D | 83 |
 | ↳ [Final Fantasy I\*](https://www.igdb.com/games/final-fantasy) _(remaster)_ |  |  |  | Square Enix |  |  |  | 15.5 | 82 (tbd) | 83 |
 | ↳ [Final Fantasy II](https://www.igdb.com/games/final-fantasy-ii--3) _(remaster)_ |  |  |  | Square Enix |  |  |  | 20 | 65 (tbd) | 81 |
@@ -259,7 +259,7 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | **Final Fantasy X/X-2 HD Remaster** |  | EUR-ES | 2019-04-16 |  | Square Enix | Koch Media | Juegos |  | 85 | 83 |
 | ↳ [Final Fantasy X-2 HD Remaster](https://www.igdb.com/games/final-fantasy-x-2-hd-remaster) _(remaster)_ (descarga) |  |  |  | Square Enix<br>Virtuos |  |  |  | 29.5 | 85 (PS2) | N/D |
 | ↳ [Final Fantasy X HD Remaster](https://www.igdb.com/games/final-fantasy-x-hd-remaster) _(remaster)_ |  |  |  | Square Enix<br>Virtuos |  |  |  | 45.5 | 92 (PS2) | N/D |
-| [Final Vendetta](https://www.igdb.com/games/final-vendetta) | Collector's Edition | EUR-ES | 2022-06-23 | Bitmap Bureau | Numskull Games | Meridiem Games |  | 5 | 75 | 69 |
+| [Final Vendetta](https://www.igdb.com/games/final-vendetta) | Collector's Edition | EUR | 2022-06-23 | Bitmap Bureau | Numskull Games | Numskull Games<br>España: Meridiem Games |  | 5 | 75 | 69 |
 | [Flashback](https://www.igdb.com/games/flashback) _(remaster)_ | 25th Anniversary | EUR-ES | 2018-06-19 | Paul Cuisset<br>Microids | Microids | Meridiem Games |  | 6.5 | 77 | N/D |
 | [Front Mission 1st: Remake](https://www.igdb.com/games/front-mission-1st-remake) _(remake)_ | Limited Edition | EUR-ES | 2023-03-30 | MegaPixel Studio | Forever Entertainment<br>Microids | Meridiem Games |  | 50 | 69 | 69 |
 | [Fury Unleashed](https://www.igdb.com/games/fury-unleashed) | Bang!! Edition | EUR-ES | 2022-09-29 | Awesome Games Studio | Awesome Games Studio<br>Meridiem Games | Meridiem Games |  | 25 | 76 | 76 |
@@ -295,7 +295,7 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | [Hardcore Mecha](https://www.igdb.com/games/hardcore-mecha) |  | EUR | N/D | RocketPunch Games | Red Art Games | Red Art Games |  | 7.5 | 77 | 73 |
 | [Have a Nice Death](https://www.igdb.com/games/have-a-nice-death) |  | EUR-ES | 2023-12-07 | Magic Design Studios | Pix'n Love Games | Meridiem Games |  | 70 | 78 | 80 |
 | [Heaven's Vault](https://www.igdb.com/games/heavens-vault) | Limited Edition | RF | 2022-12-21 | inkle | Strictly Limited Games | Strictly Limited Games |  | 40 | 77 | 76 |
-| [Helvetii](https://www.igdb.com/games/helvetii) |  | EUR | N/D | Team KwaKwa | Red Art Games | Red Art Games |  | 20 | 77 | 70 |
+| [Helvetii](https://www.igdb.com/games/helvetii) |  | EUR | N/D | Team KwaKwa | Red Art Games | Red Art Games<br>España: Selecta Play [*] |  | 20 | 77 | 70 |
 | [Hidden Through Time: Definitive Edition](https://www.igdb.com/games/hidden-through-time-definitive-edition) |  | EUR-ES | 2022-11-10 | Rogueside | ININ Games | Tesura Games |  | 10 | 79 | 77 |
 | [Hoa](https://www.igdb.com/games/hoa) |  | EUR-ES | 2022-03-11 | Skrollcat Studio | PM Studios<br>Numskull Games | Meridiem Games |  | 3 | 68 | 72 |
 | [Hollow Knight](https://www.igdb.com/games/hollow-knight) |  | EUR | 2019-06-28 | Team Cherry | Fangamer | Fangamer |  | 80 | 90 | 90 |
@@ -306,7 +306,7 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | ↳ [Hotline Miami](https://www.igdb.com/games/hotline-miami) _(port)_ |  |  |  | Dennaton Games |  |  |  | 5.5 | 85 (PSVITA) | N/D |
 | ↳ [Hotline Miami 2: Wrong Number](https://www.igdb.com/games/hotline-miami-2-wrong-number) _(port)_ |  |  |  | Dennaton Games |  |  |  | 9 | 75 (PS4) | 74 (PS4) |
 | [Hotshot Racing](https://www.igdb.com/games/hotshot-racing) |  | EUR | 2021-03-26 | Lucky Mountain Games<br>Sumo Nottingham | Curve Digital<br>Merge Games | Just For Games |  | 25 | 74 | 75 |
-| [Hundred Days: Wine Making Simulator](https://www.igdb.com/games/hundred-days) |  | EUR-ES | 2025-09-12 | Broken Arms Games | Broken Arms Games<br>Meridiem Games | Meridiem Games |  | 5 | 82 (tbd) | 72 |
+| [Hundred Days: Wine Making Simulator](https://www.igdb.com/games/hundred-days) |  | EUR | 2025-09-12 | Broken Arms Games | Broken Arms Games<br>Meridiem Games | Meridiem Games<br>España: Meridiem Games |  | 5 | 82 (tbd) | 72 |
 | [Huntdown](https://www.igdb.com/games/huntdown) |  | EUR | 2021-10-29 | Easy Trigger Games | Clear River Games<br>Coffee Stain Publishing | Game Outlet Europe |  | 25 | 86 | 85 |
 | [Hyrule Warriors: Age of Calamity](https://www.igdb.com/games/hyrule-warriors-age-of-calamity) |  | EUR-ES | 2020-11-20 | Omega Force | Nintendo | Nintendo Ibérica |  | 80 | 78 | 79 |
 | [Hyrule Warriors: Definitive Edition](https://www.igdb.com/games/hyrule-warriors-definitive-edition) _(versión ampliada)_ |  | EUR-ES | 2018-05-18 | Omega Force<br>Team Ninja | Nintendo | Nintendo Ibérica |  | 80 | 78 | 79 |
@@ -343,7 +343,7 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | ↳ [Klonoa 2: Lunatea's Veil](https://www.igdb.com/games/klonoa-2-lunateas-veil) _(remaster)_ |  |  |  | Namco<br>Monkey Craft |  |  |  | 6.5 | 91 (PS2) | N/D |
 | ↳ [Klonoa: Door to Phantomile](https://www.igdb.com/games/klonoa-door-to-phantomile--2) _(remaster)_ |  |  |  | Namco<br>Monkey Craft |  |  |  | 4.5 | N/D | N/D |
 | [Koa and the Five Pirates of Mara](https://www.igdb.com/games/koa-and-the-five-pirates-of-mara) |  | EUR-ES | 2023-09-29 | Chibig<br>Talpa Games<br>Undercoders | Tesura Games | Tesura Games |  | 8 | 73 | 74 |
-| [Kusan: City of Wolves](https://www.igdb.com/games/kusan-city-of-wolves) |  | EUR | 2026-07-30 | CIRCLEfromDOT | PQube | Meridiem Games |  | 10 | 72 | 78 |
+| [Kusan: City of Wolves](https://www.igdb.com/games/kusan-city-of-wolves) |  | EUR | 2026-07-30 | CIRCLEfromDOT | PQube | España: Meridiem Games |  | 10 | 72 | 78 |
 
 ## L
 
@@ -357,15 +357,15 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | [Layton's Mystery Journey: Katrielle and the Millionaires' Conspiracy – Deluxe Edition](https://www.igdb.com/games/laytons-mystery-journey-katrielle-and-the-millionaires-conspiracy-deluxe-edition) _(versión ampliada)_ |  | EUR-DE | 2019-11-08 | LEVEL-5 | Nintendo | Nintendo Deutschland |  | 40 | 73 | 72 |
 | [Linn: Path of Orchards](https://www.igdb.com/games/linn-path-of-orchards) |  | EUR | N/D | Fanoos Games | CarbonFire Studio<br>Red Art Games | Red Art Games |  | 1 | 60 (tbd) | N/D |
 | [Live A Live](https://www.igdb.com/games/live-a-live--1) _(remake)_ |  | EUR-ES | 2022-07-22 | Square Enix<br>Historia | Nintendo | Nintendo Ibérica |  | 32 | 81 | 82 |
-| [Llamasoft: The Jeff Minter Story](https://www.igdb.com/games/llamasoft-the-jeff-minter-story) |  | EUR | 2025-04-04 | Digital Eclipse | Clear River Games | Game Outlet Europe |  | 4 | 83 | 81 |
+| [Llamasoft: The Jeff Minter Story](https://www.igdb.com/games/llamasoft-the-jeff-minter-story) |  | EUR | 2025-04-04 | Digital Eclipse | Clear River Games | Game Outlet Europe<br>España: Meridiem Games [*] |  | 4 | 83 | 81 |
 | [Loop Hero](https://www.igdb.com/games/loop-hero) |  | EUR | 2023-08-25 | Four Quarters | Devolver Digital | U&I Entertainment |  | 50 | 83 | 84 |
-| [Lost Ruins](https://www.igdb.com/games/lost-ruins) |  | EUR-ES | 2025-04-25 | Altari Games | DANGEN Entertainment<br>Red Art Games | Meridiem Games |  | 20 | 76 | 62 |
+| [Lost Ruins](https://www.igdb.com/games/lost-ruins) |  | EUR | 2025-04-25 | Altari Games | DANGEN Entertainment<br>Red Art Games | Red Art Games<br>España: Meridiem Games |  | 20 | 76 | 62 |
 | [Luck Be a Landlord](https://www.igdb.com/games/luck-be-a-landlord) |  | EUR | 2025-09-05 | TrampolineTales | Fangamer | Fangamer |  | 30 | 80 | 72 |
 | [Luigi's Mansion 2 HD](https://www.igdb.com/games/luigis-mansion-2-hd) _(remaster)_ |  | EUR-ES | 2024-06-27 | Tantalus Media | Nintendo | Nintendo Ibérica |  | 30 | 77 | 78 |
 | [Luigi's Mansion 3](https://www.igdb.com/games/luigis-mansion-3) |  | EUR-ES | 2019-10-31 | Next Level Games | Nintendo | Nintendo Ibérica |  | 25 | 86 | 85 |
 | [Lumines Remastered](https://www.igdb.com/games/lumines-remastered) _(remaster)_ | #27 | RF | 2019-08-27 | Resonair | Enhance Games<br>Limited Run Games | Limited Run Games |  | 25 | 83 | 83 |
 | [Lumo](https://www.igdb.com/games/lumo) |  | EUR | 2017-11-24 | Triple Eh?<br>Just Add Water | Rising Star Games | Rising Star Games |  | 10 | 77 | 75 |
-| [Lumo 2](https://www.igdb.com/games/lumo-2) |  | EUR-ES | 2025-10-17 | Triple Eh? | Numskull Games | Selecta Vision |  | 10 | 67 | 73 |
+| [Lumo 2](https://www.igdb.com/games/lumo-2) |  | EUR | 2025-10-17 | Triple Eh? | Numskull Games | España: Selecta Vision |  | 10 | 67 | 73 |
 | [Lumote: The Mastermote Chronicles](https://www.igdb.com/games/lumote-the-mastermote-chronicles) |  | EUR-UK | 2022-04-21 | Luminawesome Games | Wired Productions | N/D |  | 7 | 81 | 72 |
 | [Lunar Lander Beyond](https://www.igdb.com/games/lunar-lander-beyond) |  | EUR-ES | 2024-04-26 | Dreams Uncorporated | Atari | Meridiem Games |  | 6 | 64 | 74 |
 
@@ -381,6 +381,7 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | [Mario + Rabbids: Kingdom Battle](https://www.igdb.com/games/mario-plus-rabbids-kingdom-battle) |  | EUR-ES | 2017-08-29 | Ubisoft Milan<br>Ubisoft Paris | Ubisoft | Ubisoft Spain |  | 45 | 85 | 85 |
 | [Mario + Rabbids: Sparks of Hope](https://www.igdb.com/games/mario-plus-rabbids-sparks-of-hope) |  | EUR-ES | 2022-10-20 | Ubisoft Milan<br>Ubisoft Paris | Ubisoft | Ubisoft Spain |  | 40 | 85 | 86 |
 | [Mario Strikers: Battle League Football](https://www.igdb.com/games/mario-strikers-battle-league) |  | EUR-ES | 2022-06-10 | Next Level Games | Nintendo | Nintendo Ibérica |  | 15 | 73 | 73 |
+| [Mario Tennis Aces](https://www.igdb.com/games/mario-tennis-aces) |  | EUR-ES | 2018-06-22 | Camelot Software Planning | Nintendo | Nintendo Ibérica | Actualización; Funciones en línea |  |  |  |
 | [Mario vs. Donkey Kong](https://www.igdb.com/games/mario-vs-donkey-kong--1) _(remake)_ |  | EUR-ES | 2024-02-16 | Nintendo Software Technology | Nintendo | Nintendo Ibérica |  | 15 | 76 | 77 |
 | [Marsupilami: Hoobadventure](https://www.igdb.com/games/marsupilami-hoobadventure) |  | USA | 2021-11-16 | Ocellus Studio | Microids | N/D |  | 10 | 68 | 74 |
 | [Marvel Cosmic Invasion](https://www.igdb.com/games/marvel-cosmic-invasion) |  | EUR-ES | 2026-04-17 | Tribute Games | Dotemu | Meridiem Games |  | 4.5 | 80 (tbd) | 83 |
@@ -452,7 +453,7 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | [Ni no Kuni II: Revenant Kingdom](https://www.igdb.com/games/ni-no-kuni-ii-revenant-kingdom--1) _(port)_ | Prince's Edition | EUR-ES | 2021-09-17 | LEVEL-5 | Bandai Namco Entertainment | Bandai Namco Entertainment Ibérica |  | 39.5 | 81 | 83 |
 | [Ni no Kuni: La ira de la Bruja Blanca](https://www.igdb.com/games/ni-no-kuni-wrath-of-the-white-witch-remastered) _(remaster)_ |  | EUR-ES | 2019-09-20 | LEVEL-5<br>Engine Software | Bandai Namco Entertainment | Bandai Namco Entertainment Ibérica |  | 80 | 82 | 86 |
 | [NieR:Automata The End of YoRHa Edition](https://www.igdb.com/games/nier-automata-the-end-of-yorha-edition) _(port)_ |  | EUR-ES | 2022-10-06 | PlatinumGames<br>Virtuos | Square Enix | PLAION |  | 21.5 | 89 | 88 |
-| [Nikoderiko: The Magical World Director's Cut](https://www.igdb.com/games/nikoderiko-the-magical-world) |  | EUR-ES | 2025-08-22 | VEA Games | Knights Peak | Meridiem Games |  | 15 | 82 | 88 |
+| [Nikoderiko: The Magical World Director's Cut](https://www.igdb.com/games/nikoderiko-the-magical-world) |  | EUR | 2025-08-22 | VEA Games | Knights Peak | España: Meridiem Games | Actualización | 15 | 82 | 88 |
 | [Nine Sols](https://www.igdb.com/games/nine-sols) |  | EUR | 2026-04-24 | Red Candle Games | Fangamer | Fangamer |  | 30 | 86 | 86 |
 | **Ninja Gaiden: Master Collection** |  | ASIA | 2021-06-10 |  | Koei Tecmo | Koei Tecmo |  |  | 73 | 72 |
 | ↳ [Ninja Gaiden 3: Razor's Edge](https://www.igdb.com/games/ninja-gaiden-3-razor-s-edge) _(versión ampliada)_ |  |  |  | Team Ninja |  |  |  | 8 | 69 (WIIU) | N/D |
@@ -462,7 +463,7 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | [Nintendo Switch Sports](https://www.igdb.com/games/nintendo-switch-sports) |  | EUR-ES | 2022-04-29 | Nintendo EPD | Nintendo | Nintendo Ibérica |  | 15 | 72 | 70 |
 | [Nintendo World Championships: NES Edition](https://www.igdb.com/games/nintendo-world-championships-nes-edition) |  | EUR-UK | 2024-07-18 | Nintendo EPD<br>indieszero | Nintendo | Nintendo UK |  | 12 | 73 | 71 |
 | [Nocturnal](https://www.igdb.com/games/nocturnal) |  | EUR-ES | 2024-07-12 | Sunnyside Games | Pix'n Love Games | Meridiem Games |  | 5 | 81 | 76 |
-| [Nuclear Blaze](https://www.igdb.com/games/nuclear-blaze) |  | EUR | N/D | Deepnight Games | Red Art Games | Red Art Games |  | 5 | 80 | 77 |
+| [Nuclear Blaze](https://www.igdb.com/games/nuclear-blaze) |  | EUR | N/D | Deepnight Games | Red Art Games | Red Art Games<br>España: Selecta Play [*] |  | 5 | 80 | 77 |
 
 ## O
 
@@ -478,10 +479,10 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | [OFF](https://www.igdb.com/games/off--1) _(versión ampliada)_ |  | USA | 2026-03-27 | Mortis Ghost<br>Fangamer | Fangamer | Fangamer |  | 10 | 83 | 79 |
 | [Ōkami HD](https://www.igdb.com/games/okami-hd) _(remaster)_ |  | JPN | 2018-08-09 | Clover Studio<br>Capcom | Capcom | Capcom |  | 50 | 89 | 87 |
 | [Okinawa Rush](https://www.igdb.com/games/okinawa-rush) |  | EUR | 2021-10-29 | Sokaikan Ltd. | PixelHeart<br>Just For Games | Just For Games |  | 10 | 81 | 82 |
-| [Old School Rally](https://www.igdb.com/games/old-school-rally) | Special Edition | EUR-ES | 2025-12-04 | Frozen Lake Games | Astrolabe Games<br>Meridiem Games | Meridiem Games |  | 20 | 77 | 75 |
+| [Old School Rally](https://www.igdb.com/games/old-school-rally) | Special Edition | EUR | 2025-12-04 | Frozen Lake Games | Astrolabe Games<br>Meridiem Games | Meridiem Games<br>España: Meridiem Games |  | 20 | 77 | 75 |
 | [OmegaBot](https://www.igdb.com/games/omegabot) |  | EUR-ES | 2023-05-12 | Simon Carny | Red Art Games | Red Art Games |  | 6 | 63 | 67 |
 | [Once Upon a KATAMARI](https://www.igdb.com/games/once-upon-a-katamari--1) |  | EUR-ES | 2025-10-24 | RENGAME | Bandai Namco Entertainment | Bandai Namco Entertainment Ibérica |  | 20 | 79 | 81 |
-| **Operation Night Strikers** |  | EUR-ES | 2026-01-23 |  | Clear River Games | Game Outlet Europe |  |  | 83 | N/D |
+| **Operation Night Strikers** | Assault Edition | EUR | 2026-01-23 |  | Clear River Games | Game Outlet Europe |  |  | 83 | N/D |
 | ↳ [Night Striker\*](https://www.igdb.com/games/night-striker) _(port)_ |  |  |  | M2<br>Taito |  |  |  | 0.5 | N/D | N/D |
 | ↳ [Operation Thunderbolt\*](https://www.igdb.com/games/operation-thunderbolt) _(port)_ |  |  |  | M2<br>Taito |  |  |  | 0.5 | N/D | N/D |
 | ↳ [Operation Wolf\*](https://www.igdb.com/games/operation-wolf) _(port)_ |  |  |  | M2<br>Taito |  |  |  | 0.5 | N/D | N/D |
@@ -572,7 +573,7 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | [Sea of Stars](https://www.igdb.com/games/sea-of-stars) |  | EUR-ES | 2024-05-10 | Sabotage Studio | iam8bit | Meridiem Games |  | 40 | 90 | 89 |
 | [Selfloss](https://www.igdb.com/games/selfloss) |  | EUR-ES | 2024-09-12 | Goodwin Games | Merge Games | Tesura Games |  | 8 | 73 | 64 |
 | [Severed Steel](https://www.igdb.com/games/severed-steel) |  | EUR-ES | 2022-09-23 | Greylock Studio | Digerati<br>Merge Games | Tesura Games |  | 15 | 76 | 79 |
-| [Shadow Labyrinth](https://www.igdb.com/games/shadow-labyrinth--1) |  | EUR-ES | 2025-07-18 | Bandai Namco Studios | Bandai Namco Entertainment | Bandai Namco Entertainment Ibérica |  | 35 | 73 | 70 |
+| [Shadow Labyrinth](https://www.igdb.com/games/shadow-labyrinth--1) |  | EUR | 2025-07-18 | Bandai Namco Studios | Bandai Namco Entertainment | Bandai Namco Entertainment Europe<br>España: Bandai Namco Entertainment Ibérica |  | 35 | 73 | 70 |
 | [Shadow of the Ninja - Reborn](https://www.igdb.com/games/shadow-of-the-ninja-reborn) _(remake)_ |  | EUR-ES | 2024-08-29 | Tengo Project | NatsumeAtari<br>ININ Games | Meridiem Games |  | 12 | 79 | 78 |
 | [Shantae](https://www.igdb.com/games/shantae--1) _(port)_ | #83 | RF | 2021-04-22 | WayForward | Limited Run Games | Limited Run Games |  | 12 | 74 | 71 |
 | [Shantae Advance: Risky Revolution](https://www.igdb.com/games/shantae-advance-risky-revolution--1) _(remaster)_ |  | RF | N/D | WayForward | Limited Run Games | Limited Run Games |  | 10 | 74 | 76 |
@@ -587,12 +588,12 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | [Signalis](https://www.igdb.com/games/signalis) |  | EUR-ES | 2023-03-17 | rose-engine | Humble Games | Meridiem Games |  | 15 | 84 | 82 |
 | [Silt](https://www.igdb.com/games/silt) |  | EUR-ES | 2025-02-28 | Spiral Circus Games | Fireshine Games<br>Pix'n Love Games | Tesura Games |  | 5 | 72 | 73 |
 | [Sir Lovelot](https://www.igdb.com/games/sir-lovelot) |  | EUR | N/D | pixel.lu | Red Art Games | Red Art Games |  | 5 | 66 | 67 |
-| [Slay the Princess – The Pristine Cut](https://www.igdb.com/games/slay-the-princess-the-pristine-cut) _(versión ampliada)_ |  | EUR-ES | 2025-08-22 | Black Tabby Games | Serenity Forge<br>Tesura Games | Tesura Games |  | 15 | 91 | 89 |
+| [Slay the Princess – The Pristine Cut](https://www.igdb.com/games/slay-the-princess-the-pristine-cut) _(versión ampliada)_ |  | EUR | 2025-08-22 | Black Tabby Games | Serenity Forge<br>Tesura Games | Tesura Games<br>España: Tesura Games |  | 15 | 91 | 89 |
 | [Smelter](https://www.igdb.com/games/smelter) |  | EUR-ES | 2022-10-07 | X PLUS | DANGEN Entertainment<br>Red Art Games<br>Selecta Play | Selecta Vision |  | 15 | 75 | 70 |
 | [Snow Bros. 2 Special](https://www.igdb.com/games/snow-bros-2-special--1) _(remaster)_ |  | EUR-ES | 2025-04-10 | CRT Games | Gravity<br>Clear River Games | Meridiem Games |  | 5 | 58 | 65 |
 | [Snow Bros. Nick & Tom Special](https://www.igdb.com/games/snow-bros-dot-nick-and-tom-special) _(versión ampliada)_ |  | EUR | 2022-05-19 | CRT Games | Clear River Games | Game Outlet Europe |  | 1.5 | 60 | 57 |
 | [Souldiers](https://www.igdb.com/games/souldiers) |  | EUR-UK | 2023-02-24 | Retro Forge | Pix'n Love Games<br>Just For Games | Just For Games |  | 40 | 72 | 76 |
-| [Space Invaders Forever](https://www.igdb.com/games/space-invaders-forever) | Special Edition | EUR-ES | 2021-02-11 | Taito | ININ Games | Tesura Games |  | 80 | 65 | 66 |
+| [Space Invaders Forever](https://www.igdb.com/games/space-invaders-forever) | Special Edition | EUR | 2021-02-11 | Taito | ININ Games | España: Tesura Games |  | 80 | 65 | 66 |
 | [Spinch](https://www.igdb.com/games/spinch) |  | USA | N/D | Queen Bee Games | Akupara Games<br>iam8bit | iam8bit |  | 10 | 69 | 70 |
 | [Spiritfall](https://www.igdb.com/games/spiritfall) | #140 | RF | 2025-09-25 | Gentle Giant | Super Rare Games | Super Rare Games |  | 15 | 90 | 89 |
 | [Spiritfarer](https://www.igdb.com/games/spiritfarer) |  | USA | 2021-07-27 | Thunder Lotus Games | Thunder Lotus Games<br>iam8bit<br>Skybound Games | Skybound Games |  | 35 | 84 | 85 |
@@ -651,10 +652,10 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 |---|---|---|---|---|---|---|---|--:|--:|--:|
 | [Tactics Ogre: Reborn](https://www.igdb.com/games/tactics-ogre-reborn) _(remaster)_ |  | EUR-UK | 2022-11-11 | Square Enix | Square Enix | Square Enix |  | 120 | 84 | 84 |
 | [Teenage Mutant Ninja Turtles: Shredder's Revenge](https://www.igdb.com/games/teenage-mutant-ninja-turtles-shredders-revenge) |  | EUR-ES | 2022-07-29 | Tribute Games | Dotemu<br>Merge Games | Tesura Games |  | 5 | 87 | 87 |
-| [Terminator 2D: NO FATE](https://www.igdb.com/games/terminator-2d-no-fate) | Day One Edition | EUR-ES | 2025-12-12 | Bitmap Bureau | Reef Entertainment | Meridiem Games |  | 3 | 68 | 75 |
+| [Terminator 2D: NO FATE](https://www.igdb.com/games/terminator-2d-no-fate) | Day One Edition | EUR | 2025-12-12 | Bitmap Bureau | Reef Entertainment | Reef Entertainment<br>España: Meridiem Games |  | 3 | 68 | 75 |
 | [Terracotta](https://www.igdb.com/games/terracotta) |  | EUR-ES | 2024-11-29 | Appnormals Team | Tesura Games | Tesura Games |  | 6.5 | N/D | N/D |
 | [Teslagrad](https://www.igdb.com/games/teslagrad) |  | EUR | 2019-09-27 | Rain Games | SOEDESCO | SOEDESCO |  | 7 / 8 | 79 / 81 | 79 / 81 |
-| **Teslagrad Power Pack** |  | EUR-ES | 2025-09-26 |  | Tesura Games | Tesura Games |  |  | N/D | N/D |
+| **Teslagrad Power Pack** |  | EUR | 2025-09-26 |  | Tesura Games | Tesura Games<br>España: Tesura Games |  |  | N/D | N/D |
 | ↳ [Teslagrad](https://www.igdb.com/games/teslagrad) |  |  |  | Rain Games |  |  |  | 7 / 8 | 79 / 81 | 79 / 81 |
 | ↳ [Teslagrad II](https://www.igdb.com/games/teslagrad-2) |  |  |  | Rain Games |  |  |  | 8 | 69 | 72 |
 | [Tetris 99](https://www.igdb.com/games/tetris-99) |  | EUR-ES | 2019-09-20 | Arika | Nintendo | Nintendo Ibérica |  | 40 | 83 | 83 |
@@ -677,7 +678,7 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | ↳ [Gato Roboto](https://www.igdb.com/games/gato-roboto) |  |  |  | Doinksoft |  |  |  | 3.5 | 72 | 75 |
 | ↳ [Gunbrella](https://www.igdb.com/games/gunbrella) |  |  |  | Doinksoft |  |  |  | 5.5 | 78 | 80 |
 | [The First Tree](https://www.igdb.com/games/the-first-tree) |  | RF | 2022-04-08 | David Wehle | David Wehle<br>Strictly Limited Games | Strictly Limited Games |  | 3 | 81 | 80 |
-| **The Friends of Ringo Ishikawa & Arrest of a Stone Buddha** |  | ASIA | 2021-01-28 |  | CIRCLE Entertainment<br>Flyhigh Works | N/D |  |  | N/D | N/D |
+| **The Friends of Ringo Ishikawa & Arrest of a Stone Buddha** |  | JPN | 2021-01-28 |  | CIRCLE Entertainment<br>Flyhigh Works | N/D |  |  | N/D | N/D |
 | ↳ [Arrest of a Stone Buddha](https://www.igdb.com/games/arrest-of-a-stone-buddha) |  |  |  | yeo |  |  |  | 3 | 64 | N/D |
 | ↳ [The Friends of Ringo Ishikawa](https://www.igdb.com/games/the-friends-of-ringo-ishikawa) |  |  |  | yeo |  |  |  | 7.5 | 64 | 62 |
 | **The Great Ace Attorney Chronicles** |  | USA | 2021-07-27 |  | Capcom | Capcom |  |  | 86 | 85 |
@@ -692,7 +693,7 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | [The Legend of Zelda: Link's Awakening](https://www.igdb.com/games/the-legend-of-zelda-links-awakening--1) _(remake)_ |  | EUR-ES | 2019-09-20 | Grezzo | Nintendo | Nintendo Ibérica |  | 20 | 87 | 87 |
 | [The Legend of Zelda: Skyward Sword HD](https://www.igdb.com/games/the-legend-of-zelda-skyward-sword-hd) _(remaster)_ |  | EUR-ES | 2021-07-16 | Nintendo EPD<br>Tantalus Media | Nintendo | Nintendo Ibérica |  | 40 | 81 | 82 |
 | [The Legend of Zelda: Tears of the Kingdom](https://www.igdb.com/games/the-legend-of-zelda-tears-of-the-kingdom) |  | EUR-ES | 2023-05-12 | Nintendo EPD | Nintendo | Nintendo Ibérica |  | 150 | 96 | 95 |
-| [The Making of Karateka](https://www.igdb.com/games/the-making-of-karateka) |  | EUR | 2025-03-31 | Digital Eclipse | Clear River Games | Game Outlet Europe |  | 5 | 84 | 85 |
+| [The Making of Karateka](https://www.igdb.com/games/the-making-of-karateka) |  | EUR | 2025-03-31 | Digital Eclipse | Clear River Games | Game Outlet Europe<br>España: Meridiem Games [*] |  | 5 | 84 | 85 |
 | [The Many Pieces of Mr. Coo](https://www.igdb.com/games/the-many-pieces-of-mr-coo) | Fantabulous Edition | EUR-ES | 2023-09-07 | Gammera Nest | Meridiem Games | Meridiem Games |  | 3 | 72 | 66 |
 | [The Messenger](https://www.igdb.com/games/the-messenger) |  | EUR-ES | 2025-03-21 | Sabotage Studio | Devolver Digital<br>Meridiem Games | Meridiem Games |  | 15 | 86 | 86 |
 | [The Pathless](https://www.igdb.com/games/the-pathless) |  | EUR-ES | 2023-02-02 | Giant Squid | Annapurna Interactive<br>iam8bit<br>Skybound Games | Meridiem Games |  | 10 | 77 | 78 |
@@ -711,13 +712,13 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | [Tinykin](https://www.igdb.com/games/tinykin) | #102 | RF | 2023-11-23 | Splashteam | tinyBuild<br>Super Rare Games | Super Rare Games |  | 10 | 87 | 82 |
 | [Toki](https://www.igdb.com/games/toki--1) _(remake)_ |  | EUR-ES | N/D | Golgoth Studio<br>Microids | Microids | Meridiem Games |  | 4 | 66 | 66 |
 | [TOKOYO: The Tower of Perpetuity](https://www.igdb.com/games/tokoyo-the-tower-of-perpetuity) |  | EUR-ES | 2023-11-10 | //commentout<br>Saebashi | PLAYISM<br>Red Art Games | Red Art Games |  | 6 | 74 | 75 |
-| [Touhou Luna Nights](https://www.igdb.com/games/touhou-luna-nights) |  | EUR-ES | 2025-07-11 | Team Ladybug<br>WSS playground | PLAYISM<br>Selecta Play | Selecta Vision |  | 5.5 | 100 (tbd) | 78 |
+| [Touhou Luna Nights](https://www.igdb.com/games/touhou-luna-nights) |  | EUR | 2025-07-11 | Team Ladybug<br>WSS playground | PLAYISM<br>Selecta Play | Selecta Vision<br>España: Selecta Vision |  | 5.5 | 100 (tbd) | 78 |
 | [Transiruby](https://www.igdb.com/games/transiruby) | #81 | RF | 2022-11-24 | SKIPMORE<br>Esquadra | Flyhigh Works<br>Super Rare Games | Super Rare Games |  | 4.5 | N/D | N/D |
-| [Treasures of the Aegean](https://www.igdb.com/games/treasures-of-the-aegean) | Collector's Edition | EUR-ES | 2021-11-11 | Undercoders | Numskull Games | Meridiem Games |  | 7.5 | 78 (tbd) | 78 |
+| [Treasures of the Aegean](https://www.igdb.com/games/treasures-of-the-aegean) | Collector's Edition | EUR | 2021-11-11 | Undercoders | Numskull Games | Numskull Games<br>España: Meridiem Games |  | 7.5 | 78 (tbd) | 78 |
 | [Trek to Yomi](https://www.igdb.com/games/trek-to-yomi) |  | EUR-ES | 2023-05-05 | Flying Wild Hog<br>Leonard Menchiari | Devolver Digital | Meridiem Games |  | 10 | 64 | 72 |
 | [Triangle Strategy](https://www.igdb.com/games/triangle-strategy) |  | EUR-ES | 2022-03-04 | Square Enix<br>Artdink | Nintendo | Nintendo Ibérica |  | 50 | 83 | 83 |
-| [Tunic](https://www.igdb.com/games/tunic) | Deluxe Edition | EUR | 2023-08-11 | Isometricorp Games | Fangamer | Fangamer |  | 20 | 85 | 88 |
-| [Two Point Campus](https://www.igdb.com/games/two-point-campus) | Enrolment Edition | EUR-ES | 2022-08-09 | Two Point Studios | Sega | Koch Media |  | 50 | 87 | 83 |
+| [Tunic](https://www.igdb.com/games/tunic) | Deluxe Edition | EUR-ES | 2023-08-11 | Isometricorp Games | Fangamer | Fangamer |  | 20 | 85 | 88 |
+| [Two Point Campus](https://www.igdb.com/games/two-point-campus) | Enrolment Edition | EUR-ES | 2022-08-09 | Two Point Studios | Sega | Koch Media | DLC | 50 | 87 | 83 |
 | [Two Point Hospital](https://www.igdb.com/games/two-point-hospital) | JUMBO Edition | EUR-ES | 2021-03-05 | Two Point Studios | Sega | Koch Media |  | 80 | 85 | 84 |
 
 ## U
@@ -726,7 +727,7 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 |---|---|---|---|---|---|---|---|--:|--:|--:|
 | [UFO 50](https://www.igdb.com/games/ufo-50) |  | EUR | 2026-02-20 | Mossmouth | Fangamer | Fangamer |  | 120 | 90 | 90 |
 | [Ugly](https://www.igdb.com/games/ugly) |  | EUR-ES | 2024-03-14 | Team Ugly | Graffiti Games<br>Meridiem Games | Meridiem Games |  | 5.5 | N/D | 89 |
-| [Under the Island](https://www.igdb.com/games/under-the-island) |  | EUR | 2026-10-09 | Slime King Games | Top Hat Studios<br>Curveball Games | Curveball Games |  | 11 | 78 | 87 |
+| [Under the Island](https://www.igdb.com/games/under-the-island) |  | EUR | 2026-10-09 | Slime King Games | Top Hat Studios<br>Curveball Games | Curveball Games<br>España: Meridiem Games |  | 11 | 78 | 87 |
 | [Undertale](https://www.igdb.com/games/undertale) |  | USA | 2018-09-18 | Toby Fox | Fangamer | Fangamer |  | 15 | 93 | 93 |
 | [Unicorn Overlord](https://www.igdb.com/games/unicorn-overlord--1) |  | EUR-ES | 2024-03-08 | Vanillaware | Sega | Nintendo Ibérica |  | 70 | 89 | 88 |
 | [UnMetal](https://www.igdb.com/games/unmetal) |  | EUR-ES | 2023-06-30 | UnEpic Fran | Versus Evil<br>Tesura Games | Tesura Games |  | 12 | 77 | 82 |
@@ -745,7 +746,7 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | [Vengeful Guardian: Moonrider](https://www.igdb.com/games/vengeful-guardian-moonrider) |  | EUR-ES | 2023-07-07 | JoyMasher | Pix'n Love Games<br>Meridiem Games | Meridiem Games |  | 5 | 77 | 79 |
 | [Vernal Edge](https://www.igdb.com/games/vernal-edge) |  | EUR-UK | 2023-09-29 | Hello Penguin Team LLC | Red Art Games | N/D |  | 15 | 76 | 88 |
 | [Victory Heat Rally](https://www.igdb.com/games/victory-heat-rally) | Champion Edition | EUR-ES | 2025-07-03 | Skydevilpalm | Playtonic Friends<br>Meridiem Games | Meridiem Games |  | 6.5 | 75 (tbd) | N/D |
-| [VOEZ](https://www.igdb.com/games/voez) |  | USA | 2018-07-24 | Rayark<br>Esquadra | PM Studios<br>acttil | PM Studios |  | 50 | 81 | 82 |
+| [VOEZ](https://www.igdb.com/games/voez) |  | USA | 2018-07-24 | Rayark<br>Esquadra | PM Studios<br>acttil | PM Studios | Actualización | 50 | 81 | 82 |
 
 ## W
 
@@ -757,10 +758,10 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | [Wild Guns Reloaded](https://www.igdb.com/games/wild-guns-reloaded) _(remaster)_ |  | USA | 2018-04-17 | Tengo Project | Natsume | Natsume |  | 4 | 80 | 74 |
 | [Wildermyth](https://www.igdb.com/games/wildermyth) | Console Edition | EUR-ES | 2024-11-26 | Worldwalker Games<br>Auroch Digital | Nighthawk Interactive | N/D |  | 50 | 86 | 84 |
 | [Windjammers](https://www.igdb.com/games/windjammers) | Collector's Edition | RF | 2022-11-30 | Dotemu | Dotemu<br>Pix'n Love Games | Pix'n Love Games |  | 5 | 81 | 78 |
-| [Windjammers 2](https://www.igdb.com/games/windjammers-2) |  | EUR-ES | 2022-06-10 | Dotemu | Dotemu<br>Pix'n Love Games | Meridiem Games |  | 7 | 78 | 77 |
+| [Windjammers 2](https://www.igdb.com/games/windjammers-2) |  | EUR | 2022-06-10 | Dotemu | Dotemu<br>Pix'n Love Games | Pix'n Love Games<br>España: Meridiem Games |  | 7 | 78 | 77 |
 | [Wingspan](https://www.igdb.com/games/wingspan) | Special Edition | EUR-ES | 2024-09-27 | Monster Couch | Merge Games<br>Tesura Games | Tesura Games |  | 20 | 78 | 83 |
 | [World of Goo 2](https://www.igdb.com/games/world-of-goo-2) |  | EUR-ES | 2024-10-29 | 2D Boy<br>Tomorrow Corporation | Fireshine Games | bumble3ee [*] |  | 10 | 76 | 82 |
-| [World of Horror](https://www.igdb.com/games/world-of-horror) |  | EUR | 2023-12-08 | panstasz | Ysbryd Games<br>Fangamer | Fangamer |  | 10 | 81 | 79 |
+| [World of Horror](https://www.igdb.com/games/world-of-horror) |  | EUR | 2023-12-08 | panstasz | Ysbryd Games<br>Fangamer | Fangamer<br>España: Meridiem Games |  | 10 | 81 | 79 |
 
 ## X
 
@@ -790,7 +791,7 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 |---|---|---|---|---|---|---|---|--:|--:|--:|
 | [13 Sentinels: Aegis Rim](https://www.igdb.com/games/13-sentinels-aegis-rim) |  | EUR-ES | 2022-04-12 | Vanillaware | Atlus | Koch Media |  | 30 | 88 | 86 |
 | [1971 Project Helios](https://www.igdb.com/games/1971-project-helios) |  | EUR-ES | 2020-06-09 | RECO Technology | RECO Technology<br>Meridiem Games | Meridiem Games |  | 10 | 60 | 49 |
-| **20XX/30XX** |  | EUR | 2025-11-07 |  | Fangamer | Fangamer |  |  | N/D | N/D |
+| **20XX/30XX** |  | EUR | 2025-11-07 |  | Fangamer | Fangamer<br>España: Meridiem Games [*] |  |  | N/D | N/D |
 | ↳ [20XX](https://www.igdb.com/games/20xx) |  |  |  | Batterystaple Games |  |  |  | 20 | 77 | 80 |
 | ↳ [30XX](https://www.igdb.com/games/30xx) |  |  |  | Batterystaple Games |  |  |  | 20 | 86 | 85 |
 | [51 Worldwide Games](https://www.igdb.com/games/clubhouse-games-51-worldwide-classics) |  | EUR-FR | 2020-06-05 | NDcube | Nintendo | Nintendo France |  | 9 | 82 | 81 |

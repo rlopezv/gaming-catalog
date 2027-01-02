@@ -1,7 +1,7 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
 # PlayStation 5 · Físico
 
-132 productos físicos; 1 necesita descarga para tener todo su contenido gratuito. Revisados con la caja: 8 de 132.
+132 productos físicos; 1 necesita descarga para tener todo su contenido gratuito. Revisados con la caja: 9 de 132.
 
 Edición vacía = estándar. Horas = historia principal (HowLongToBeat).
 Los recopilatorios muestran debajo, con ↳, los juegos que incluyen.

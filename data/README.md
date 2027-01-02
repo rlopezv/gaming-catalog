@@ -50,7 +50,7 @@ IDs, referencias, `title`, `product_name`, `platform`, `release_type`, `role` e
 
 Un valor terminado en ` [*]` («PLAION [*]») es un dato probable pendiente de
 confirmar: por ejemplo, el distribuidor sacado de una regla aún sin verificar.
-Solo se admite en `publisher`, `distributor` y `developer`; se publica tal
+Solo se admite en `publisher`, `distributor`, `distributor_es` y `developer`; se publica tal
 cual y `tools/pending.py` lo lista para confirmarlo.
 
 ### `games.csv` — identidad del juego
@@ -96,6 +96,7 @@ a productos distintos.
 | `format` | `Physical` o `Digital`; vacío si no está confirmado. |
 | `publisher` | Editora de esta edición, la que figura en la caja de su región (puede no ser la del juego ni la de la versión digital). |
 | `distributor` | Distribuidor en la región del producto, con el nombre de su entidad en esa región. Sale de las reglas por editora y fecha de `.opencode/skills/investigacion-juegos/distribuidores.csv`; sin regla, solo si una fuente lo confirma (nunca se deduce de la editora). |
+| `distributor_es` | Solo en productos `EUR`: distribuidor en España de la edición paneuropea, cuando también se distribuyó aquí. Vacío = sin investigar; `N/D` = investigado y sin distribuidor español conocido. En `EUR-ES` el distribuidor español va en `distributor`. |
 | `release_type` | `Single` para un juego o `Compilation` para un recopilatorio. |
 | `metacritic` | Solo en recopilatorios: nota de Metacritic del pack en esta plataforma, si la tiene (o `NN tbd`, con el mismo criterio que en los juegos). En un `Single` la nota va en `game_platforms.csv`. |
 | `opencritic` | Solo en recopilatorios: nota Top Critic Average de OpenCritic del pack, si la tiene. |

@@ -18,7 +18,7 @@ NO_UNKNOWN = {"title", "product_name", "platform", "release_type", "information_
 # Sufijo para un dato probable pendiente de confirmar («PLAION [*]»). Solo en
 # los campos de texto libre de empresas:
 TO_CONFIRM = "[*]"
-CONFIRMABLE = {"publisher", "distributor", "developer"}
+CONFIRMABLE = {"publisher", "distributor", "distributor_es", "developer"}
 errors = []
 warnings = []
 
@@ -143,6 +143,10 @@ def validate_relationships(tables, indexes):
             errors.append(f"{row['game_id']}: igdb_original sin igdb_url")
 
     products = {text(row["product_id"]): row for row in tables["products"]}
+    for row in tables["products"]:
+        # El distribuidor español solo se recoge aparte en las ediciones paneuropeas.
+        if text(row.get("distributor_es")) and text(row.get("region")) != "EUR":
+            errors.append(f"{row['product_id']}: distributor_es solo se usa en productos EUR")
     physical = {text(row["product_id"]) for row in tables["physical_products"]}
     digital = {text(row["product_id"]) for row in tables["digital_products"]}
     if physical & digital:

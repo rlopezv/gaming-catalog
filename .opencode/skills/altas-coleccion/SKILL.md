@@ -74,7 +74,9 @@ lista para que el usuario diga si ya lo tiene.
    `where bundles = (<id>)`; pásalos con `--games "<juego 1>" "<juego 2>"`
    usando los títulos de IGDB. Solo si IGDB no tiene el bundle, pregúntalo.
    Comprueba también la región con el criterio EUR / EUR-ES: una caja
-   multilingüe paneuropea es `EUR` aunque el deseo diga `EUR-ES`.
+   multilingüe paneuropea es `EUR` aunque el deseo diga `EUR-ES`. En una
+   `EUR`, `distributor` es el europeo de la caja y el distribuidor español,
+   si lo hay, va en `distributor_es`.
 3. Si el usuario corrige algo de la copia que tiene (edición, región,
    formato), actualiza antes la fila del deseo y vuelve a simular.
 4. Enseña la simulación y espera su aprobación. Después, repite el comando con

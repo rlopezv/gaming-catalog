@@ -172,6 +172,15 @@ def multi(value):
     return "<br>".join(part.strip() for part in (value or "").split(";") if part.strip())
 
 
+def distributor_cell(product):
+    """Distribuidor de la caja y, en las paneuropeas, el de España debajo."""
+    cell = multi(product.get("distributor", ""))
+    spanish = (product.get("distributor_es") or "").strip()
+    if spanish:
+        cell = "<br>".join(part for part in (cell, f"España: {multi(spanish)}") if part)
+    return cell
+
+
 def edition_label(value):
     """La edición estándar no se muestra: solo las especiales."""
     return "" if value == "Standard" else value
@@ -333,7 +342,7 @@ def make_platform(platform, entries, data, digital):
                     product.get("release_date", "")]
             tail = [multi(product.get("publisher", ""))]
             if not digital:
-                tail += [multi(product.get("distributor", "")), download_of(product, data)]
+                tail += [distributor_cell(product), download_of(product, data)]
             if len(game_ids) == 1:
                 game = data["games"].get(game_ids[0])
                 name = igdb_name(name, game) + count_mark + type_mark(game)

@@ -4,10 +4,10 @@
 | Plataforma | Físico | Digital | Juegos | Con descarga | Caja revisada |
 |---|--:|--:|--:|--:|--:|
 | PlayStation 4 | [139](ps4.md) | 0 | 175 | 0 | 0 |
-| PlayStation 5 | [132](ps5.md) | 0 | 152 | 1 | 8 |
-| PlayStation Vita | [12](psvita.md) | 0 | 16 | 1 | 0 |
-| Nintendo Switch | [489](switch.md) | [43](switch-digital.md) | 638 | 6 | 21 |
-| Nintendo Switch 2 | [15](switch2.md) | [2](switch2-digital.md) | 18 | 1 | 5 |
+| PlayStation 5 | [132](ps5.md) | 0 | 152 | 1 | 9 |
+| PlayStation Vita | [12](psvita.md) | 0 | 16 | 1 | 1 |
+| Nintendo Switch | [490](switch.md) | [43](switch-digital.md) | 639 | 11 | 75 |
+| Nintendo Switch 2 | [16](switch2.md) | [2](switch2-digital.md) | 19 | 4 | 16 |
 
 «Con descarga»: productos físicos cuyo disco o cartucho no trae todo el contenido gratuito. «Caja revisada»: productos físicos cuyos datos se han comprobado con una foto de la caja.
 

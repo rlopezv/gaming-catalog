@@ -53,6 +53,7 @@
       "format",
       "publisher",
       "distributor",
+      "distributor_es",
       "release_type",
       "metacritic",
       "opencritic",

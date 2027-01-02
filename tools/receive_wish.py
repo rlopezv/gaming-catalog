@@ -172,6 +172,7 @@ def plan_reception(tables, wish, games=None, date=None, condition=""):
             "format": fmt,
             "publisher": "",
             "distributor": "",
+            "distributor_es": "",
             "release_type": "Compilation" if len(game_ids) > 1 else "Single",
             "information_quality": "Low",
         })
