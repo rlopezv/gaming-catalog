@@ -1,7 +1,7 @@
 <!-- Generado automáticamente por tools/build_markdown.py desde data/. No editar a mano. -->
 # Nintendo Switch · Físico
 
-490 productos físicos; 11 necesitan descarga para tener todo su contenido gratuito. Revisados con la caja: 75 de 490.
+490 productos físicos; 12 necesitan descarga para tener todo su contenido gratuito. Revisados con la caja: 102 de 490.
 
 [Ver catálogo digital](switch-digital.md)
 
@@ -106,7 +106,7 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | ↳ [Blaster Master Zero 3](https://www.igdb.com/games/blaster-master-zero-iii) |  |  |  | Inti Creates |  |  |  | 8.5 | 80 | 81 |
 | [Blazing Chrome](https://www.igdb.com/games/blazing-chrome) | First Edition | RF | 2022-03-18 | JoyMasher | Pix'n Love Games | Pix'n Love Games |  | 5 | 79 | 80 |
 | [Bloodstained: Curse of the Moon 2](https://www.igdb.com/games/bloodstained-curse-of-the-moon-2) | #98 | RF | 2021-09-01 | Inti Creates | Limited Run Games | Limited Run Games |  | 10 | 82 | 81 |
-| [Bloodstained: Ritual of the Night](https://www.igdb.com/games/bloodstained-ritual-of-the-night) |  | EUR | 2019-06-27 | ArtPlay | 505 Games | N/D |  | 21 | 74 | 83 |
+| [Bloodstained: Ritual of the Night](https://www.igdb.com/games/bloodstained-ritual-of-the-night) |  | EUR | 2019-06-27 | ArtPlay | 505 Games | 505 Games | Actualización | 21 | 74 | 83 |
 | [Blue Fire](https://www.igdb.com/games/blue-fire) |  | EUR | 2021-06-25 | Robi Studios | Graffiti Games | U&I Entertainment |  | 13 | 71 | 71 |
 | [Bō: Path of the Teal Lotus](https://www.igdb.com/games/bo-path-of-the-teal-lotus) |  | JPN | 2024-07-18 | Squid Shock Studios | Marvelous | Marvelous |  | 14 | 74 | 80 |
 | [Bomb Rush Cyberfunk](https://www.igdb.com/games/bomb-rush-cyberfunk) |  | EUR-UK | 2023-12-05 | Team Reptile | iam8bit | Skybound Games |  | 14 | 78 | 78 |
@@ -349,7 +349,7 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 
 | Juego | Edición | Región | Salida | Desarrollador | Editora | Distribuidor | Descarga | Horas | MC | OC |
 |---|---|---|---|---|---|---|---|--:|--:|--:|
-| **La-Mulana 1 & 2** |  | EUR-UK | 2024-03-15 |  | NIS America | N/D |  |  | 80 | N/D |
+| **La-Mulana 1 & 2** |  | EUR-UK | 2024-03-15 |  | NIS America | Reef Entertainment |  |  | 80 | N/D |
 | ↳ [La Mulana](https://www.igdb.com/games/la-mulana--1) _(versión ampliada)_ |  |  |  | NIGORO |  |  |  | 32 | 78 | 80 |
 | ↳ [La Mulana 2](https://www.igdb.com/games/la-mulana-2) |  |  |  | NIGORO |  |  |  | 47 | 82 | 81 |
 | [Lacuna](https://www.igdb.com/games/lacuna) |  | EUR-ES | 2023-12-15 | DigiTales Interactive | Assemble Entertainment<br>Red Art Games | Selecta Play |  | 5 | 85 (tbd) | 79 |
@@ -568,7 +568,7 @@ Descarga = contenido gratuito que no está en el disco o cartucho y hay que desc
 | [Samurai Jack: Battle Through Time](https://www.igdb.com/games/samurai-jack-battle-through-time) |  | JPN | 2021-01-21 | Soleil | EXNOA | EXNOA |  | 10 | 70 | 72 |
 | [Sanabi](https://www.igdb.com/games/sanabi) |  | EUR-ES | 2025-05-09 | Wonder Potion | NEOWIZ<br>Meridiem Games | Meridiem Games |  | 15 | 83 | 82 |
 | [Sayonara Wild Hearts](https://www.igdb.com/games/sayonara-wild-hearts) |  | EUR-DE | 2020-09-29 | Simogo | Annapurna Interactive<br>Skybound Games | N/D |  | 10 | 84 | 86 |
-| [SCHiM](https://www.igdb.com/games/schim) |  | EUR-ES | 2024-11-08 | Ewoud van der Werf<br>Nils Slijkerman | Extra Nice<br>iam8bit | Meridiem Games |  | 5 | 70 | 71 |
+| [SCHiM](https://www.igdb.com/games/schim) |  | EUR | 2024-11-08 | Ewoud van der Werf<br>Nils Slijkerman | Extra Nice<br>iam8bit | Extra Nice<br>España: Meridiem Games |  | 5 | 70 | 71 |
 | [Sea of Solitude: The Director's Cut](https://www.igdb.com/games/sea-of-solitude-the-directors-cut) _(port)_ |  | EUR-ES | 2021-03-04 | Jo-Mei Games | Quantic Dream | Meridiem Games |  | 3.5 | 69 | 62 |
 | [Sea of Stars](https://www.igdb.com/games/sea-of-stars) |  | EUR-ES | 2024-05-10 | Sabotage Studio | iam8bit | Meridiem Games |  | 40 | 90 | 89 |
 | [Selfloss](https://www.igdb.com/games/selfloss) |  | EUR-ES | 2024-09-12 | Goodwin Games | Merge Games | Tesura Games |  | 8 | 73 | 64 |
